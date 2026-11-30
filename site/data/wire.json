@@ -1,75 +1,508 @@
 {
-  "built_at": "2026-11-29T14:02:11.753Z",
-  "built_for": "2026-11-29",
+  "built_at": "2026-11-30T16:43:25.347Z",
+  "built_for": "2026-11-30",
   "lead": {
-    "id": "ac1a29457550106b83285f522e77c73ad2ec087b",
-    "title": "Arrow Video Reveals ‘The Hidden’, ‘Eyes of a Stranger’, ‘Stephen King’s Cat’s Eye’ and ‘A Bay of Blood’ in February 2027 Releases",
-    "source": "Bloody Disgusting",
-    "url": "https://bloody-disgusting.com/home-video/3976956/arrow-video-reveals-the-hidden-eyes-of-a-stranger-stephen-kings-cats-eye-and-a-bay-of-blood-in-february-2027-releases",
-    "category": "discs",
-    "published": "2026-11-29T01:21:35.000Z",
-    "snippet": "Arrow Video is dipping into the Warner Bros. catalogue once again, announcing 4K UHD releases of the sci-fi horror cult favorite The Hidden and Stephen King’s Cat’s Eye, as well as a Blu-Ray release…",
+    "id": "b6c3bf4b2e6f5ce02d580253c6fece6033f9ff88",
+    "title": "John Carpenter and William Shatner’s Playful Exchange Comes With a Classic ‘Halloween’ Connection",
+    "source": "Dread Central",
+    "url": "https://www.dreadcentral.com/news/598981/john-carpenter-william-shatner-convention-snub",
+    "category": "film",
+    "published": "2026-11-30T13:14:02.000Z",
+    "snippet": "John Carpenter helped turn William Shatner’s face into one of the most recognizable images in horror. Getting him to look",
     "matched": [
-      "Arrow Video",
-      "Stephen King"
+      "John Carpenter"
     ],
-    "classic": true,
-    "why": "Arrow Video, Stephen King",
+    "classic": false,
+    "why": "John Carpenter",
     "amazon_query": null,
-    "lead_rule": "writer: Stephen King (top tier)",
-    "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/11/abayofblood.jpg?resize=1000%2C1000&ssl=1"
+    "lead_rule": "franchise: Halloween (top tier)",
+    "image": "https://www.dreadcentral.com/wp-content/uploads/2026/11/halloween_1978_still.jpg"
   },
   "items": [
     {
-      "id": "60891149bb8aec31b2c99e2b293d51cee96b85e7",
-      "title": "Curry Barker Has a Secret Obsession Sequel Idea, and He’s Also Pictured a Series Where Every Wish Goes Off the Rails",
-      "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/curry-barker-has-a-secret-obsession-sequel-idea-and-hes-also-pictured-a-series-where-every-wish-goes-off-the-rails",
+      "id": "367b9b3ab178c43f1584c3cc96ab9a5c0807aad5",
+      "title": "‘Grin’ Official Trailer – A Board Game Unleashes a Demonic Clown This December",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/movie/3977079/grin-official-trailer-a-board-game-unleashes-a-demonic-clown-this-december",
+      "category": "film",
+      "published": "2026-11-30T16:42:51.000Z",
+      "snippet": "Game night turns deadly in the upcoming horror movie Grin from director Lawrence Fowler (The Jack in the Box), and the official trailer has been unleashed to kick off a brand new week. Bloody…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "318ebca706529fb447350394510a1061aa7e4574",
+      "title": "Get a Behind-the-Scenes Look at ‘Buzzkill’ Before Bloody Disgusting’s 25th Anniversary Horror Short Hits Screambox",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/screambox/3977062/buzzkill-short-behind-the-scenes",
+      "category": "film",
+      "published": "2026-11-30T16:30:41.000Z",
+      "snippet": "Out tomorrow on Screambox is Buzzkill, the winning short from Bloody Disgusting’s 25th anniversary short film contest, and we’ve got an exclusive peek behind the curtain from filmmaker Jesse James…",
+      "matched": [],
+      "classic": true,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "d4978c7dbe3092d0264f2322e0617f4ed8a82acd",
+      "title": "Chris Carter Is Halfway Through a ‘Millennium’ Revival Pilot",
+      "source": "iHorror",
+      "url": "https://ihorror.com/chris-carter-millennium-revival-pilot-script",
+      "category": "film",
+      "published": "2026-11-30T16:18:27.000Z",
+      "snippet": "Chris Carter says he is about halfway through a pilot script for a Millennium revival, and that he is already in talks with a studio about producing it.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "cdabd65087558bdf4acbcb69da8442ced65bca9a",
+      "title": "Pearl’s ‘I’m a Star’ Tree Topper Tutorial!",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/editorials/598921/pearls-im-a-star-tree-topper-tutorial",
+      "category": "film",
+      "published": "2026-11-30T16:00:00.000Z",
+      "snippet": "This year, give your Christmas tree the life it deserves and decorate her with a custom Pearl tree topper! Please…she’s a star!",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "0357d7012e33251d4427d9054ddedb2dadb8b081",
+      "title": "‘Sonnental’ Teaser: A Killer Takes a Page From a Twisted German Children’s Book",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/trailer/599014/sonnental-hbo-max-teaser",
+      "category": "film",
+      "published": "2026-11-30T15:59:44.000Z",
+      "snippet": "Somebody in Sonnental grew up reading Struwwelpeter, and now they’re leaving bodies posed like the illustrations. HBO Max has released",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "95cd9061954411db1d3b2b725d82d4b01d9a1ce2",
+      "title": "‘Godzilla Minus Zero’ Is Now Toho’s Highest-Grossing Japanese ‘Godzilla’ Film",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/box-office/599012/godzilla-minus-zero-box-office-record",
+      "category": "film",
+      "published": "2026-11-30T15:44:20.000Z",
+      "snippet": "It took Godzilla Minus Zero three weeks to become Toho’s highest-grossing Japanese Godzilla movie worldwide. Over Thanksgiving weekend, Takashi Yamazaki’s",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "2dac6a76540b7489e4273642242fc9cd4ec3d05c",
+      "title": "See Pro-Shot Video Of SAVATAGE's Performance At 2026 ALCATRAZ Metal Festival",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/see-pro-shot-video-of-savatages-performance-at-2026-alcatraz-metal-festival",
+      "category": "metal",
+      "published": "2026-11-30T15:21:51.000Z",
+      "snippet": "Progressive metal legends SAVATAGE performed at the Alcatraz metal festival in Kortrijk, Belgium, for the first time on Friday, August 7, 2026. Professionally filmed video of the band's concert can…",
+      "matched": [
+        "Savatage"
+      ],
+      "classic": true,
+      "why": "Savatage",
+      "amazon_query": null
+    },
+    {
+      "id": "c8b864964caa08f7001ca53a9238b155b7d43ab4",
+      "title": "Snatchers Review: A Body Snatching Musical Satire That Dares to Be Weird",
+      "source": "iHorror",
+      "url": "https://ihorror.com/snatchers-review-a-body-snatching-musical-satire-that-dares-to-be-weird",
+      "category": "film",
+      "published": "2026-11-30T15:16:02.000Z",
+      "snippet": "Horror fans love to complain about remakes, sequels and the fourth movie this year about a haunted house with a grieving widow inside it. Then someone hands us something genuinely strange, and a lot…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "9c2c4f063dd39587198cb80394c6e25cdfb79cca",
+      "title": "‘I Saw Santa’ Movie Talks Are Underway, Todd McFarlane Reveals",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/comics-books/599001/i-saw-santa-movie-todd-mcfarlane",
+      "category": "comics",
+      "published": "2026-11-30T15:15:18.000Z",
+      "snippet": "The brutal Christmas horror comic I Saw Santa could be heading to the big screen… and it might leave Spawn",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "5493a27a6f4abf576b2c7b035e92d2315a3c3094",
+      "title": "‘Santaphobia’ Review: A Silly Premise Makes for Surprisingly Effective Christmas Horror",
+      "source": "iHorror",
+      "url": "https://ihorror.com/santaphobia-review-a-silly-premise-makes-for-surprisingly-effective-christmas-horror",
       "category": "gear",
-      "published": "2026-11-29T13:53:59.000Z",
-      "snippet": "In the horror film Obsession, Bear uses a novelty toy to make his friend Nikki love him, and her affection turns terrifying. Writer-director Curry Barker has a sequel idea, but he’s also imagined an…",
+      "published": "2026-11-30T14:51:50.000Z",
+      "snippet": "Santa Claus is a strange figure once you stop and look at him. He watches children while they sleep, keeps a running record of their behavior and lets himself into the house in the middle of the…",
       "matched": [],
       "classic": false,
       "why": "horror outlet",
       "amazon_query": null
     },
     {
-      "id": "9684556c6d84bf8ce48905435f770674573b5dc4",
-      "title": "BLUMHOUSE ATOMIC’S “SLEEPOVER” GETS NEW CAST FOLLOWING PARKER POSEY EXIT",
-      "source": "Scream Horror Magazine",
-      "url": "https://www.screamhorrormag.com/blumhouse-atomics-sleepover-gets-new-cast-following-parker-posey-exit",
+      "id": "adb73950ea43157d49b471ca9c3f60467de55b6c",
+      "title": "On the Transubstantiation of Feelings in ‘Mother Mary’ [Horror Queers Podcast]",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/podcast-news/3976719/mother-mary-horror-queers-podcast",
       "category": "film",
-      "published": "2026-11-29T09:35:50.000Z",
-      "snippet": "Last month, we brought you the disappointing news that actress Parker Posey had dropped out of Sleepover. The project will re-team Insidious: Out of the Further filmmaker Jacob Chase with Blumhouse…",
+      "published": "2026-11-30T14:30:42.000Z",
+      "snippet": "After wrapping up November with a look at Paul Verhoeven’s provocative film Elle (listen) and marveling at the genre-defying antics of Audrey Hepburn and Cary Grant in Charade (listen), we’re…",
       "matched": [],
       "classic": false,
       "why": "horror outlet",
       "amazon_query": null
     },
     {
-      "id": "7eeb4a91b824fd9f4074667f554a7aabaefb16a6",
-      "title": "The Hunger Games Is Set in the Ruins of North America, and District 12 Sits in Appalachia",
+      "id": "4600f1a0ae3ecc4f509e08ec8e7c675430913ff1",
+      "title": "‘Stripes’ Fuels King Kong Rumors as a Possible ‘Godzilla x Kong: Supernova’ Synopsis Surfaces",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/news/598984/king-kong-rumors-stripes-teaser-and-supernova-plot",
+      "category": "film",
+      "published": "2026-11-30T13:35:19.000Z",
+      "snippet": "Two separate Kong stories are circulating: a mysterious website linked to a reported standalone movie and an unverified synopsis for",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "3c6eb77c1da9acd7d95c13e4892eb55450670f43",
+      "title": "Grindhouse Releasing launches Cannibal Holocaust on 4K UHD with six discs",
+      "source": "Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ21MRzZpeDQyWTFrUjRzZ21WOXk5OHNiU3lzMnlPalM4dnNiSjg4M29kRmdPM1R3NTBFMGxVNThsYUF3RWx4RnZaNjdoVW9LSlhlX2ZnaUlHVzdLa3BkNG9vNDJYeXlVWW1qR1Ixc0hJME1xWVVrSHA1VmdNSHEyVjB5djFIRHF6NGliOWtuUXRibEx0c2ZNUXQwRzhKMmFOMVcxU002N0REeGFqLUxuaEJn?oc=5",
+      "category": "discs",
+      "published": "2026-11-30T13:33:04.000Z",
+      "snippet": "",
+      "matched": [
+        "Grindhouse Releasing"
+      ],
+      "classic": true,
+      "why": "Grindhouse Releasing",
+      "amazon_query": null
+    },
+    {
+      "id": "b6c3bf4b2e6f5ce02d580253c6fece6033f9ff88",
+      "title": "John Carpenter and William Shatner’s Playful Exchange Comes With a Classic ‘Halloween’ Connection",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/news/598981/john-carpenter-william-shatner-convention-snub",
+      "category": "film",
+      "published": "2026-11-30T13:14:02.000Z",
+      "snippet": "John Carpenter helped turn William Shatner’s face into one of the most recognizable images in horror. Getting him to look",
+      "matched": [
+        "John Carpenter"
+      ],
+      "classic": false,
+      "why": "John Carpenter",
+      "amazon_query": null
+    },
+    {
+      "id": "c209115c9fe1ed66b2f5895225dfd3af70f1c59e",
+      "title": "Every Horror Reference We’ve Found in GTA 6 So Far",
+      "source": "iHorror",
+      "url": "https://ihorror.com/every-horror-reference-weve-found-in-gta-6-so-far",
+      "category": "film",
+      "published": "2026-11-30T13:13:20.000Z",
+      "snippet": "Spoiler warning: this guide describes secret encounters, side missions and a few story details from Grand Theft Auto VI, including Kenton Rees’s final mission and one Chapter 1 mission. Rockstar…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "3dc97502362b03c2a025cd764388d7b9dc73999e",
+      "title": "SINGLE BULLET THEORY Frontman MATT DIFABIO Shares Vocal Cover Of FORBIDDEN's \"Twisted Into Form\"",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeFdNMWFvWHdxbEtEc3cwenczS0hFQVZOWThBT1JLZWlaUlRVb2dHcTlIc3BoZDcxQ09ScEVrdUwxVGlrU25tamwxa1MzN1hQWGZ4V3l4Q1JCN3k5Nkt0OW1SRzluR3F3TXV4ZUJsb3JrRmZXanRvbmFLdVpDSUQ1MmRpWGNsV1ZPTFB1VmF4ZXZwWTdXUWN0YzlWVnpodEJDSjFfcVZoSzlMQ0xyTkR1dkIzVHM4QnBsT1R0VFk4aw?oc=5",
+      "category": "metal",
+      "published": "2026-11-30T13:08:10.000Z",
+      "snippet": "",
+      "matched": [
+        "Forbidden"
+      ],
+      "classic": true,
+      "why": "Forbidden",
+      "amazon_query": null
+    },
+    {
+      "id": "93b8b92156830573fd891c64819a7ee5afc77bd5",
+      "title": "Alfie Allen reacts to diehard Stephen King fans wary of horrifying TV series",
+      "source": "Metro.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXZ0bTBhQnBEMXJvUG1QdVIxVHhpQXdJeGQtSThmbTB6TzJjd25uREJ4RC1Za1RhR25wYTFEQ2FkR2xoLUtwQ05Oa0MxNmlCRUhUUFp1ZmQzR2dFaE5CNElfRVpQd2FUSG9pczluV2s4YnFVc2lOZGUwT2VfbDViT3psOXVhdS1qd0RoOFhHQ1RyYVlJRHU3aU5nM1p6MFpNNDNoUDRlMzE4bkR1bFRfMtIBtgFBVV95cUxNLUZ3N0dudXFyNDFDR0NCbFQ4TnlRRVdJa1lVWmFpZ2h0ODNoX3ZnV3ZYYlNuSkE0S0V2V1FORGpwWUpiOTRfYmVvQURQOEhzQTBKcXBMc0sxZC1MOTRMRU1HbU81WWJlV0tudVNTVG9OWnhVSlVldUh4MWRxa0NLTTZIUEY5OUtoUkh3TFJiT1lVOGxKRXZVRUwtelpfOEhJQkZDbkVBbE5UbmtybWFNWVA1bGpsZw?oc=5",
+      "category": "books",
+      "published": "2026-11-30T13:00:00.000Z",
+      "snippet": "",
+      "matched": [
+        "Stephen King"
+      ],
+      "classic": false,
+      "why": "Stephen King",
+      "amazon_query": null
+    },
+    {
+      "id": "8b8fea646a4f992389d6eedfd03a88e1f09472d8",
+      "title": "Listing Reveals Supermassive Games Working on Unannounced “Psychological Horror Adventure” Title",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/video-games/3976999/listing-reveals-supermassive-games-working-on-unannounced-psychological-horror-adventure-title",
+      "category": "film",
+      "published": "2026-11-30T12:30:09.000Z",
+      "snippet": "Directive 8020 developers Supermassive Games is keeping at it with horror. After October’s release of The Conjuring: Unspoken for Netflix (check out Aaron’s review), Supermassive is now looking for a…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "994f8ff207184f5812e36d696191448ed4310268",
+      "title": "Isabelle Huppert Praises Horror Master Dario Argento’s ‘Unique Way of Portraying Rather Monstrous Aspects of Human Nature’",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/global/isabelle-huppert-dario-argento-torino-film-festival-1236960738",
+      "category": "film",
+      "published": "2026-11-30T12:15:22.000Z",
+      "snippet": "Isabelle Huppert came to Torino Film Festival to receive the Stella delle Mole award, but her Italian adventure doesn’t end there. She will soon be working with Italian horror maestro Dario Argento…",
+      "matched": [
+        "Dario Argento"
+      ],
+      "classic": true,
+      "why": "Dario Argento",
+      "amazon_query": null
+    },
+    {
+      "id": "61e03b443189068acf0d22065d255d35af3a60ba",
+      "title": "Stephen King just said a Coldplay song reminds him of Trump. Here's why.",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80YVJDdjFremlDWFRNanNSak1qRVFBa0stam5fd05qU056OV9PRTFxZ1J0MHRBeGRaMk8yRnF1cVJwaG43X21yMkF0eWcyM19GVmxVNnFFTFhRRzZXbjVBSlM0QQ?oc=5",
+      "category": "books",
+      "published": "2026-11-30T11:55:24.000Z",
+      "snippet": "",
+      "matched": [
+        "Stephen King"
+      ],
+      "classic": false,
+      "why": "Stephen King",
+      "amazon_query": null
+    },
+    {
+      "id": "68ca5dd84fcd905305edbcc9e524c65c61b41db0",
+      "title": "Indonesian Body Horror ‘Primal’ Wins Four Prizes at JAFF Future Project Awards as Market Logs $2.4 Million in Deals",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/markets-festivals/indonesian-body-horror-primal-jaff-future-project-awards-1236960766",
+      "category": "film",
+      "published": "2026-11-30T11:52:44.000Z",
+      "snippet": "Indonesian body horror “Primal” collected four prizes, including one of two Amar Bank grants, at the JAFF Future Project awards on Monday. The awards were handed out at the closing ceremony of JAFF…",
+      "matched": [],
+      "classic": false,
+      "why": "horror subject",
+      "amazon_query": null
+    },
+    {
+      "id": "04fe54f664022b11ab1cb6c41640896bb380c507",
+      "title": "Found in Translation: Gothic pets, cosmic puzzles and sacred hearts",
+      "source": "The Comics Journal",
+      "url": "https://www.tcj.com/found-in-translation-gothic-pets-cosmic-puzzles-and-sacred-hearts",
+      "category": "comics",
+      "published": "2026-11-30T11:00:32.000Z",
+      "snippet": "Cynthia Rose recounts her experience as a jury member for the Sophie Castille Award, which honors the best comic translation into French.",
+      "matched": [],
+      "classic": false,
+      "why": "horror subject",
+      "amazon_query": null
+    },
+    {
+      "id": "229eeddd3d9a0c80f5004554c8bfb81fe0d4196f",
+      "title": "Scream Factory and Shout Factory Announce February Releases",
+      "source": "Blu-ray.com",
+      "url": "https://www.blu-ray.com/news/?id=39397",
+      "category": "discs",
+      "published": "2026-11-30T10:44:38.000Z",
+      "snippet": "Scream Factory and Shout Factory have revealed their February batch of releases. They are: Fire in the Sky (1993), The Imaginary (2023), Hunt for the Wilderpeople (2016), Wildwood (2026), Any Given…",
+      "matched": [
+        "Scream Factory"
+      ],
+      "classic": true,
+      "why": "Scream Factory",
+      "amazon_query": null
+    },
+    {
+      "id": "e4bf578c2aa5e0a9daa8fef0cb8dd24b70bc6807",
+      "title": "Inside Indonesia’s Next Wave: The 2027 Films to Watch, From Joko Anwar’s ‘Satan’s Slaves 3’ to Kamila Andini’s ‘Moonflower’",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/markets-festivals/inside-indonesia-next-wave-2027-films-joko-anwar-edwin-1236960656",
+      "category": "film",
+      "published": "2026-11-30T10:30:00.000Z",
+      "snippet": "Horror still drives Indonesia’s 2027 slate. A Chinese hopping corpse, a locust-summoning spirit, parasitic aliens and the roots of Joko Anwar’s Satan worshippers all show up in the year’s lineup. But…",
+      "matched": [],
+      "classic": false,
+      "why": "horror subject",
+      "amazon_query": null
+    },
+    {
+      "id": "5bc7ec1590b40281ad82087bdf7a2065204ce238",
+      "title": "Nature Is Scary. So Are These Horror Movies.",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWtha00wdV81dWg5SGlHNkdsYzlucE9NQlpEdnVJS0JTMjU0eHVRdUZPcnFIazliOUk5ZXBfa1lXMHhJcll5NFZvbUVJb0NteDFELWNtMGw5dVhhbEtxSGozbmNCX01PZnVxaEdVOHlfZXlJVW5FUm8zb2xBSU5zdVlsamU?oc=5",
+      "category": "discs",
+      "published": "2026-11-30T10:03:10.000Z",
+      "snippet": "",
+      "matched": [],
+      "classic": false,
+      "why": "horror subject",
+      "amazon_query": null
+    },
+    {
+      "id": "021f0ba03d6dadbe31f03b136f9630b938876885",
+      "title": "Jamie Campbell Bower Says He Never Believed Eleven Died, Even at the Stranger Things Finale Read-Through",
       "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/the-hunger-games-is-set-in-the-ruins-of-north-america-and-district-12-sits-in-appalachia",
-      "category": "film",
-      "published": "2026-11-29T06:53:38.000Z",
-      "snippet": "Panem, the country in Suzanne Collins’s The Hunger Games, occupies what’s left of North America after war, environmental destruction and shortages of essential resources. The districts and the…",
+      "url": "https://creepycatalog.com/jamie-campbell-bower-says-he-never-believed-eleven-died-even-at-the-stranger-things-finale-read-through",
+      "category": "comics",
+      "published": "2026-11-30T05:11:00.000Z",
+      "snippet": "Jamie Campbell Bower never believed Eleven died. The actor who plays Vecna on Stranger Things says he held onto the idea that she survived the series finale, even back when the cast first read the…",
       "matched": [],
       "classic": false,
       "why": "horror outlet",
       "amazon_query": null
     },
     {
-      "id": "b2921d8cb2c3a030c722982c436f580f2cfe7bcf",
-      "title": "Korn’s Jonathan Davis Is ‘Deathly Allergic’ to Dogs, Yet His Pet Brand Helps Rescue Dogs Find Homes",
+      "id": "3b456b37055a1fdec9051469e28fbd793dee6748",
+      "title": "Jennifer Lawrence’s Reported Sunrise on the Reaping Pay Dwarfs What the Film’s Young Haymitch Gets",
       "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/korns-jonathan-davis-is-deathly-allergic-to-dogs-yet-his-pet-brand-helps-rescue-dogs-find-homes",
-      "category": "film",
-      "published": "2026-11-29T05:23:38.000Z",
-      "snippet": "Korn singer Jonathan Davis has made rescue support part of his pet brand, Freak on a Leash, donating a portion of sales and helping put adoptable dogs in front of potential owners. Each collection…",
+      "url": "https://creepycatalog.com/jennifer-lawrences-reported-sunrise-on-the-reaping-pay-dwarfs-what-the-films-young-haymitch-gets",
+      "category": "gear",
+      "published": "2026-11-30T00:41:00.000Z",
+      "snippet": "Jennifer Lawrence’s brief return as Katniss in The Hunger Games: Sunrise on the Reaping could earn her considerably more than Joseph Zada’s starring turn as young Haymitch, if unconfirmed salary…",
       "matched": [],
       "classic": false,
       "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "6b82329dd5cf29f3cafa332c541cef096d824d85",
+      "title": "Former SLIPKNOT Drummer JAY WEINBERG Reflects On Opening For METALLICA In The Round, Mask-Wearing Rigors And Fatherhood",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/former-slipknot-drummer-jay-weinberg-reflects-on-opening-for-metallica-in-the-round-mask-wearing-rigors-and-fatherhood",
+      "category": "metal",
+      "published": "2026-11-29T22:50:36.000Z",
+      "snippet": "Former SLIPKNOT and SUICIDAL TENDENCIES drummer Jay Weinberg has opened up about the surreal intensity of performing in the round on METALLICA's massive \"M72\" stadium tour, the grueling physical…",
+      "matched": [
+        "Metallica"
+      ],
+      "classic": true,
+      "why": "Metallica",
+      "amazon_query": null
+    },
+    {
+      "id": "821365a87a80db529c21b73bbd47091469d27e44",
+      "title": "ANTHRAX Drummer CHARLIE BENANTE Details Debilitating Vertigo Scare, Recovery And Live Stamina Ahead Of 2027 Tour",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/anthrax-drummer-charlie-benante-details-debilitating-vertigo-scare-recovery-and-live-stamina-ahead-of-2027-tour",
+      "category": "metal",
+      "published": "2026-11-29T21:00:12.000Z",
+      "snippet": "ANTHRAX and PANTERA drummer Charlie Benante has opened up about the sudden medical emergency that forced him to miss the final two shows of ANTHRAX's fall North American stadium run alongside IRON…",
+      "matched": [
+        "Anthrax"
+      ],
+      "classic": true,
+      "why": "Anthrax",
+      "amazon_query": null
+    },
+    {
+      "id": "c2b751c67d8233e6ceec74c7d069fda6cecc70b4",
+      "title": "BECKY BALDWIN Says That TONY IOMMI Wanted GEEZER BUTLER On His Solo Album - \"Any Fan Of BLACK SABBATH Would Want To See The Pairing Of Tony And Geezer\"",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTjdEa09FWTNEdldkMXN3b1pPd19BZGJMSXFsa2tUNXFwS21HN1BuQkxwQ2J6NF8yNUNpUm5vczZKcENhek5rX0ppc1NSeHF6YWtPSzYtakhrR0phNzNEUjZZc1pFNVhHX0k5YTlqWTZhNkM3cUtVckw4ZWNuRnIzaFNOZWNfMndlRmszRVMxQjhhU0VZRHJEN3ZuWHpCOXNSYloycHpsTHM2cXlCUmh2c2FLODJMWUNrYVBPNEhHaEJlMHU5aUhHbEVZV1IzdW1jcmVyRkdGeWY1VTJhRmZyX0RpTHNER01YN3FuSVlHTnpyd3pSVFNreV9fMTR5WjJTbTdhQkp6VQ?oc=5",
+      "category": "metal",
+      "published": "2026-11-29T19:00:59.000Z",
+      "snippet": "",
+      "matched": [
+        "Black Sabbath"
+      ],
+      "classic": true,
+      "why": "Black Sabbath",
+      "amazon_query": null
+    },
+    {
+      "id": "42b04879b2bb4961d873c0456a246d06ba81b560",
+      "title": "All Out War - Present Cover Of Venom's Track 'Black Metal'",
+      "source": "Metal Storm",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOaXZWVWwxMzZUQXFJVGNGM2Z5eWxZWTAzRWxhY1pXRUt1N1Uwd3V5VWc2ZlI5QUVjRDNob3BvcDVKS0tFZ3BlNDhBV0NkbnZ1WWhVR0VKWG8zVXcxZGhWWnoxQWRnd3RxZTVWVmRB?oc=5",
+      "category": "metal",
+      "published": "2026-11-29T17:19:49.000Z",
+      "snippet": "",
+      "matched": [
+        "Venom"
+      ],
+      "classic": true,
+      "why": "Venom",
+      "amazon_query": null
+    },
+    {
+      "id": "890eaa74f7b401026e4d6ce21ba7e55157d9fcc0",
+      "title": "BURIED SECRETS Trailer Unleashes a Bloodthirsty Demon in Full Moon Features' New Horror Movie",
+      "source": "GeekTyrant",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2hNcmZsbGlSNkY1N1lKd2VnVU9kLVNTRUdaNHZiZ0VLbHBOWDdNZG9renZZMnNHMkNQNHcwMkZsTk55ald0bEVmZVJkQmt4UElJUlBFSVNuRWlhMTdheUFxR2dibVhBWVZWU0JzRFdkZjR4TWdKOUFxSGdvWEk3eFJfUURuQ1RzUGJrOWJ6OFNjSnpQQWRVT19mQjljX3dGNkFlZkZjeTYxUkktWEpzR2dqSHIxT0R3M0Q4Zw?oc=5",
+      "category": "discs",
+      "published": "2026-11-29T15:00:00.000Z",
+      "snippet": "",
+      "matched": [
+        "Full Moon Features"
+      ],
+      "classic": true,
+      "why": "Full Moon Features",
+      "amazon_query": null
+    },
+    {
+      "id": "6833c2d14ce630c4b6c5ab8ed0ce4149a85df349",
+      "title": "Brian De Palma’s ‘CARRIE’ (1976) – Retro Review",
+      "source": "Pop Horror",
+      "url": "https://pophorror.com/brian-de-palmas-carrie-1976-retro-review",
+      "category": "books",
+      "published": "2026-11-29T14:46:04.000Z",
+      "snippet": "Few horror films have left as lasting an impact as the original Carrie. Directed by Brian De Palma and adapted from Stephen King’s first published novel, the film is widely considered one of the…",
+      "matched": [
+        "Brian De Palma",
+        "Carrie"
+      ],
+      "classic": true,
+      "why": "Brian De Palma, Carrie",
+      "amazon_query": null
+    },
+    {
+      "id": "bf861004e33cbd39aef362f097cc314c6291be9a",
+      "title": "DORO PESCH Prepares 40th-Anniversary Celebration for WARLOCK's Landmark 'Triumph And Agony' Album In 2027",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/doro-pesch-prepares-40th-anniversary-celebration-for-warlocks-landmark-triumph-and-agony-album-in-2027",
+      "category": "metal",
+      "published": "2026-11-29T14:24:28.000Z",
+      "snippet": "German heavy metal pioneer Doro Pesch has revealed plans to celebrate the 40th anniversary of WARLOCK's fourth and final studio album, \"Triumph And Agony\", throughout 2027 with special concerts…",
+      "matched": [
+        "metal genre"
+      ],
+      "classic": true,
+      "why": "metal genre",
+      "amazon_query": null
+    },
+    {
+      "id": "aa25dffb72d47f4cf46189c70b27dadc7fb8eada",
+      "title": "Universal Orlando Reopens 1990 Horror Show After 7-Month Shutdown",
+      "source": "https://travelhost.com/",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGk2SXFfSW1TajUyc3VueHVlQ2ozczJwU1hIUjVKUXVfc0VLSktGbktfdzlUZHNSUWhad0tVRkdSVkhEbGpTN3FUQzZrN0Yzb2RhR2loaDgwZGlZQXVudjFxcVFRY0VDbkIzX09vSWhiUDh5dncwLS16OGZKV2tSQm12SlRyMHVVRU42aXpXenlyU3Nxb2o1Q0VjeW5MXzZSUlJqX2JvN01MSWhnWEdtckVyMA?oc=5",
+      "category": "film",
+      "published": "2026-11-29T12:37:00.000Z",
+      "snippet": "",
+      "matched": [],
+      "classic": true,
+      "why": "horror subject",
       "amazon_query": null
     },
     {
@@ -83,36 +516,6 @@
       "matched": [],
       "classic": true,
       "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "d6f55317b6db0f976c62baa71cf07b75cbde4cd8",
-      "title": "Stephen King’s Near Perfect Thriller Is Leaving HBO Max",
-      "source": "Collider",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mUUMyeHoxT3k5dzZRMXBWTDNYalJjSUZsNzRJTGFpWEtpSEsyN0g4YlhWVTQwSmk2SVN6bHQwRm1PQUdNVWt2REt2ZEg1c2tCaDQwa204c0UzUkdselE?oc=5",
-      "category": "books",
-      "published": "2026-11-29T04:42:00.000Z",
-      "snippet": "",
-      "matched": [
-        "Stephen King"
-      ],
-      "classic": false,
-      "why": "Stephen King",
-      "amazon_query": null
-    },
-    {
-      "id": "41f0f577d46be2b03cad3821ee6580bbc6d93f0e",
-      "title": "John Carpenter and William Shatner Trade Messages After Horror Director Called Star Trek Actor a 'Piece of S**t'",
-      "source": "IGN Southeast Asia",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeDUtaDc1ckNpOTRoQTNsU0NKRDBVVll4WnNmT2Z2TkVXNWluamUzc3NuWEhWblZqZkRhQ19vWThGN0psb0YyQ19tcm9MYnNDTmpqc090ckd1aGc0YUp3QTVaQ2xUb1NlYi1QSS1BcF9WUFBKeUlGakMwRl9KRUlqR19feGRvUUVlaTRSNFpOOTZTd1pTZTdxcTNvbzZkQmtfUjB3Vlk5NVhmeURKWHgyLUFIR3BVOWRiZERYUGtDWnp4RGdmOUZtbU83ZFdDZS15QkROeG0wenEtUQ?oc=5",
-      "category": "film",
-      "published": "2026-11-29T04:00:55.000Z",
-      "snippet": "",
-      "matched": [
-        "John Carpenter"
-      ],
-      "classic": false,
-      "why": "John Carpenter",
       "amazon_query": null
     },
     {
@@ -131,158 +534,19 @@
       "amazon_query": null
     },
     {
-      "id": "eeaeda0cb495fc8751698222a7a409b52a8421de",
-      "title": "Katniss Is Named for a Plant Called the Swamp Potato, and Beetee Built a Potato Battery in Sunrise on the Reaping",
-      "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/katniss-is-named-for-a-plant-called-the-swamp-potato-and-beetee-built-a-potato-battery-in-sunrise-on-the-reaping",
-      "category": "film",
-      "published": "2026-11-29T02:23:38.000Z",
-      "snippet": "Katniss Everdeen is named after an edible wetland plant nicknamed the “swamp potato,” and in Sunrise on the Reaping, Beetee demonstrates a battery made from a potato. By Catching Fire, set 25 years…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "ac1a29457550106b83285f522e77c73ad2ec087b",
-      "title": "Arrow Video Reveals ‘The Hidden’, ‘Eyes of a Stranger’, ‘Stephen King’s Cat’s Eye’ and ‘A Bay of Blood’ in February 2027 Releases",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/home-video/3976956/arrow-video-reveals-the-hidden-eyes-of-a-stranger-stephen-kings-cats-eye-and-a-bay-of-blood-in-february-2027-releases",
-      "category": "discs",
-      "published": "2026-11-29T01:21:35.000Z",
-      "snippet": "Arrow Video is dipping into the Warner Bros. catalogue once again, announcing 4K UHD releases of the sci-fi horror cult favorite The Hidden and Stephen King’s Cat’s Eye, as well as a Blu-Ray release…",
-      "matched": [
-        "Arrow Video",
-        "Stephen King"
-      ],
-      "classic": true,
-      "why": "Arrow Video, Stephen King",
-      "amazon_query": null
-    },
-    {
-      "id": "e58cec7f39f9d776dd0a16a9fec056be056b7e48",
-      "title": "Guillermo Del Toro Says by the Fourth Time You Watch a Movie, You’re Married to It",
-      "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/guillermo-del-toro-says-by-the-fourth-time-you-watch-a-movie-youre-married-to-it",
-      "category": "film",
-      "published": "2026-11-29T00:53:38.000Z",
-      "snippet": "Guillermo del Toro put marriage at the 4th viewing of a movie. After a Crimson Peak screening at Ebertfest on April 13, 2016, he finished his comparison with a joke: “or you should be if you want to…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "57a0e4d57899e41160f71c207feb30f92ad95bfa",
-      "title": "A Dark Hunger Games Fan Theory Asks Whether Katniss’s Father Died Because He Was Haymitch’s Friend",
-      "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/a-dark-hunger-games-fan-theory-asks-whether-katnisss-father-died-because-he-was-haymitchs-friend",
-      "category": "film",
-      "published": "2026-11-28T23:23:38.000Z",
-      "snippet": "Katniss Everdeen lost her father in a mine explosion when she was 11. A Hunger Games fan theory asks whether his childhood friendship with Haymitch Abernathy made him a target for President Snow…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "52d28a8b28678ff1d0c7b5fd303e2cd813821b7a",
-      "title": "‘Good Tape’ Teaser: Curry Barker’s Dad Makes His Own Horror",
-      "source": "iHorror",
-      "url": "https://ihorror.com/good-tape-teaser-jeff-barker-elizabeth-barker",
-      "category": "film",
-      "published": "2026-11-28T21:16:19.000Z",
-      "snippet": "The teaser for ‘Good Tape’ is out: a psychological horror short written and directed by Jeff Barker, father of ‘Obsession’ filmmaker Curry Barker, starring his seven-year-old daughter Elizabeth.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "3556721c0ed7349772873e2fa734d27563e566e2",
-      "title": "Gangs of Gotham #2 Preview: Anarky Has Competition",
-      "source": "Bleeding Cool",
-      "url": "https://bleedingcool.com/comics/gangs-of-gotham-2-preview-anarky-has-competition",
-      "category": "comics",
-      "published": "2026-11-28T19:26:10.000Z",
-      "snippet": "Gangs of Gotham #2 sends Anarky up the Street Demons ladder, where Stephanie Brown's Clu and the arrival of Damian Wayne make every rung dangerous.",
-      "matched": [],
-      "classic": false,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "ea383d6780b8e3f698c67499b8e63a7071073cc1",
-      "title": "JOE SATRIANI On Playing Instrumental Music: 'The More Technical You Get, The Smaller And More Concentrated Your Audience Is Gonna Be'",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/joe-satriani-on-playing-instrumental-music-the-more-technical-you-get-the-smaller-and-more-concentrated-your-audience-is-gonna-be",
-      "category": "metal",
-      "published": "2026-11-28T16:55:07.000Z",
-      "snippet": "Guitar virtuoso Joe Satriani recently sat down with Jordi Tàrrega Amorós of Spain's rock/heavy metal publication Stairway To Rock for an extensive conversation covering SATCHVAI, his collaborative…",
-      "matched": [
-        "metal genre"
-      ],
-      "classic": false,
-      "why": "metal genre",
-      "amazon_query": null
-    },
-    {
       "id": "efbcf4abfb1a16825f0cf4cb50d2156a22c1beef",
       "title": "Universal Monsters - The Bride and The Mummy Super Cycle & ReAction+ Bundle",
       "source": "Super7 (new arrivals)",
       "url": "https://super7.com/products/universal-monsters-the-bride-and-the-mummy-super-cycle-reaction-bundle",
       "category": "gear",
       "published": "2026-11-28T16:45:00.000Z",
-      "snippet": "Vendor: Super7 Type: Figures Price: 80.00 A $175 Value for $80! An instant Universal Monsters Collection! Includes: Universal Monsters Super Cycles - Bride of Frankenstein (Glow w/ Glow Trike)…",
+      "snippet": "Vendor: Super7 Type: Figures Price: 75.00 A $175 Value for $75! An instant Universal Monsters Collection! Includes: Universal Monsters Super Cycles - Bride of Frankenstein (Glow w/ Glow Trike)…",
       "matched": [
         "Universal Monsters",
         "The Mummy"
       ],
       "classic": true,
       "why": "Universal Monsters, The Mummy",
-      "amazon_query": null
-    },
-    {
-      "id": "be954645a3830c2181d06a69776f11f9a3b7116c",
-      "title": "Canadian Prog Metal Newcomers CANDOR ZEALOT (ft. ex-members of Annihilator, The Slyde) Announces Debut EP “Revolt!” Out Dec 2026",
-      "source": "Metal-Rules",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbU5jWlJPYjIwUTRPZEIxTkhMdzVJVHhCLVVOTWVqMEwzelJfb2FCejdSV1hiQTFidUlhdFRBRllTVFpyVVFYbW9iVFdXa3FOblhabHJJVUJxZmZPRlExOGptYmhZQ0tXZWVLSmN3UTlORnhUaHh2VkRGNlVCbXgtODRFNGN3TE5oeHM2emtZa3dxLVZCTzl1RVFlTlhoclRaMjRiTXhUVkFGU29YTUI5dXE1UERGaVJhdE5QVVRrZlV3ZDYzVmJNSTlhWWQxUDlTeE5QSmo0QW1kZnJDZjFwNXZGWjNiUHhUc3E5QUNUcWtyU3M?oc=5",
-      "category": "metal",
-      "published": "2026-11-28T16:39:51.000Z",
-      "snippet": "",
-      "matched": [
-        "Annihilator"
-      ],
-      "classic": true,
-      "why": "Annihilator",
-      "amazon_query": null
-    },
-    {
-      "id": "4f64d7edbcbf757b4e0c9e7d9c0c2a540504a2d6",
-      "title": "Monsters Unchained: The Frankenstein Experiment at Epic Universe Closing for Refurbishment",
-      "source": "WDW News Today",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTJXelI3LW9oVFc0cWpSSG1SeW1lMnl0NzRoLTRSZXNyeHg5TDVaaDJVaHdleU5NaXVxbDk3WEJJeUdEdzVFQ0FDQzhHZGx2SE9FVFNaZGdWWS1RTlNKV3E0LXozUzYwYVBtUnlhNmtwQ0VWUE14SnhqLVhLYnRsMHZQc203aUZLbVRhZVUtb1FxeGJsMVpVbE8yUmI2NmxTRkV3UWpiZWlKSXpYS3lrQTY3ckZxVEE?oc=5",
-      "category": "film",
-      "published": "2026-11-28T15:23:41.000Z",
-      "snippet": "",
-      "matched": [
-        "Frankenstein"
-      ],
-      "classic": false,
-      "why": "Frankenstein",
-      "amazon_query": null
-    },
-    {
-      "id": "f00a3cd72d89dba209d6d7422066cc1204f22e47",
-      "title": "‘3 FILMS BY MARCUS KEMPTON’ (2026) – Movie Review",
-      "source": "Pop Horror",
-      "url": "https://pophorror.com/3-films-by-marcus-kempton-2026-movie-review",
-      "category": "film",
-      "published": "2026-11-28T14:49:36.000Z",
-      "snippet": "I’m a big fan of the anthology format, where a film combines films that are either connected or share a theme. 3 Films By Marcus Kempton combines 3 Short films directed by Marcus Kempton. The theme…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
       "amazon_query": null
     },
     {
@@ -301,118 +565,6 @@
       "amazon_query": null
     },
     {
-      "id": "c4ea534d5e52284031f3d130d9b60863fd46c125",
-      "title": "MY DYING BRIDE's ANDREW CRAIGHAN Opens Up About 'Excruciating' Split With AARON STAINTHORPE And Decision To Rebuild The Band With MIKKO KOTAMÄKI",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/my-dying-brides-andrew-craighan-opens-up-about-excruciating-split-with-aaron-stainthorpe-and-decision-to-rebuild-the-band-with-mikko-kotamaki",
-      "category": "metal",
-      "published": "2026-11-28T13:46:27.000Z",
-      "snippet": "In a new interview with Argentina's El Cuartel Del Metal, MY DYING BRIDE guitarist Andrew Craighan addressed the turbulent aftermath of the band's split with founding vocalist Aaron Stainthorpe and…",
-      "matched": [
-        "metal genre"
-      ],
-      "classic": false,
-      "why": "metal genre",
-      "amazon_query": null
-    },
-    {
-      "id": "462ebcea6a2e32c37545374dfdcab93ceba2c293",
-      "title": "KAROL G / TOP QUEENS Drummer GIULLIANA MERELLO Hears MOTÖRHEAD For The First Time Without Drum Tracks; Teaches Herself To Play \"Ace Of Spades\" (Video)",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWmdjSEhwR2xPcXVUeDdYNkF5NzJPYlMwVlNPbEVtM3Z2STVJVGpTd2lCU3k1T1FncnB0OEs4OGpqeUtmZjlZVXVZcmVseUJQLXlQWHVJclo0dy1DdW1hc2lHc2RyR1F1WjhrTXNBTW5OaU5wa1JiY3Y2R2hYR3JfMVl3Z1o3Mm11cC1GYVhXa3Y3MGEtZUxBMXlUYnF5WFV0bEtvLXRNcFg1dzlMb1Z0Y0ZLOXNGbVFkTnNyQnpMNWFFX095ekRnLWZweU53Tk9hZEVwMFNkN3VxZ3MxazBrd1pFakxBc0lqWXJxZEZmRzZaUUZ3TUd4R3NJTFhtOVVwU0E?oc=5",
-      "category": "metal",
-      "published": "2026-11-28T11:00:42.000Z",
-      "snippet": "",
-      "matched": [
-        "Motörhead"
-      ],
-      "classic": true,
-      "why": "Motörhead",
-      "amazon_query": null
-    },
-    {
-      "id": "3ed0df17c7137ef706b2382848c1830dc28e4c2e",
-      "title": "“Ritchie and I wrote some really wonderful things”: The magic of Rainbow’s early years, packaged in a monumental box set, has been slashed by 16% in Amazon's Black Friday sale",
-      "source": "Louder",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNSHBheXdwbGx3LXV4UDU2UUNOZWtqdVlfOUdJN3RwLUoxRnllQW1INmQ5V2J0b1FrYklMa0xHdVN4NVBWQlplRGhkQ05XM096TDFVQkpVbE9ZUXozWGRyc3J4UEJib0NDUjRNeTdtb2JUeEN0LVZlRkdqeS1CbWtFV2ZDTzM4OGltN19wN3UzeEtaY3dyWDFCSGNGUnIwMjJBbHdhQkxIalczSlpFeWR2eHNsUmJSazVJRC12a3RlWFljQmNxNnV3QjFYY1dqd3BLQk1oRF9GM3BxRjg3VExwTy1xU3ZfeHh2eUQ2aDk0V1hDZFdyZllyTHhYTmJyZWtBdWdBRml4SnVKbUxadzRFc0l1NFJLRXBGZHQyeEVTdjAtTWRLSTVxZ1dLZlRQUVA4d2c0?oc=5",
-      "category": "metal",
-      "published": "2026-11-28T09:28:27.000Z",
-      "snippet": "",
-      "matched": [
-        "Rainbow"
-      ],
-      "classic": true,
-      "why": "Rainbow",
-      "amazon_query": null
-    },
-    {
-      "id": "75ad36cfbf2368497412e098e40a7b18407a5676",
-      "title": "Trauma or Monsters All Review: Fessenden’s Monsters Move to Town",
-      "source": "Ginger Nuts of Horror",
-      "url": "https://gnofhorror.com/trauma-or-monsters-all-review-larry-fessenden",
-      "category": "books",
-      "published": "2026-11-28T07:52:49.000Z",
-      "snippet": "Larry Fessenden brings his werewolf, his Frankenstein monster and his vampire Sam together in one small town, and Hope Madden finds real fun in this indie horror monster movie. Barbara Crampton and…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "0a20b3e8ab8416b1ae35b009e191950dec47e550",
-      "title": "How Actors Can Find Film, TV, Theater, and Commercial Auditions in the USA",
-      "source": "Ginger Nuts of Horror",
-      "url": "https://gnofhorror.com/how-actors-can-find-film-tv-theater-and-commercial-auditions-in-the-usa",
-      "category": "books",
-      "published": "2026-11-28T07:09:30.000Z",
-      "snippet": "How Actors Can Find Film, TV, Theater, and Commercial Auditions in the USA Imagine a bustling … How Actors Can Find Film, TV, Theater, and Commercial Auditions in the USA",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "f66d0acccc22905b78a8a60a4389a87ae3cb0bae",
-      "title": "JORDAN PEELE’S MOKEY PAW PRODUCTIONS POSTS CRYPTIC “ELM STREET” TIKTOK",
-      "source": "Scream Horror Magazine",
-      "url": "https://www.screamhorrormag.com/jordan-peeles-mokey-paw-productions-posts-cryptic-elm-street-tiktok",
-      "category": "film",
-      "published": "2026-11-28T06:58:49.000Z",
-      "snippet": "In a rather unexpected turn of events, more speculation has emerged regarding the in-development Nightmare on Elm Street reboot. Monkey Paw Productions, the company founded by filmmaker Jordan Peele…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "7d2692e928a8faeb9ca87cbaa3309600daa30d6d",
-      "title": "An American Werewolf in London (1981) – WTF Happened to This Horror Movie?",
-      "source": "JoBlo",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRXlpUUZjR0h0Z3Y1U0tWM0ItQ0NsNVVtbjhpUmNLSTVLdlNkVmpVMV83WkpmeHdONHF6TmlUUWJnNUNfLWdpdUFERzF4MnAxN2czanJVWGhRSVh2dUFhZl83eC1GeW93QnNDZVVCSVpIaEVpSk5DNVRzMEoyNDhtSll2ZndjMWptNjM4YnF5SEPSAZYBQVVfeXFMT2hsNmYxSDB2R2tJMEFfUnRWR3BOS2NIQzRSdFRvS0FXSzNjREFZZ0NxRS1aNS1MZEsyRjBQMlNrUGNBY0VMNFpzNUttcElDVWc5MWtObjM2NlhwVUVPZlZ1ZjZhRTJMS2tLb1MyQzVINl8yOS1rVVJydkhkQVdTazFGYTBYWnJFS3FBckpralVRb28xZG9n?oc=5",
-      "category": "discs",
-      "published": "2026-11-28T00:56:03.000Z",
-      "snippet": "",
-      "matched": [
-        "An American Werewolf in London"
-      ],
-      "classic": true,
-      "why": "An American Werewolf in London",
-      "amazon_query": null
-    },
-    {
-      "id": "eb04e105bd00c0341455ee6e829938605d143ef4",
-      "title": "‘Sonnental’ Teaser Turns a Children’s Book Into Murder",
-      "source": "iHorror",
-      "url": "https://ihorror.com/sonnental-teaser-hbo-max-struwwelpeter-dark-creators",
-      "category": "film",
-      "published": "2026-11-27T21:21:41.000Z",
-      "snippet": "HBO Max has released the first teaser for 'Sonnental,' a six-episode German mystery thriller from the team behind 'Dark.' All six episodes arrive in March 2027.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
       "id": "1497e6f667a9ce4d87b61efa4abd217c1205c785",
       "title": "Hellraiser - Pinhead Giant Size Figure Holiday Bundle",
       "source": "Trick or Treat Studios (new arrivals)",
@@ -426,162 +578,18 @@
       "classic": false,
       "why": "Hellraiser",
       "amazon_query": null
-    },
-    {
-      "id": "f78f9b64455e9e9a888aebb82a13dd7046a8a94c",
-      "title": "‘The Holy Boy’ Review: A Strange Town Hides a Terrifying Secret in Paolo Strippoli’s Morality Chiller",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/reviews/3976960/the-holy-boy-review-a-strange-town-hides-a-terrifying-secret-in-paolo-strippolis-morality-chiller",
-      "category": "film",
-      "published": "2026-11-27T19:24:34.000Z",
-      "snippet": "A newcomer seeking a fresh start in a town harboring disturbing skeletons in its closet is a well-worn horror setup that Italian filmmaker Paolo Strippoli twists further in The Holy Boy. The…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "7afdd02981d21f5cb19d00f03c31012715960d5c",
-      "title": "Black Friday 2026: The Horror Sales Worth Shopping Today",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/black-friday-2026-the-horror-sales-worth-shopping-today",
-      "category": "discs",
-      "published": "2026-11-27T18:43:50.000Z",
-      "snippet": "From Severin's dozen new 4K UHD premieres to a horror jigsaw puzzle coupon, here is where genre fans can actually find deals this Black Friday.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "d337801e51a86f0385a11c133bfea2ac155ffb2d",
-      "title": "The Holy Boy, One The Best Horror Movies Of 2026, Just Hit Shudder",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/the-holy-boy-interview-paolo-strippoli",
-      "category": "film",
-      "published": "2026-11-27T18:00:12.000Z",
-      "snippet": "FANGORIA spoke with director Paolo Strippoli about his new film THE HOLY BOY and the necessity of accepting the possibility of suffering.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "af30fdb5529b0243552fa86d39c417bb13af45cb",
-      "title": "Friday Blu-Ray News: \"Mondo Candido,\" \"Horror of Dracula,\" \"The Shawshank Redemption\" (PM Weekly #21)",
-      "source": "Deepest Dream",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTNkX1BxQVA3WkNvcDgzRVR1aWNvdVFDb01UWFVZd2hJazZFcWxOLTk5Y0VyMTY5ejA3VFMzX1A1NmszeWhSaHYweWRyZy1OY0UyOXBkQkRNYmhWanBHVnZLWER5dUlZSHJqVDE3MUhBUmxMWGxWM3kwVGh4VFVlT2ZMWFRzZnNIT09iS0tNejQxNF9oTjNVSXQxTFhKNC02YXQ1Ql9LUmtUWlRWdnpKSlRyMmRodw?oc=5",
-      "category": "discs",
-      "published": "2026-11-27T17:05:04.000Z",
-      "snippet": "",
-      "matched": [
-        "Mondo",
-        "Dracula"
-      ],
-      "classic": true,
-      "why": "Mondo, Dracula",
-      "amazon_query": null
-    },
-    {
-      "id": "8ed71cc2a0e4b054a9d65585468e2f1b70a4fb3e",
-      "title": "Exclusive trailer: Christmas ghost story “THE HAUNTED SEASON: THE FATED HOUR,” debuting next week",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/exclusive-trailer-christmas-ghost-story-the-haunted-season-the-fated-hour-debuting-next-week",
-      "category": "film",
-      "published": "2026-11-27T16:46:38.000Z",
-      "snippet": "It’s the third in the series of spooky tales from Severin Films and Shudder.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "e162901d24d62dd5270af9c7f5bfdfa06b8d8bb7",
-      "title": "“I JUST LIKE TO KILL” is Slasher Fan Service",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/i-just-like-to-kill-is-slasher-fan-service",
-      "category": "film",
-      "published": "2026-11-27T15:26:00.000Z",
-      "snippet": "Co-creator Stormi Maya talks juggling three roles on her new project and what the future holds.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "c47f015f7e7bb2f9a249f3b5ad4b784c039cccb9",
-      "title": "HOLY MOSES To Release Cover Of VENOM's 'Countess Bathory' Digitally As Tribute To CRONOS",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/holy-moses-to-release-cover-of-venoms-countess-bathory-digitally-as-tribute-to-cronos",
-      "category": "metal",
-      "published": "2026-11-27T14:38:48.000Z",
-      "snippet": "On December 4, German thrash metal cult act HOLY MOSES will release a new digital single for \"Countess Bathory\" (VENOM cover) and an unplugged version of the HOLY MOSES classic \"Panic\", alongside a…",
-      "matched": [
-        "Venom",
-        "Bathory"
-      ],
-      "classic": true,
-      "why": "Venom, Bathory",
-      "amazon_query": null
-    },
-    {
-      "id": "e59455a122281a1329904973053a651acf8e2d30",
-      "title": "Monstrous Musings: The Facts About The Fango Fam",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/monstrous-musings-fango-fam",
-      "category": "film",
-      "published": "2026-11-27T12:00:39.000Z",
-      "snippet": "On Thanksgiving weekend, reflecting on a silly term that has come to mean a great deal to some of us.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "07b9f9a2c0a972627bc953d589e11923e9c5df8a",
-      "title": "Blu-ray Sales: November 8-14: KPop Demon Hunters Stay Ahead of Nicolas Cage",
-      "source": "Blu-ray.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCYi13U3RRMFhrYWFPMlA4M1ZtYllLeklMTmhHdzZWZlJrcWVIdVVkVGNweXlLNVRjX180dUNpelBQVHQxSGdqMmhTZUVNcXc?oc=5",
-      "category": "discs",
-      "published": "2026-11-27T07:22:02.000Z",
-      "snippet": "",
-      "matched": [],
-      "classic": true,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "c87765159867e65045c20b5acb324057bfe919d1",
-      "title": "ANTHRAX Bassist FRANK BELLO's Advice To Young Musicians: It's All About 'Drive And Persistence'",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/anthrax-bassist-frank-bellos-advice-to-young-musicians-its-all-about-drive-and-persistence",
-      "category": "metal",
-      "published": "2026-11-26T20:33:20.000Z",
-      "snippet": "On a recent episode of \"WhosABadass\", an interview series from Allparts Music, ANTHRAX bassist Frank Bello was asked what advice he would give to young musicians who are looking to break into the…",
-      "matched": [
-        "Anthrax"
-      ],
-      "classic": true,
-      "why": "Anthrax",
-      "amazon_query": null
-    },
-    {
-      "id": "cca988f09cd7fa738c5bb14abbba4e3355c4d0fe",
-      "title": "Trick 'r Treat – 5\" Action Figure Collection Holiday Bundle (4 Figures)",
-      "source": "Trick or Treat Studios (new arrivals)",
-      "url": "https://trickortreatstudios.com/products/bftrt-trt-4-fig-bundle-limit-425",
-      "category": "gear",
-      "published": "2026-11-26T09:54:57.000Z",
-      "snippet": "Vendor: Trick Or Treat Studios Type: Price: 119.96 Celebrate the season with the Trick ’r Treat 4-Figure Collection and an exclusive Happy Horror Days trading card. This collection brings together…",
-      "matched": [],
-      "classic": true,
-      "why": "horror outlet",
-      "amazon_query": null
     }
   ],
   "desk": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "takes": [
+      {
+        "h": "<em>The Exorcist: Martyrs</em> rated R ahead of its March 12, 2027 release",
+        "p": "Dread Central reports Mike Flanagan&rsquo;s <em>The Exorcist: Martyrs</em> has received an R rating for bloody violent content, grisly images, language and some sexual references. Flanagan wrote and directed; Scarlett Johansson stars as detective Julie Miller, with John Leguizamo as Father Sunday. The film opens in theaters March 12, 2027.",
+        "src": "Dread Central",
+        "url": "https://www.dreadcentral.com/box-office/598827/the-exorcist-martyrs-r-rating/",
+        "date": "2026-11-30"
+      },
       {
         "h": "Subterranean publishes C. M. Eddy&rsquo;s <em>The Loved Dead and Other Tales</em>",
         "p": "Subterranean Press reports <em>The Loved Dead and Other Tales</em> by C. M. Eddy is in stock and shipping. The 220-page clothbound collection gathers thirteen tales, seven of them from <em>Weird Tales</em>, edited from the original handwritten manuscripts, with a new foreword by Jim Dyer and story headings reproduced from Andrew Brosnatch artwork.",
@@ -623,13 +631,6 @@
         "src": "The Toyark",
         "url": "https://www.toyark.com/2026/11/16/godzilla-minus-zero-s-h-monsterarts-king-ghidorah-pre-orders-602640",
         "date": "2026-11-24"
-      },
-      {
-        "h": "Academy Museum sets <em>The House of Horror: Hammer Films 1955–1974</em>",
-        "p": "Dread Central, citing Variety, reports the Academy Museum of Motion Pictures will run <em>The House of Horror: Hammer Films 1955–1974</em> from January 15 to 30. Listed screenings include <em>The Curse of Frankenstein</em> in 4K on January 17, <em>The Plague of the Zombies</em> on January 21 and <em>The Vampire Lovers</em> on January 28.",
-        "src": "Dread Central",
-        "url": "https://www.dreadcentral.com/news/598175/academy-museum-unveils-winter-program-including-tribute-to-hammer-horror-films/",
-        "date": "2026-11-23"
       }
     ]
   }
