@@ -67,6 +67,18 @@
     "date": "July 1, 1988",
     "edition": "https://openlibrary.org/books/OL7661194M",
     "cover_id": 6456742,
-    "verified": false
+    "verified": true,
+    "note": "Checked 30 Nov 2026: title, Wellman, 'Foreword by David Drake', Baen logo and catalogue number 65418-7 (ISBN 0-671-65418-7) on the cover."
+  },
+  "wellman-who-fears": {
+    "file": "wellman-who-fears.jpg",
+    "title": "Who Fears the Devil?",
+    "imprint": "Arkham House",
+    "publisher": "Arkham House",
+    "date": "1963",
+    "edition": "",
+    "cover_id": null,
+    "note": "Jacket photo supplied 30 Nov 2026; Lee Brown Coye signature (COYE) on the art. Arkham House printed the book once, in 1963.",
+    "verified": true
   }
 }
