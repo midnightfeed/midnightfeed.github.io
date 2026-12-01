@@ -332,23 +332,44 @@ for (const f of (await readdir(deskDir).catch(() => [])).filter((f) => /^\d{4}-\
   try { d = JSON.parse(await readFile(deskDir + f, "utf8")); } catch (e) { deskProblems.push(`${f}: not valid JSON`); continue; }
   (d.takes || []).forEach((t, i) => {
     if (!t || !t.h || !t.p) { deskProblems.push(`${f}: bite ${i + 1} has no headline or text`); return; }
-    desk.push({ ...t, date: t.date || day, id: `d-${t.date || day}${i ? "-" + (i + 1) : ""}` });
+    if (!CATNAME[t.cat]) deskProblems.push(`${f}: bite ${i + 1} has ${t.cat ? `unknown category "${t.cat}"` : "no category"} — shown under All only`);
+    desk.push({ ...t, cat: CATNAME[t.cat] ? t.cat : "", date: t.date || day, id: `d-${t.date || day}${i ? "-" + (i + 1) : ""}` });
   });
 }
-for (const p of deskProblems) report.push("❌ Keeper's Desk, skipped — " + p);
+for (const p of deskProblems) report.push("⚠️ Keeper's Desk — " + p);
 const monthName = (s) => fmt(s, { month: "long", year: "numeric" });
 const deskTake = (t) => {
   // h and p are written as HTML (<em> and entities only), the same as on the home page.
   const src = t.url && /^https:\/\//i.test(t.url) && t.src
     ? ` &middot; <a href="${esc(t.url)}" target="_blank" rel="noopener">Source: ${esc(t.src)}</a>` : "";
-  return `<div class="take" id="${t.id}"><h4>${t.h}</h4><p>${t.p}</p><span class="byline">Doug Graves &middot; <time datetime="${t.date}">${fmt(t.date, { day: "numeric", month: "short", year: "numeric" })}</time>${src}</span></div>`;
+  const byline = `<span class="byline"${t.cat ? ' style="margin-top:0"' : ""}>Doug Graves &middot; <time datetime="${t.date}">${fmt(t.date, { day: "numeric", month: "short", year: "numeric" })}</time>${src}</span>`;
+  // The tag sits outside the byline so it keeps full strength (the byline is drawn at reduced opacity).
+  const meta = t.cat
+    ? `<div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:9px"><span class="tag" data-cat="${t.cat}">${CATNAME[t.cat]}</span>${byline}</div>`
+    : byline;
+  return `<div class="take" id="${t.id}" data-cat="${t.cat}"><h4>${t.h}</h4><p>${t.p}</p>${meta}</div>`;
 };
 const deskMonths = [];
 for (const t of desk) {
   const m = monthName(t.date);
-  if (!deskMonths.length || deskMonths.at(-1).m !== m) deskMonths.push({ m, takes: [] });
+  if (!deskMonths.length || deskMonths.at(-1).m !== m) deskMonths.push({ m, id: "m-" + t.date.slice(0, 7), takes: [] });
   deskMonths.at(-1).takes.push(t);
 }
+// Filters: category chips (only categories in use), a search box and month jump links. Filtering runs in /assets/pages.js.
+const deskCats = Object.keys(CATNAME).filter((c) => desk.some((t) => t.cat === c));
+const deskControls = desk.length ? `
+          <div class="wire-controls" id="deskcontrols" style="margin-top:28px">
+            <button type="button" class="chip" data-desk-cat="all" aria-pressed="true">All</button>
+            ${deskCats.map((c) => `<button type="button" class="chip" data-desk-cat="${c}" aria-pressed="false">${CATNAME[c]}</button>`).join("\n            ")}
+            <label for="desksearch" class="kicker" style="position:absolute;left:-9999px">Search the desk</label>
+            <input type="search" id="desksearch" class="wire-search" placeholder="Search the desk&hellip;">
+          </div>
+          <div class="wire-foot" style="margin-top:12px">
+            <span id="deskcount">${desk.length} bites</span>
+            ${deskMonths.length > 1 ? `<span>&middot;</span>
+            <span>Jump to ${deskMonths.map((g) => `<a href="#${g.id}" style="color:var(--gold)">${g.m}</a>`).join(" &middot; ")}</span>` : ""}
+          </div>
+          <p class="wire-empty" id="deskempty" hidden>Nothing on the desk matches that. Try a broader filter.</p>` : "";
 out["site/desk/index.html"] = page({
   title: "The Keeper's Desk — The Midnight Feed",
   description: "One sourced news bite a day on vintage horror — books, small presses, collectibles, film and discs. Every bite links to the source it rests on.",
@@ -367,9 +388,10 @@ out["site/desk/index.html"] = page({
             <h1>The Keeper's Desk</h1>
             <p>One news bite a day: books and small presses, collectibles, film, discs and comics. Facts only, each one taken from the source it links to. The newest seven also run on the front page.</p>
           </div>
+${deskControls}
 ${deskMonths.length ? deskMonths.map((g) => `
-          <h2 class="dept" style="margin-top:40px">${g.m}</h2>
-          <section class="mod paper">
+          <h2 class="dept" id="${g.id}" style="margin-top:40px">${g.m}</h2>
+          <section class="mod paper" data-month="${g.id}">
             <div class="mod-body">
               ${g.takes.map(deskTake).join("\n              ")}
             </div>

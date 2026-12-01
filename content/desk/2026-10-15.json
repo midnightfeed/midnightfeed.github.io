@@ -6,25 +6,29 @@
       "h": "Josh Malerman's <em>Pictures of You</em>",
       "p": "Josh Malerman's <em>Pictures of You</em> was published by Del Rey on September 8. Emily wakes in an unfamiliar room where a menacing woman treats her as an artist's model, and her boyfriend Jack's life is in danger, according to Bookreporter.",
       "src": "Bookreporter",
-      "url": "https://www.bookreporter.com/reviews/pictures-of-you-by-josh-malerman"
+      "url": "https://www.bookreporter.com/reviews/pictures-of-you-by-josh-malerman",
+      "cat": "books"
     },
     {
       "h": "Craig Zobel to direct <em>Something Is Killing the Children</em>",
       "p": "Dread Central reports that Craig Zobel will direct a feature adaptation of <em>Something Is Killing the Children</em> for Blumhouse.",
       "src": "Dread Central",
-      "url": "https://www.dreadcentral.com/news/592983/craig-zobel-directing-something-is-killing-the-children-feature-adaptation-for-blumhouse/"
+      "url": "https://www.dreadcentral.com/news/592983/craig-zobel-directing-something-is-killing-the-children-feature-adaptation-for-blumhouse/",
+      "cat": "film"
     },
     {
       "h": "NECA shows Jason figures from Parts 8 and 9",
       "p": "At New York Toy Fair 2026, NECA showed figures from <em>Friday the 13th Part VIII: Jason Takes Manhattan</em> and <em>Jason Goes to Hell</em>. Mad About Horror's roundup of the NECA reveals gives no release timing for either.",
       "src": "Mad About Horror",
-      "url": "https://madabouthorror.co.uk/blog/new-neca-releases-at-new-york-toy-fair-2026/"
+      "url": "https://madabouthorror.co.uk/blog/new-neca-releases-at-new-york-toy-fair-2026/",
+      "cat": "gear"
     },
     {
       "h": "Trick or Treat Studios lists new masks",
       "p": "Trick or Treat Studios' new-arrivals feed lists a <em>C.H.U.D.</em> Underground Dweller mask (October 2), a Don Post DK mask (October 1) and Haunt Zombie, Witch, Vampire and Ghost masks (September 25).",
       "src": "Trick or Treat Studios",
-      "url": "https://www.trickortreatstudios.com/collections/all"
+      "url": "https://www.trickortreatstudios.com/collections/all",
+      "cat": "gear"
     }
   ]
 }

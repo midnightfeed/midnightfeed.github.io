@@ -6,25 +6,29 @@
       "h": "Clive Barker's <em>Library of the Dead</em>: three anthologies, quarterly",
       "p": "Clive Barker's <em>Library of the Dead</em> is a series of three hardcover anthologies, <em>Fear Eternal</em>, <em>Pyres of Bedlam</em> and <em>Dark Descents</em>, released quarterly through 2027. They are Kickstarter exclusives, with leather and limited editions and illustrations by Barker, according to Daily Dead.",
       "src": "Daily Dead",
-      "url": "https://dailydead.com/?p=316194"
+      "url": "https://dailydead.com/?p=316194",
+      "cat": "books"
     },
     {
       "h": "Subterranean takes preorders on McCammon's <em>Baal</em>",
       "p": "Subterranean Press has a preorder page for a limited trade edition of Robert McCammon's <em>Baal</em>, one of the first two titles in the Lividian McCammon Library. The page lists the book as &ldquo;to be published in Fall.&rdquo;",
       "src": "Subterranean Press",
-      "url": "https://subterraneanpress.com/mccammon-baal-lividian/"
+      "url": "https://subterraneanpress.com/mccammon-baal-lividian/",
+      "cat": "books"
     },
     {
       "h": "Synapse sets <em>The Deadly Spawn</em> for 4K UHD and Blu-ray",
       "p": "Synapse Films will release Douglas McKeown's <em>The Deadly Spawn</em> on November 10, with separate 4K UHD and Blu-ray editions, according to Why So Blu.",
       "src": "Why So Blu",
-      "url": "https://whysoblu.com/synapse-films-announces-the-the-deadly-spawn-on-4k-uhd-blu-ray/"
+      "url": "https://whysoblu.com/synapse-films-announces-the-the-deadly-spawn-on-4k-uhd-blu-ray/",
+      "cat": "discs"
     },
     {
       "h": "NECA brings back the <em>Texas Chainsaw Massacre: The Beginning</em> Leatherface",
       "p": "NECA is reissuing its Leatherface set from <em>The Texas Chainsaw Massacre: The Beginning</em> for the film's twentieth anniversary. Pre-orders opened October 6, according to Dread Central.",
       "src": "Dread Central",
-      "url": "https://www.dreadcentral.com/toys-collectibles/591888/neca-brings-back-texas-chainsaw-massacre-the-beginning-leatherface-and-im-still-defending-these-movies/"
+      "url": "https://www.dreadcentral.com/toys-collectibles/591888/neca-brings-back-texas-chainsaw-massacre-the-beginning-leatherface-and-im-still-defending-these-movies/",
+      "cat": "gear"
     }
   ]
 }

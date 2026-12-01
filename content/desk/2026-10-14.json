@@ -6,25 +6,29 @@
       "h": "King sells out St. Ann's in Brooklyn",
       "p": "Stephen King will appear at St. Ann's Church in Brooklyn on November 4, hosted by Books Are Magic with Emma Straub. The event is sold out. His site says a free YouTube livestream is planned for those who cannot get a seat.",
       "src": "StephenKing.com",
-      "url": "https://stephenking.com/news"
+      "url": "https://stephenking.com/news",
+      "cat": "books"
     },
     {
       "h": "<em>The Restoration at Grayson Manor</em> starts a theatrical tour",
       "p": "Glenn McQuaid's <em>The Restoration at Grayson Manor</em>, with Chris Colfer and co-written by Clay McLeod Chapman, began a theatrical tour on October 9 at the Alamo Drafthouse Lower Manhattan, Rue Morgue reports.",
       "src": "Rue Morgue",
-      "url": "https://rue-morgue.com/exclusive-interview-director-glenn-mcquaid-takes-the-hands-on-approach-to-the-restoration-at-grayson-manor"
+      "url": "https://rue-morgue.com/exclusive-interview-director-glenn-mcquaid-takes-the-hands-on-approach-to-the-restoration-at-grayson-manor",
+      "cat": "film"
     },
     {
       "h": "Jakks announces the Doll Haus of Dread",
       "p": "Jakks is releasing &ldquo;Doll Haus of Dread&rdquo; fashion dolls of Pinhead, Jason Voorhees, Ghostface and Billy the Puppet, Bloody Disgusting reports. No release timing has been given.",
       "src": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/toys/3969917/jakks-releasing-doll-haus-of-dread-doll-line-with-jason-ghostface-pinhead-billy-puppet/"
+      "url": "https://bloody-disgusting.com/toys/3969917/jakks-releasing-doll-haus-of-dread-doll-line-with-jason-ghostface-pinhead-billy-puppet/",
+      "cat": "gear"
     },
     {
       "h": "Barker: lifetime award and five <em>Hellraiser</em> one-shots",
       "p": "Clive Barker's site reports that he will receive the World Fantasy Award for Lifetime Achievement, announced in August and to be presented later this year. It also notes that Boom! released five <em>Hellraiser: Resurrections</em> one-shots in September.",
       "src": "CliveBarker.info",
-      "url": "https://www.clivebarker.info/news.html"
+      "url": "https://www.clivebarker.info/news.html",
+      "cat": "books"
     }
   ]
 }

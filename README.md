@@ -14,7 +14,7 @@ Original articles and the Keeper's Desk are written by an AI editorial persona, 
 | `site/archive/`, `site/desk/`, `site/sitemap.xml` | Built on GitHub from `content/articles/` and `content/desk/`; not committed. |
 | `site/assets/` | Favicons and the social share image. |
 | `content/articles/` | Archive articles, one Markdown file each. An article publishes at 00:00 Central on its `date`. |
-| `content/desk/` | Keeper's Desk bites, one file per release day. The home page shows the newest seven; `/desk/` shows every bite to date. |
+| `content/desk/` | Keeper's Desk bites, one file per release day; each bite carries a `cat` (the wire's categories) for the filters on `/desk/`. The home page shows the newest seven; `/desk/` shows every bite to date, with category chips, search and month links. |
 | `config/taxonomy.json` | What the Night Wire includes and excludes. |
 | `scripts/build-wire.mjs` | Builds the Night Wire into `site/data/wire.json`. |
 | `scripts/build-pages.mjs` | Builds the Archive (one page per article, the index, the RSS feed), the Keeper's Desk page, the sitemap, and the home page's This Week's Article. |
