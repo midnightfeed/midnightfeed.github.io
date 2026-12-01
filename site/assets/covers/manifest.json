@@ -58,5 +58,15 @@
     "edition": "https://archive.org/details/warrencreepy-145",
     "cover_id": null,
     "verified": true
+  },
+  "wellman-balladeer-baen": {
+    "file": "wellman-balladeer-baen.jpg",
+    "title": "John the Balladeer",
+    "imprint": "Baen",
+    "publisher": "Baen Books",
+    "date": "July 1, 1988",
+    "edition": "https://openlibrary.org/books/OL7661194M",
+    "cover_id": 6456742,
+    "verified": false
   }
 }
