@@ -486,58 +486,6 @@ nav.mainnav button[aria-current="page"], nav.mainnav a[aria-current="page"] { co
 .inline-cta p { margin: 0 0 12px; font-size: 16px; }
 
 /* ---------- gallery page ---------- */
-/* ---------- the pod people ---------- */
-.hosts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-@media (max-width: 720px) { .hosts { grid-template-columns: 1fr; } }
-.hostcard {
-  display: grid; grid-template-columns: 58px minmax(0,1fr); gap: 16px; align-items: start;
-  border: var(--rule-w) solid var(--rule); border-radius: var(--radius); padding: 18px; background: var(--panel);
-}
-.site[data-skin="gothic"] .hostcard { background: transparent; }
-.hostcard .sigil {
-  width: 58px; aspect-ratio: 1; border: 1px solid var(--rule); border-radius: var(--radius);
-  display: grid; place-items: center; font-family: var(--f-kicker); font-weight: 700;
-  font-size: 20px; letter-spacing: .04em; color: var(--gold);
-  background: color-mix(in srgb, var(--gold) 10%, transparent);
-}
-.hostcard .sigil.alt { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
-.hostcard .who {
-  display: block; margin-bottom: 6px; font-family: var(--f-kicker); text-transform: uppercase;
-  letter-spacing: .12em; font-size: 11.5px; color: var(--ink);
-}
-.hostcard p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--dim); }
-
-.ep { padding: 22px 0; border-bottom: var(--rule-w) solid var(--rule); }
-.ep.latest {
-  border: var(--rule-w) solid var(--gold); border-radius: var(--radius);
-  padding: 22px; margin-bottom: 14px; background: color-mix(in srgb, var(--gold) 6%, transparent);
-}
-.ep-top { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; margin-bottom: 6px; }
-.ep h3 { margin: 0 0 8px; font-size: 20px; line-height: 1.24; font-weight: 700; text-wrap: balance; }
-.site[data-skin="gothic"] .ep h3 { font-size: 23px; font-weight: 600; }
-.ep .blurb { margin: 0 0 14px; color: var(--dim); font-size: 15.5px; max-width: 70ch; }
-.player { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.playbtn {
-  width: 42px; height: 42px; flex: none; border-radius: 50%; cursor: pointer;
-  border: 1px solid var(--gold); background: color-mix(in srgb, var(--gold) 14%, transparent);
-  color: var(--gold); display: grid; place-items: center; font-size: 13px; line-height: 1; padding: 0;
-}
-.playbtn:hover { background: color-mix(in srgb, var(--gold) 26%, transparent); }
-.playbtn[aria-pressed="true"] { background: var(--gold); color: var(--bg); }
-.bar { flex: 1 1 180px; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--muted) 30%, transparent); overflow: hidden; }
-.bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .3s linear; }
-.ep .dur { font-family: var(--f-kicker); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-variant-numeric: tabular-nums; }
-.notesbtn {
-  appearance: none; background: none; border: 0; cursor: pointer; padding: 0;
-  font-family: var(--f-kicker); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim);
-}
-.notesbtn:hover { color: var(--gold); }
-.shownotes { margin: 16px 0 0; padding: 16px 0 0; border-top: 1px dashed color-mix(in srgb, var(--muted) 40%, transparent); }
-.shownotes h4 { margin: 0 0 8px; font-family: var(--f-kicker); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-.shownotes ul { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 7px; font-size: 15px; }
-.shownotes a { color: var(--dim); }
-.shownotes a:hover { color: var(--gold); }
-
 .gal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 22px 18px; }
 .gal-item { cursor: pointer; background: none; border: 0; padding: 0; text-align: left; color: inherit; font: inherit; }
 .gal-item .cap { display: block; margin-top: 9px; font-family: var(--f-kicker); font-size: 10.5px; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); line-height: 1.55; }

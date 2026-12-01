@@ -10,3 +10,6 @@ Thumbs.db
 # Built on GitHub by scripts/build-pages.mjs; never committed
 site/archive/
 site/sitemap.xml
+
+# Built on GitHub by scripts/build-pages.mjs; never committed
+site/desk/

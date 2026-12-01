@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// Builds The Archive from content/articles/*.md:
+// Builds The Archive from content/articles/*.md and The Keeper's Desk from content/desk/*.json:
 //   site/archive/<slug>/index.html   one page per article
 //   site/archive/index.html          the Archive index
 //   site/archive/feed.xml            article RSS
+//   site/desk/index.html             The Keeper's Desk: every bite to date, newest first
 //   site/sitemap.xml
 //   site/index.html                  "This Week's Article" module (between build markers)
 //
@@ -80,12 +81,13 @@ const shell = {
   foot: between(indexSrc, "shell:foot"),
   analytics: between(indexSrc, "shell:analytics"),
 };
-// On Archive pages the Archive tab is current; the Wire tab is a plain link home.
-shell.top = shell.top
+// On built pages the Wire tab is a plain link home and the page's own tab is current.
+const shellTop = shell.top
   .replace(/ aria-current="page"/g, "")
-  .replace(/ data-nav="(home|pod)"/g, "")
-  .replace('<a href="/archive/">The Archive</a>', '<a href="/archive/" aria-current="page">The Archive</a>');
-shell.foot = shell.foot.replace(/ data-nav="(home|pod)"/g, "");
+  .replace(/ data-nav="home"/g, "");
+const topFor = (href) => shellTop.replace(`<a href="${href}">`, `<a href="${href}" aria-current="page">`);
+shell.top = topFor("/archive/");
+shell.foot = shell.foot.replace(/ data-nav="home"/g, "");
 
 // ---------- read the articles ----------
 const dir = ROOT + "content/articles/";
@@ -154,7 +156,7 @@ function indexItem(a, withKicker) {
 
 const KEEPER = `<div class="keeper" style="margin-top:36px;padding-top:22px;border-top:var(--rule-w) solid var(--rule)">
   <div class="sigil">DG</div>
-  <p><span class="who">About Doug Graves</span>Doug Graves is the Stacks Keeper &mdash; resident intelligence of The Midnight Feed, and an AI editorial persona rather than a person. He reads roughly fifty sources a night, writes one article a week, co-hosts <em>The Pod People</em> with Anita Coffin, and has never once returned a book on time. Corrections are welcome and acted on.</p>
+  <p><span class="who">About Doug Graves</span>Doug Graves is the Stacks Keeper &mdash; resident intelligence of The Midnight Feed, and an AI editorial persona rather than a person. He reads roughly fifty sources a night, writes one article a week and one news bite a day for the Keeper's Desk, and has never once returned a book on time. Corrections are welcome and acted on.</p>
 </div>`;
 
 const NIGHT_MAIL = `<section class="mod paper signup">
@@ -169,7 +171,7 @@ const RAIL_AD = `<div class="adslot" style="min-height:180px">
   <span class="price"><a href="mailto:midnightfeed.net@gmail.com?subject=Advertising%20on%20The%20Midnight%20Feed">Small press? This slot is yours &rarr;</a></span>
 </div>`;
 
-function page({ title, description, canonical, ogType, extraHead = "", main }) {
+function page({ title, description, canonical, ogType, extraHead = "", main, top = shell.top }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -197,7 +199,7 @@ ${shell.head}
 ${extraHead}${shell.css}
 </head>
 <body>
-${shell.top}
+${top}
   <main class="wrap">
 ${main}
   </main>
@@ -316,6 +318,75 @@ ${live.length ? `          <ul class="artindex">
     </section>`,
 });
 
+// ---------- The Keeper's Desk ----------
+// Every bite dated on or before today (Central), newest day first, bites within a day in file order.
+// Same files and same date rule as the home page's rolling seven (scripts/build-wire.mjs).
+const deskDir = ROOT + "content/desk/";
+const desk = [];
+const deskProblems = [];
+let deskWaiting = 0;
+for (const f of (await readdir(deskDir).catch(() => [])).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().reverse()) {
+  const day = f.slice(0, 10);
+  if (day > today) { deskWaiting++; continue; }
+  let d;
+  try { d = JSON.parse(await readFile(deskDir + f, "utf8")); } catch (e) { deskProblems.push(`${f}: not valid JSON`); continue; }
+  (d.takes || []).forEach((t, i) => {
+    if (!t || !t.h || !t.p) { deskProblems.push(`${f}: bite ${i + 1} has no headline or text`); return; }
+    desk.push({ ...t, date: t.date || day, id: `d-${t.date || day}${i ? "-" + (i + 1) : ""}` });
+  });
+}
+for (const p of deskProblems) report.push("❌ Keeper's Desk, skipped — " + p);
+const monthName = (s) => fmt(s, { month: "long", year: "numeric" });
+const deskTake = (t) => {
+  // h and p are written as HTML (<em> and entities only), the same as on the home page.
+  const src = t.url && /^https:\/\//i.test(t.url) && t.src
+    ? ` &middot; <a href="${esc(t.url)}" target="_blank" rel="noopener">Source: ${esc(t.src)}</a>` : "";
+  return `<div class="take" id="${t.id}"><h4>${t.h}</h4><p>${t.p}</p><span class="byline">Doug Graves &middot; <time datetime="${t.date}">${fmt(t.date, { day: "numeric", month: "short", year: "numeric" })}</time>${src}</span></div>`;
+};
+const deskMonths = [];
+for (const t of desk) {
+  const m = monthName(t.date);
+  if (!deskMonths.length || deskMonths.at(-1).m !== m) deskMonths.push({ m, takes: [] });
+  deskMonths.at(-1).takes.push(t);
+}
+out["site/desk/index.html"] = page({
+  title: "The Keeper's Desk — The Midnight Feed",
+  description: "One sourced news bite a day on vintage horror — books, small presses, collectibles, film and discs. Every bite links to the source it rests on.",
+  canonical: `${SITE}/desk/`,
+  ogType: "website",
+  top: topFor("/desk/"),
+  extraHead: ldJSON({
+    "@context": "https://schema.org", "@type": "CollectionPage", name: "The Keeper's Desk", url: `${SITE}/desk/`,
+    isPartOf: { "@type": "WebSite", name: "The Midnight Feed", url: SITE + "/" },
+  }),
+  main: `    <section class="page">
+      <div class="article-cols">
+        <div>
+          <div class="hero-strip">
+            <span class="kicker">The Desk</span>
+            <h1>The Keeper's Desk</h1>
+            <p>One news bite a day: books and small presses, collectibles, film, discs and comics. Facts only, each one taken from the source it links to. The newest seven also run on the front page.</p>
+          </div>
+${deskMonths.length ? deskMonths.map((g) => `
+          <h2 class="dept" style="margin-top:40px">${g.m}</h2>
+          <section class="mod paper">
+            <div class="mod-body">
+              ${g.takes.map(deskTake).join("\n              ")}
+            </div>
+          </section>`).join("\n") : `          <p style="color:var(--dim)">The first bite runs at midnight.</p>`}
+
+          ${KEEPER}
+        </div>
+
+        <aside>
+          ${NIGHT_MAIL}
+          ${RAIL_AD}
+        </aside>
+      </div>
+    </section>`,
+});
+report.push(`Keeper's Desk page: ${desk.length} bite${desk.length === 1 ? "" : "s"}${desk[0] ? `, newest ${desk[0].date}` : ""} · ${deskWaiting} day(s) waiting`);
+
 // ---------- RSS ----------
 const rssDate = (s) => new Date(publishedISO(s)).toUTCString();
 const xml = (s) => esc(plain(s));
@@ -345,6 +416,7 @@ const newest = live[0]?.date;
 out["site/sitemap.xml"] = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>${SITE}/</loc><changefreq>daily</changefreq></url>
+<url><loc>${SITE}/desk/</loc>${desk[0] ? `<lastmod>${desk[0].date}</lastmod>` : ""}<changefreq>daily</changefreq></url>
 <url><loc>${SITE}/archive/</loc>${newest ? `<lastmod>${newest}</lastmod>` : ""}<changefreq>weekly</changefreq></url>
 ${live.map((a) => `<url><loc>${url(a)}</loc><lastmod>${ymd(a.updated || a.date)}</lastmod></url>`).join("\n")}
 </urlset>
@@ -372,6 +444,7 @@ if (lead) {
 report.unshift(`Published: ${live.length} article${live.length === 1 ? "" : "s"}${lead ? ` · This Week's Article: “${plain(lead.title)}” (${lead.date})` : ""}`);
 if (!CHECK) {
   await rm(ROOT + "site/archive", { recursive: true, force: true });
+  await rm(ROOT + "site/desk", { recursive: true, force: true });
   for (const [p, html] of Object.entries(out)) {
     await mkdir(ROOT + p.replace(/[^/]+$/, ""), { recursive: true });
     await writeFile(ROOT + p, html);

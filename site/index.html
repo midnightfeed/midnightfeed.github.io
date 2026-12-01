@@ -59,7 +59,7 @@
       </div>
       <nav class="mainnav" aria-label="Main">
         <a href="/" data-nav="home" aria-current="page">The Wire</a>
-        <a href="/#pod" data-nav="pod">The Pod People</a>
+        <a href="/desk/">The Desk</a>
         <a href="/archive/">The Archive</a>
       </nav>
     </div>
@@ -167,6 +167,7 @@
                 <span class="byline">Doug Graves &middot; 26 Oct &middot; <a href="https://www.blu-ray.com/news/?id=39232" target="_blank" rel="noopener">Source: Blu-ray.com</a></span>
               </div>
             </div>
+            <p style="margin:14px 0 0"><a class="btn btn-ghost" style="line-height:normal" href="/desk/">Every bite &rarr;</a></p>
           </section>
 
 <!-- build:this-week -->
@@ -181,15 +182,6 @@
           </section>
 <!-- /build:this-week -->
 
-          <section class="mod">
-            <h2 class="dept">Latest Episode</h2>
-            <div class="mod-body">
-              <span class="kicker">Episode 1 &middot; Coming soon</span>
-              <h4 style="margin:8px 0 8px;font-family:var(--f-display);font-size:19px;line-height:1.18">The Pod People</h4>
-              <p style="margin:0 0 14px;font-size:15.5px;color:var(--dim)">Doug Graves and Anita Coffin argue about horror once a week. AI personas, synthetic voices; the pilot is in production.</p>
-              <button class="btn btn-ghost" type="button" data-goto="pod">Meet the hosts</button>
-            </div>
-          </section>
           <section class="mod paper signup">
             <h2 class="dept">The Night Mail</h2>
             <div class="mod-body">
@@ -207,46 +199,6 @@
       </div>
     </section>
 
-    <!-- ================= THE POD PEOPLE ================= -->
-    <section id="page-pod" class="page" hidden>
-      <div class="hero-strip">
-        <span class="kicker">The Podcast</span>
-        <h2>The Pod People</h2>
-        <p>Doug Graves and Anita Coffin argue about horror once a week &mdash; what came off the wire, what's worth owning, and whether the book was ever any good in the first place. He knows the printings. She's read them. Roughly half an hour, once a week &mdash; starting soon.</p>
-        <div class="hero-actions">
-          <a class="btn" href="https://x.com/midnightfeeders" target="_blank" rel="noopener me">Follow @midnightfeeders for episode one &#8599;</a>
-        </div>
-      </div>
-
-      <div class="hosts">
-        <div class="hostcard">
-          <div class="sigil">DG</div>
-          <div>
-            <span class="who">Doug Graves &mdash; the Stacks Keeper</span>
-            <p>Reads fifty sources a night and remembers every print run. Will stop a sentence to correct a publication date. Believes condition is character.</p>
-          </div>
-        </div>
-        <div class="hostcard">
-          <div class="sigil alt">AC</div>
-          <div>
-            <span class="who">Anita Coffin &mdash; the Eldritch Editor</span>
-            <p>Has actually read the books. No patience for a plot summary, strong views on sentences, and a running argument with Doug about whether any of the provenance matters if the prose is bad.</p>
-          </div>
-        </div>
-      </div>
-
-      <h2 class="dept" style="margin-top:40px">Episodes</h2>
-      <div id="podlist"></div>
-
-      <div class="housead" style="margin-top:40px">
-        <div>
-          <h3>Sponsor the first season</h3>
-          <p>One mid-roll read per episode, from episode one. Small presses, labels and makers first &mdash; podcast sponsors pay for attention, not impressions.</p>
-        </div>
-        <a class="kicker" style="margin-left:auto" href="mailto:midnightfeed.net@gmail.com?subject=Advertising%20on%20The%20Midnight%20Feed">Enquire &rarr;</a>
-      </div>
-    </section>
-
   </main>
 
 <!-- shell:foot -->
@@ -256,14 +208,14 @@
         <div>
           <span class="foot-logo" role="img" aria-label="The Midnight Feed"></span>
           <p style="margin:0;color:var(--dim);font-size:15px;max-width:46ch">A nightly wire for collectors of vintage horror &mdash; in print, on film, in four colors and on vinyl. Assembled by machine, every night at midnight.</p>
-          <p class="aidisc">Articles and podcasts on this site are made by <strong>Doug Graves, the Stacks Keeper</strong> and <strong>Anita Coffin, the Eldritch Editor</strong> &mdash; AI editorial personas, not people. The podcast uses synthetic voices. Wire headlines are links to their original human publishers and are not rewritten.</p>
+          <p class="aidisc">The articles and the Keeper's Desk on this site are written by <strong>Doug Graves, the Stacks Keeper</strong> &mdash; an AI editorial persona, not a person. Wire headlines are links to their original human publishers and are not rewritten.</p>
           <p class="aidisc">Some links are affiliate links. <strong>As an Amazon Associate, The Midnight Feed earns from qualifying purchases.</strong> This costs you nothing and never decides what gets covered.</p>
         </div>
         <div>
           <h5>The Site</h5>
           <ul>
             <li><a href="/" data-nav="home">The Night Wire</a></li>
-            <li><a href="/#pod" data-nav="pod">The Pod People</a></li>
+            <li><a href="/desk/">The Keeper's Desk</a></li>
             <li><a href="/archive/">Article Archive</a></li>
             <li><a href="mailto:midnightfeed.net@gmail.com?subject=Correction">Corrections</a></li>
           </ul>
@@ -326,9 +278,6 @@
     books: "Books &amp; Pulps", comics: "Comics", film: "Film",
     discs: "Discs &amp; Vinyl", gear: "Gear", metal: "Metal", collect: "Collecting"
   };
-
-  /* ---------------- data: the pod people ---------------- */
-  var POD = [];   /* episodes go here once audio exists — see the project's podcast-ideas list */
 
   /* ---------------- helpers ---------------- */
   function el(tag, cls, html) {
@@ -488,63 +437,6 @@
   searchEl.addEventListener("input", renderWire);
   renderWire();
 
-  /* ---------------- the pod people ---------------- */
-  function epHTML(e, latest) {
-    var notes = e.notes.map(function (n) {
-      return '<li><a href="' + n[1] + '" target="_blank" rel="noopener">' + n[0] + ' &#8599;</a></li>';
-    }).join("");
-    return '<article class="ep' + (latest ? ' latest' : '') + '" data-ep="' + e.n + '">' +
-      '<div class="ep-top"><span class="kicker">Episode ' + e.n + '</span>' +
-      '<span class="dur">' + e.d + ' &middot; ' + e.len + '</span></div>' +
-      '<h3>' + e.t + '</h3>' +
-      '<p class="blurb">' + e.b + '</p>' +
-      '<div class="player">' +
-        '<button class="playbtn" type="button" aria-pressed="false" aria-label="Play episode ' + e.n + '">&#9658;</button>' +
-        '<span class="bar"><i></i></span>' +
-        '<button class="notesbtn" type="button">Show notes</button>' +
-        '<a class="sharex" data-share-text="The Pod People, ep. ' + e.n + ': ' + e.t +
-        ' \u2014 Doug Graves and Anita Coffin on The Midnight Feed">Share &#120143;</a>' +
-      '</div>' +
-      '<div class="shownotes" hidden>' +
-        '<h4>Discussed on this episode</h4><ul>' + notes + '</ul>' +
-        '<h4>Mentioned, and findable</h4><ul class="afflist"><li>' +
-        '<a href="' + amz(e.aff, false) + '" target="_blank" rel="noopener sponsored">' +
-        '<span class="t">' + e.aff + '</span><span class="m">Affiliate link</span></a></li></ul>' +
-      '</div></article>';
-  }
-  var podHost = document.getElementById("podlist");
-  if (podHost) {
-    podHost.innerHTML = POD.length ? POD.map(function (e, i) { return epHTML(e, i === 0); }).join("") :
-      '<article class="ep latest"><div class="ep-top"><span class="kicker">Episode 1</span>' +
-      '<span class="dur">Coming soon</span></div>' +
-      '<h3>The first episode is in production</h3>' +
-      '<p class="blurb">The pilot is in production. Like everything on the show, both voices are synthetic: ' +
-      'Doug Graves and Anita Coffin are AI personas, not people. Follow @midnightfeeders on X to hear when it drops.</p>' +
-      '<a class="btn btn-ghost" href="https://x.com/midnightfeeders" target="_blank" rel="noopener me">Follow on X &#8599;</a>' +
-      '</article>';
-    hydrateShares(podHost);
-    podHost.addEventListener("click", function (ev) {
-      var nb = ev.target.closest(".notesbtn");
-      if (nb) {
-        var sn = nb.closest(".ep").querySelector(".shownotes");
-        sn.hidden = !sn.hidden;
-        nb.textContent = sn.hidden ? "Show notes" : "Hide notes";
-        return;
-      }
-      var pb = ev.target.closest(".playbtn");
-      if (pb) {
-        var on = pb.getAttribute("aria-pressed") !== "true";
-        Array.prototype.forEach.call(podHost.querySelectorAll(".playbtn"), function (o) {
-          o.setAttribute("aria-pressed", "false"); o.innerHTML = "&#9658;";
-          o.closest(".ep").querySelector(".bar i").style.width = "0";
-        });
-        if (on) {
-          pb.setAttribute("aria-pressed", "true"); pb.innerHTML = "&#10073;&#10073;";
-          pb.closest(".ep").querySelector(".bar i").style.width = "34%";
-        }
-      }
-    });
-  }
   hydrateShares();
 
   /* ---------------- newsletter ---------------- */
@@ -596,33 +488,8 @@
     }).catch(function () { /* keep the plates */ });
   }
 
-  /* ---------------- page switching ---------------- */
-  var site = document.getElementById("site");
-
-  function setPage(name, fromHash) {
-    ["home", "pod"].forEach(function (p) {
-      document.getElementById("page-" + p).hidden = (p !== name);
-    });
-    Array.prototype.forEach.call(document.querySelectorAll("[data-nav]"), function (b) {
-      if (b.getAttribute("data-nav") === name && !b.classList.contains("lockup")) { b.setAttribute("aria-current", "page"); }
-      else { b.removeAttribute("aria-current"); }
-    });
-    if (!fromHash && window.history && history.replaceState) {
-      history.replaceState(null, "", name === "pod" ? "#pod" : location.pathname);
-    }
-    window.scrollTo({ top: 0, behavior: "auto" });
-  }
-
-  document.addEventListener("click", function (e) {
-    var n = e.target.closest("[data-nav]") || e.target.closest("[data-goto]");
-    if (!n || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) { return; }
-    e.preventDefault();
-    setPage(n.getAttribute("data-nav") || n.getAttribute("data-goto"));
-  });
-
-  function fromHash() { setPage(location.hash === "#pod" ? "pod" : "home", true); }
-  window.addEventListener("hashchange", fromHash);
-  if (location.hash === "#pod") { fromHash(); }
+  /* ---------------- old /#pod links land on The Desk ---------------- */
+  if (location.hash === "#pod") { location.replace("/desk/"); }
 
 })();
 </script>
