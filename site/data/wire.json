@@ -1,24 +1,408 @@
 {
-  "built_at": "2026-12-01T23:38:34.458Z",
-  "built_for": "2026-12-01",
+  "built_at": "2026-12-03T04:46:28.554Z",
+  "built_for": "2026-12-02",
   "lead": {
-    "id": "f8a323389117080374eebf0e31d3a3928192df01",
-    "title": "Stephen King’s Scariest Witches Set the Stage for His Upcoming Novel ‘1968’",
-    "source": "Bloody Disgusting",
-    "url": "https://bloody-disgusting.com/editorials/3977171/stephen-kings-scariest-witches-set-the-stage-for-his-upcoming-novel-1968",
-    "category": "books",
-    "published": "2026-12-01T22:24:45.000Z",
-    "snippet": "Over the course of his unprecedented career, Stephen King has put his stamp on nearly every subgenre horror has to offer. But the world-famous author has surprisingly few stories about witches. This…",
+    "id": "cf3c21f5e4d7309998519bab1fef883c8238ba3e",
+    "title": "FORBIDDEN's CRAIG LOCICERO On Fan Reception To Self-Titled Album: 'It's A Great Honor To Have People Welcome Us Back'",
+    "source": "Blabbermouth",
+    "url": "https://blabbermouth.net/news/forbiddens-craig-locicero-on-fan-reception-to-self-titled-album-its-a-great-honor-to-have-people-welcome-us-back",
+    "category": "metal",
+    "published": "2026-12-02T19:48:05.000Z",
+    "snippet": "San Francisco Bay Area thrash metal veterans FORBIDDEN have opened up about the enthusiastic reception to their newly released, self-titled comeback album — their first full-length studio effort in…",
     "matched": [
-      "Stephen King"
+      "Forbidden"
     ],
     "classic": true,
-    "why": "Stephen King",
+    "why": "Forbidden",
     "amazon_query": null,
-    "lead_rule": "writer: Stephen King (top tier)",
-    "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/Wizard-and-glass.jpg?resize=1024%2C609&ssl=1"
+    "lead_rule": "metal crossover: It (top tier)",
+    "image": "https://assets.blabbermouth.net/media/forbiddendisturbingdec2026_420x237.jpg"
   },
   "items": [
+    {
+      "id": "535571ddabf280068843a8d0fb5024155052d06a",
+      "title": "“VIOLENT NIGHT 2” is a less potent Christmas punch",
+      "source": "Rue Morgue",
+      "url": "https://rue-morgue.com/violent-night-2-is-a-less-potent-christmas-punch",
+      "category": "film",
+      "published": "2026-12-02T23:58:29.000Z",
+      "snippet": "It was never going to be anything but R-rated, yet there’s a pervasive feeling of PG-13 watering-down.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "15f32daeedc68df785eb97c64f511315ff155c5a",
+      "title": "Krampus, Grýla and the Yule Cat: The Monsters Behind Christmas",
+      "source": "iHorror",
+      "url": "https://ihorror.com/krampus-gryla-yule-cat-christmas-monsters",
+      "category": "film",
+      "published": "2026-12-02T23:19:24.000Z",
+      "snippet": "Krampusnacht is December 5. Here is the history behind Krampus, Iceland's ogress Grýla, the man-eating Yule Cat and the Welsh Mari Lwyd.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "bb45e35e47c429c3097476c2c387b3cd90b089a2",
+      "title": "‘The Gallerist’s Natalie Portman and Cathy Yan on Turning a Corpse Into a Work of Art [Interview]",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/movie/3977338/the-gallerist-natalie-portman-cathy-yan-interview",
+      "category": "film",
+      "published": "2026-12-02T22:57:40.000Z",
+      "snippet": "Horror fans know better than anyone that beauty is in the eye of the beholder. What might appear as repugnant and disgusting to one person can be seen as high art to someone entirely different. The…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "4b9fb9c30a1a7b889bfaeb76612b7d8a6be05f5f",
+      "title": "FIXATION Review: A Disorienting, Frustrating Puzzle Box Of A Movie",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/review-fixation-mercedes-bryce-morgan",
+      "category": "film",
+      "published": "2026-12-02T22:30:47.000Z",
+      "snippet": "The latest film released by Mercedes Bryce Morgan, FIXATION, was actually filmed before her breakthrough BONE LAKE, and we think we know why it sat dormant for four years.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "235140e14b5480b8ec051227aae41ee8f11f9f20",
+      "title": "Japanese Fertility Horror ‘In the Box’ Wins ATF x EST N8 Horror Pitch in Singapore (EXCLUSIVE)",
+      "source": "Variety",
+      "url": "https://variety.com/2026/film/markets-festivals/japanese-fertility-horror-in-the-box-wins-atf-est-n8-horror-pitch-1236963700",
+      "category": "film",
+      "published": "2026-12-02T22:26:07.000Z",
+      "snippet": "“In the Box,” a Japanese horror feature about a couple unable to conceive who find a terrible price attached to parenthood, took the top prize Dec. 2 at the third ATF x EST N8 Horror Pitch, staged…",
+      "matched": [],
+      "classic": false,
+      "why": "horror subject",
+      "amazon_query": null
+    },
+    {
+      "id": "92038dc99b3f4c316b5def9bbf4c9b0116d51d6a",
+      "title": "Review: THE HOLY BOY is a Sluggish Ode To Heartbreak",
+      "source": "Daily Dead",
+      "url": "https://dailydead.com/review-the-holy-boy-is-a-sluggish-ode-to-heartbreak",
+      "category": "film",
+      "published": "2026-12-02T22:14:34.000Z",
+      "snippet": "Italian filmmaker Paolo Strippoli burst onto the scene with Netflix’s A Classic Horror Story, a confidently directed mixed-bag slasher sendup. His current festival darling, The Spiral, has officially…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "c66896d07dbf49b1185289f70dde0d6b1efcd5a0",
+      "title": "RIOT V Bassist DON VAN STAVERN Talks Vocalist Transition And Upcoming 18th Studio Album",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/riot-v-bassist-don-van-stavern-talks-vocalist-transition-and-upcoming-18th-studio-album",
+      "category": "metal",
+      "published": "2026-12-02T22:05:30.000Z",
+      "snippet": "RIOT V bassist Don Van Stavern has opened up about the sudden departure of longtime frontman Todd Michael Hall, how Italian singer-guitarist Valentino Francavilla stepped in to save the band's 2026…",
+      "matched": [
+        "Riot V"
+      ],
+      "classic": true,
+      "why": "Riot V",
+      "amazon_query": null
+    },
+    {
+      "id": "ec829ddee42b28e4b8f4f250c951cbbe2a7a9430",
+      "title": "CONFIRMED: There Will Be Horror In Magic: The Gathering’s Upcoming Set NAUCTIS: THE SUNKEN REALM",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/magic-the-gathering-nauctis-sunken-realm-horror-confirmed",
+      "category": "film",
+      "published": "2026-12-02T21:30:15.000Z",
+      "snippet": "Magic: The Gathering’s upcoming set Nauctis: The Sunken Realm is both the cute, cuddly animals of Bloomburrow and the haunting terror of Duskmourn but set underwater?!? You have our attention.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "cf3c21f5e4d7309998519bab1fef883c8238ba3e",
+      "title": "FORBIDDEN's CRAIG LOCICERO On Fan Reception To Self-Titled Album: 'It's A Great Honor To Have People Welcome Us Back'",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/forbiddens-craig-locicero-on-fan-reception-to-self-titled-album-its-a-great-honor-to-have-people-welcome-us-back",
+      "category": "metal",
+      "published": "2026-12-02T19:48:05.000Z",
+      "snippet": "San Francisco Bay Area thrash metal veterans FORBIDDEN have opened up about the enthusiastic reception to their newly released, self-titled comeback album — their first full-length studio effort in…",
+      "matched": [
+        "Forbidden"
+      ],
+      "classic": true,
+      "why": "Forbidden",
+      "amazon_query": null
+    },
+    {
+      "id": "5ea6334672714096932ee6ce02846d99101c6762",
+      "title": "IRON MAIDEN - Somewhere Back In Time (The Best Of 1980-1989) Available On Sky Blue & Sand Double Vinyl In January",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdFg1MzdYcUNEYWtYZjVCYWIzNDFTdXNKME9YYU5NQW95SjVvOUpPdjBSejRVelRkdHFYY2w3ZkRJQzVfTGhlQ3FPaGROc041UkhnVUIyUW5ZX0hoMnpYV2w4Zjg4eExoTmduS2Y0UlhFTExqYkQ3SlZlcVc1a1Z4NlZPVGVkSzI0TWhYdnNQaHVYMXJJdVlMT3N4TzBELTVQNkpUdmdkSnNqbEdVYnMwcl9FY1EzUWozZW1zVEozMFZFTEhHU1VzNnF3RmhkLW5iZUE?oc=5",
+      "category": "metal",
+      "published": "2026-12-02T19:27:34.000Z",
+      "snippet": "",
+      "matched": [
+        "Iron Maiden"
+      ],
+      "classic": true,
+      "why": "Iron Maiden",
+      "amazon_query": null
+    },
+    {
+      "id": "d4f3ea1c7cd230dad8abcef4adbcd74902c8da2f",
+      "title": "NEVERMORE Is 'Hoping To Have A New Single' Out By Start Of Spring 2027 European Tour",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/nevermore-is-hoping-to-have-a-new-single-out-by-start-of-spring-2027-european-tour",
+      "category": "metal",
+      "published": "2026-12-02T18:42:31.000Z",
+      "snippet": "NEVERMORE guitarist Jeff Loomis and drummer Van Williams have opened up about the Seattle progressive thrash stalwarts' triumphant return to the stage in 2026 after nearly 15 years away, revealing…",
+      "matched": [
+        "Nevermore"
+      ],
+      "classic": true,
+      "why": "Nevermore",
+      "amazon_query": null
+    },
+    {
+      "id": "970677148587e87e0909e8e76ca88ab68a842025",
+      "title": "(DARK) ARTS AND CRAFTS: THE WORKS OF GLASS SPIDER CURIO",
+      "source": "Rue Morgue",
+      "url": "https://rue-morgue.com/dark-arts-and-crafts-the-works-of-glass-spider-curio",
+      "category": "film",
+      "published": "2026-12-02T18:31:47.000Z",
+      "snippet": "The artist reflects on her unique approach to the darker side of life.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "1e3e6e301c28220a25aac6c8b2ff7198e29c534e",
+      "title": "THE DEVILS Has Some New Competition In Trailer For Religious Horror VISITATION",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/visitation-trailer-olivia-cooke",
+      "category": "film",
+      "published": "2026-12-02T18:30:15.000Z",
+      "snippet": "HOUSE OF THE DRAGON star Olivia Cooke leads the trailer for VISITATION, the latest horror film from EYES OF MY MOTHER director Nicholas Pesce.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "c462d4b894074e60a745ede5243b534cb3478c89",
+      "title": "Twisted Thriller “Hollywoods,” Featuring Terrifier’s David Howard Thornton, Hits Digital",
+      "source": "Rue Morgue",
+      "url": "https://rue-morgue.com/twisted-thriller-hollywoods-featuring-terrifiers-david-howard-thornton-hits-digital",
+      "category": "film",
+      "published": "2026-12-02T18:23:09.000Z",
+      "snippet": "Serena Reynolds' psychological horror about fame hunger in the wilderness is out now from The Horror Collective, including on its BloodStream service.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "497d62d3795f0829a39cb435023f226fa002e577",
+      "title": "‘Fire in the Sky’ Getting All-New Collector’s Edition 4K Ultra HD Blu-ray From Shout Factory",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/movie/3977301/fire-in-the-sky-new-4k-blu-ray",
+      "category": "discs",
+      "published": "2026-12-02T18:18:25.000Z",
+      "snippet": "Aliens and UFOs have been a popular topic in sci-fi for decades. While the ’50s brought us movies like The Day the Earth Stood Still and War of the Worlds, it was arguably Steven Spielberg‘s 1977…",
+      "matched": [],
+      "classic": true,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "667d91152a7411c266070db28d18b57238a89c53",
+      "title": "JASON MCMASTER's New Band HOT SHÖT Readies Self-Titled Debut Album, Featuring Lyrics Written By MOTÖRHEAD's LEMMY KILMISTER",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/jason-mcmasters-new-band-hot-shot-readies-self-titled-debut-album-featuring-lyrics-written-by-motorheads-lemmy-kilmister",
+      "category": "metal",
+      "published": "2026-12-02T18:06:59.000Z",
+      "snippet": "HOT SHÖT — the hard rock outfit uniting DANGEROUS TOYS and WATCHTOWER vocalist Jason McMaster with former DIRTY LOOKS members Paul Lidel (guitar) and Jack Pyers (bass), BROKEN TEETH guitarist Dave…",
+      "matched": [
+        "Motörhead"
+      ],
+      "classic": true,
+      "why": "Motörhead",
+      "amazon_query": null
+    },
+    {
+      "id": "2dd4b61118f025f83f9506d35cb7886f40cf141b",
+      "title": "Full Moon Brings Eerie Cult Classic “Tourist Trap” Back to VHS in January",
+      "source": "Rue Morgue",
+      "url": "https://rue-morgue.com/full-moon-brings-eerie-cult-classic-tourist-trap-back-to-vhs-in-january",
+      "category": "comics",
+      "published": "2026-12-02T18:02:54.000Z",
+      "snippet": "Chuck Connors' telekinetic mannequin nightmare returns to tape, joined on disc by a vengeful sex bot and a resurrected rapper with a cursed boombox.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "bbec18e8aa30a746b0ab0ad0b6374395e5a9d78d",
+      "title": "Say hi to evil Crispin Glover in “THE THIRD PARENT” poster",
+      "source": "Rue Morgue",
+      "url": "https://rue-morgue.com/say-hi-to-evil-crispin-glover-in-the-third-parent-poster",
+      "category": "gear",
+      "published": "2026-12-02T17:56:26.000Z",
+      "snippet": "The creepypasta comes to the big screen next year.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "4997043d101dccd6ce6795c46f944bdeed0e8378",
+      "title": "Folk Horror Anthology “Long Winter Nights” Opens a Sinister Advent Calendar With Season Two",
+      "source": "Rue Morgue",
+      "url": "https://rue-morgue.com/folk-horror-anthology-long-winter-nights-opens-a-sinister-advent-calendar-with-season-two",
+      "category": "comics",
+      "published": "2026-12-02T17:52:00.000Z",
+      "snippet": "A troupe of masked Mummers rolls into a desert town called Celebration, and 25 nights of eerie holiday tales follow, one per night until Christmas.",
+      "matched": [],
+      "classic": true,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "827f0ffbd63ee9ffd0faf8616799c7480cc33e1c",
+      "title": "THIN LIZZY Share Classic \"Johnny The Fox Meets Jimmy The Weed\" Performance Video",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX3NoTXZHWW9BenFMRE9vZUhLOFFJVFJqbzA4TlhyRUxGTnNyeVRYRFZ6WWZkb0pKYmxXZ3laZ0xiMXNEcThPZEF3YjNxaU1xT2F2R1FaM0M5MEEyaVlqVHhRTTBWZU5RWG82bFFmazZTS2hobFEya1lTSDRnUC1KUXVIMWJ5MmppTy1LTUs5djlORXNNWVIwQjZGZ3NFVE1ZS0tyWlJqcW5fTFk?oc=5",
+      "category": "metal",
+      "published": "2026-12-02T17:39:37.000Z",
+      "snippet": "",
+      "matched": [
+        "Thin Lizzy"
+      ],
+      "classic": true,
+      "why": "Thin Lizzy",
+      "amazon_query": null
+    },
+    {
+      "id": "de7edf08e5a629a4e52815c806bc81883224a6f8",
+      "title": "Hail Satan! THE BODY Will Return For Season 2",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/the-body-season-2-netflix",
+      "category": "film",
+      "published": "2026-12-02T17:14:34.000Z",
+      "snippet": "The dance ain’t over just yet.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "e8ac101aaa57367d6bdc026b9bbb7980610af2d3",
+      "title": "Sci-Fi Horror Film, ‘Droid House’ Blu-ray and DVD Dropping into Stockings this Holiday Season",
+      "source": "HorrorNews.net",
+      "url": "https://horrornews.net/186581/sci-fi-horror-film-droid-house-blu-ray-and-dvd-dropping-into-stockings-this-holiday-season",
+      "category": "discs",
+      "published": "2026-12-02T17:00:00.000Z",
+      "snippet": "Just in time for the holidays, Burning Bulb Studio is stuffing stockings with pure terror as the chilling sci-fi thriller Droid House officially arrives on Blu-ray and DVD. Represented by The Movie…",
+      "matched": [],
+      "classic": true,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "4b7ffc09e8a2e4be31650aa48c52e4a31636bfaf",
+      "title": "Green Goblin Returns to LEGO with New Sam Raimi Spider-Man Set",
+      "source": "Bleeding Cool collectibles",
+      "url": "https://bleedingcool.com/collectibles/green-goblin-returns-to-lego-with-new-sam-raimi-spider-man-set",
+      "category": "gear",
+      "published": "2026-12-02T16:22:08.000Z",
+      "snippet": "LEGO Marvel revisits Sam Raimi's original Spider-Man film with Epic Battle: Spider-Man vs. Green Goblin, featuring a new minifigure",
+      "matched": [
+        "Sam Raimi"
+      ],
+      "classic": false,
+      "why": "Sam Raimi",
+      "amazon_query": null
+    },
+    {
+      "id": "e142b2d486c9041772ba02e0e15489b766f3f551",
+      "title": "The Version Of GODZILLA MINUS ZERO We’ve Been Waiting For Is Here",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/godzilla-minus-zero-minus-color",
+      "category": "film",
+      "published": "2026-12-02T16:19:28.000Z",
+      "snippet": "The kaiju king is back, this time in glorious monochrome.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "aa8be31c6bd38d68ab879a6e2c1818bbde7e88bf",
+      "title": "Evil Lives Omnibus Remastered Crowd Funding",
+      "source": "Horror Society",
+      "url": "https://www.horrorsociety.com/2026/12/02/evil-lives-omnibus-remastered-crowd-funding",
+      "category": "comics",
+      "published": "2026-12-02T15:24:11.000Z",
+      "snippet": "https://www.kickstarter.com/projects/1513753746/evil-lives-omnibus-softcover From the twisted mind of horror extraordinaire Bradley Golden comes a 280 plus page Omnibus walking readers through the…",
+      "matched": [],
+      "classic": true,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "74f5b3f1a9b888a48c41d185ee4b50160772e1c1",
+      "title": "Supreme Court hands down judgment in Wicked Vision Limited v Rice",
+      "source": "www.cloisters.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lWTRkX1hneWxiTFJKRDVUWkkzakJMTG1uOWhkdFpPSFRycjUzRXJfNVJYYTZIV1BtY3JlMURwd2xsOGFBUUp0Z2oxTkJMR1BCcjd3dk03bHJ6X1ozNWRaVHJtclltZFgxTGdoeXlpX2o?oc=5",
+      "category": "discs",
+      "published": "2026-12-02T14:04:46.000Z",
+      "snippet": "",
+      "matched": [
+        "Wicked Vision"
+      ],
+      "classic": true,
+      "why": "Wicked Vision",
+      "amazon_query": null
+    },
+    {
+      "id": "3a57d2d0af031d8a845ea81bc813b1fa63b970a3",
+      "title": "Richard Leiper KC acts for successful appellant in Wicked Vision v Rice & Barton Turns v Treadwell",
+      "source": "11KBW",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbW1jT3M3X1NKeXZRMFFwYUpWRzdnS3F5VXVHa2lLaDBQMGdNSlRIYUZuUzk1b1J3Um9wZlhLZ0N0c2s3cGdHRm0zcTE4WUc0SXRzYjQ5c04zU2h3YXZHbVdLbEdOLTZRR0xaTTdMX3pITndkd3dycVhmRExpYXZVZkMzTXVoZERVa2x6NDM2aFlfNDlXQ19iOWc4N0lHYUNMYWlJcHFucEVrRzF2THgxZUViV2hXU29rUFJhdFc4RGdGcFRZMjlvMklpZV9JZDg2ZkxuT1FwOGY?oc=5",
+      "category": "discs",
+      "published": "2026-12-02T12:56:39.000Z",
+      "snippet": "",
+      "matched": [
+        "Wicked Vision"
+      ],
+      "classic": true,
+      "why": "Wicked Vision",
+      "amazon_query": null
+    },
+    {
+      "id": "3dc97502362b03c2a025cd764388d7b9dc73999e",
+      "title": "SINGLE BULLET THEORY Frontman MATT DIFABIO Shares Vocal Cover Of FORBIDDEN's \"Twisted Into Form\"",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeFdNMWFvWHdxbEtEc3cwenczS0hFQVZOWThBT1JLZWlaUlRVb2dHcTlIc3BoZDcxQ09ScEVrdUwxVGlrU25tamwxa1MzN1hQWGZ4V3l4Q1JCN3k5Nkt0OW1SRzluR3F3TXV4ZUJsb3JrRmZXanRvbmFLdVpDSUQ1MmRpWGNsV1ZPTFB1VmF4ZXZwWTdXUWN0YzlWVnpodEJDSjFfcVZoSzlMQ0xyTkR1dkIzVHM4QnBsT1R0VFk4aw?oc=5",
+      "category": "metal",
+      "published": "2026-12-02T10:36:08.000Z",
+      "snippet": "",
+      "matched": [
+        "Forbidden"
+      ],
+      "classic": true,
+      "why": "Forbidden",
+      "amazon_query": null
+    },
     {
       "id": "4669d246cdbc6704384db3dfed810d5b1ad3d885",
       "title": "Maika Monroe’s ‘Victorian Psycho’ Gets Blu-ray Release Date",
@@ -30,19 +414,6 @@
       "matched": [],
       "classic": true,
       "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "fb471aa7cd8bb7813c4fd477f5218915e87395f3",
-      "title": "AHSOKA Season 2 Goes Full Gothic With STAR WARS’ First Black-and-White Sequence, New Images and Story Details",
-      "source": "GeekTyrant",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUFpXc0xDOThvWnRDakZlNjRXQjl2Q3QySE9GaWZEbzQ1Tm5uZTVUdTByOU5IdWpkNU5FNEVYTlZXb2psSjVGb1JiM2lPRVVua053amNjZDNxVDlHWUotalNkSmN3b09EOFRrMzR0Rm51NlJ4aUpNcVRPQUJQeEhoRW8xVVFmVjlELWZpSnI3UmlFU0pUN3Y0dTIyXzVlSkpUeWt6eFp4dm5YUHg0TmNyNFpsVTQtdnRjREVYNTkxaHB6NURWSzJycHNjUDVNaGJi?oc=5",
-      "category": "film",
-      "published": "2026-12-01T22:26:00.000Z",
-      "snippet": "",
-      "matched": [],
-      "classic": false,
-      "why": "horror subject",
       "amazon_query": null
     },
     {
@@ -61,47 +432,6 @@
       "amazon_query": null
     },
     {
-      "id": "a3d641afe507f6ac16201dcb5b483d9f2ef4c837",
-      "title": "Former EXODUS Frontman STEVE 'ZETRO' SOUZA Is 'Gearing Up To Officially Start Writing New Original Material'",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/former-exodus-frontman-steve-zetro-souza-is-gearing-up-to-officially-start-writing-new-original-material",
-      "category": "metal",
-      "published": "2026-12-01T22:16:09.000Z",
-      "snippet": "Former EXODUS singer Steve \"Zetro\" Souza will return to the live stage with his solo project, simply called ZETRO, on Saturday, April 17, 2027 at Tropix in Rochester, New York. Also appearing on the…",
-      "matched": [
-        "Exodus"
-      ],
-      "classic": true,
-      "why": "Exodus",
-      "amazon_query": null
-    },
-    {
-      "id": "4a324645123a0e6dfbc8ecf04a396b8a666ff7d5",
-      "title": "GAME Review: A Modest, Beautiful Drug-Fueled Showdown from Portishead’s Geoff Barrow",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/review-game-portishead",
-      "category": "film",
-      "published": "2026-12-01T22:00:18.000Z",
-      "snippet": "The virtue of GAME is the modesty of its vision, and this horror-thriller co-written and scored by Geoff Barrow of Portishead fame is worth a watch.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "49a6f88c813e62cce60f4e09b1a27565325ca797",
-      "title": "A Writer’s Sanity Unravels this December In Psychological Horror Film ‘Blockhead’",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/news/599222/a-writers-sanity-unravels-this-december-in-psychological-horror-film-blockhead",
-      "category": "film",
-      "published": "2026-12-01T21:58:09.000Z",
-      "snippet": "A writer's sanity unravels as he faces writer's block in the psychological horror film 'Blockhead', arriving this December.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
       "id": "4d8acb28ede45df094d89c86693ba0481ffe76a2",
       "title": "QUEENSRŸCHE – A Black Friday Gamble At Hard Rock Casino Cincinnati!",
       "source": "BraveWords",
@@ -117,57 +447,18 @@
       "amazon_query": null
     },
     {
-      "id": "c85e8fb37a1a6a635ac5050813d3c0798e501f74",
-      "title": "THE HAUNTED SEASON: ‘THE FATED HOUR’ Brings The Ghosts of Christmas Past To Life",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/the-haunted-season-the-fated-hour-christmas-horror",
-      "category": "film",
-      "published": "2026-12-01T20:00:54.000Z",
-      "snippet": "The third annual episode of THE HAUNTED SEASON is here! Let 'The Fated Hour' transport you to the gothic origins of sharing ghost stories on Christmas.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "32b8924e1bb5f11507ee06b6b4be5c1dfce2514d",
-      "title": "Lake Blood, 1970 era Horror Movie featuring Friday the 13th Part VI star Nancy McLoughlin begins filming March 2027",
-      "source": "HorrorNews.net",
-      "url": "https://horrornews.net/186572/lake-blood-1970-era-horror-movie-featuring-friday-the-13th-part-vi-star-nancy-mcloughlin-begins-filming-march-2027",
-      "category": "film",
-      "published": "2026-12-01T20:00:00.000Z",
-      "snippet": "Written and directed by Maniacal (Michael Moutsatsos), the retro-horror feature follows six musicians whose secluded 1975 recording retreat turns into a national nightmare. Lake Blood, the upcoming…",
+      "id": "9d3eff711e96e522e9d21e45e240b5c4ebdf03ea",
+      "title": "John Carpenter’s Prince of Darkness Limited Edition Steelbook announced",
+      "source": "JoBlo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZExKZUNmaU5VLWxXNWlOVjZqcjlMSGZfT0JJOV9TY2VXQTllMk9xbkRxaDJNWG5sTHd0M2tFLVZMMjhFWUd1akRTWC1rbEI4eWx2WnRQSlkwNXpzM1NRZVVhSVdlWnpEbExnZWhWOXBNbGQ5Y2RTcThLSi15UXUteHJGZ2dOZUlja0x4V082aWhnVi1tRWd2Ml9yR1A1WVgyMUVJ0gGoAUFVX3lxTE1iZ1JJWWRHeV9mTHBIQ2NtamF5eUpsLU1TUE92T0cwQUhZSFZfa0NtRVJFY3QtU3lnYWtoeUdBUHNxcENnSHhiNE5ZelpKVmNZTkNJUHdJb2xyZGliLXp2YVdGbnZNWWJxSGQxYXgxa3dxVEZOeWd5cHZERlJCZlB3TmI5RnhfZzB2T3J4dUhpTUpEYjZiVUlNclpOM0VZNjViRUZQZjh1VA?oc=5",
+      "category": "discs",
+      "published": "2026-12-01T21:38:01.000Z",
+      "snippet": "",
       "matched": [
-        "Friday the 13th"
+        "John Carpenter"
       ],
       "classic": true,
-      "why": "Friday the 13th",
-      "amazon_query": null
-    },
-    {
-      "id": "3baace968ac56e603ebc35b0461573acf5a5837b",
-      "title": "Hans Rickheit Releases His Grotesque “Chrome Fetus Comix” as Digital Downloads",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/hans-rickheit-releases-his-grotesque-chrome-fetus-comix-back-catalogue-as-digital-downloads",
-      "category": "film",
-      "published": "2026-12-01T18:15:08.000Z",
-      "snippet": "The underground cartoonist behind The Squirrel Machine has put nine of his unsettling books up for download through his own webstore.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "a236358e9d9ad8af60f6736b3fe5f4441d16ecc0",
-      "title": "‘Clayface’ Hits Digital December 8 and 4K January 12 With Four Deleted Scenes",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/news/599171/clayface-to-melt-on-4k-soon",
-      "category": "discs",
-      "published": "2026-12-01T18:08:06.000Z",
-      "snippet": "Warner Bros. has announced that James Watkins' 'Clayface' will soon melt on 4K and Digital with a disc packed with special features.",
-      "matched": [],
-      "classic": true,
-      "why": "horror outlet",
+      "why": "John Carpenter",
       "amazon_query": null
     },
     {
@@ -216,32 +507,6 @@
       "amazon_query": null
     },
     {
-      "id": "e7d9d2c35b41510c08322d388cfbd42ff01fd214",
-      "title": "Werewolves and a Faceless Knight Stalk the Gothic Action RPG “Deadhaus Sonata” in “Blood Moon Rising” Update",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/werewolves-and-a-faceless-knight-stalk-the-gothic-action-rpg-deadhaus-sonata-in-blood-moon-rising-update",
-      "category": "film",
-      "published": "2026-12-01T17:04:11.000Z",
-      "snippet": "Apocalypse Studios lays out the first major content roadmap for Denis Dyack's undead dark fantasy RPG, with feral new forms and a cursed new dungeon due in 2027.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "e00b4d1f02d7253a7960a0e3a23949cbb21eccf2",
-      "title": "SPLIT ROCK Trailer: YAGA’s Clark Backo Falls Prey To Otherworldly Horror",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/split-rock-trailer",
-      "category": "film",
-      "published": "2026-12-01T17:01:11.000Z",
-      "snippet": "Watch the trailer for SPLIT ROCK, Shudder's new eco-horror starring YAGA's Clark Backo, directed by THE STRINGS director Ryan Glover.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
       "id": "4a813b26385f0afe57c1320fc35e896d11f0c535",
       "title": "CLAYFACE Is Coming To 4K With Face-Melting Special Features",
       "source": "Fangoria",
@@ -255,32 +520,6 @@
       "amazon_query": null
     },
     {
-      "id": "8731c8c1e5110454db394a0933d3f81764f4688a",
-      "title": "Shudder’s ‘Split Rock’ Trailer Uncovers Cosmic Dread In the Desert",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/movie/3977160/shudders-split-rock-trailer-uncovers-cosmic-dread-in-the-desert",
-      "category": "gear",
-      "published": "2026-12-01T17:00:25.000Z",
-      "snippet": "Shudder is bringing cosmic dread this Christmas with the shot-on-16mm horror movie Split Rock, and the trailer has arrived. There’s something very wrong in the desert in Split Rock, set to debut on…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "a729bb3d31e9da9d39985e1282db9cc81bb51a78",
-      "title": "Lori Cardille returns in Bleak Dystopian Horror Thriller “Mercy”",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/lori-cardille-returns-in-bleak-dystopian-horror-thriller-mercy",
-      "category": "film",
-      "published": "2026-12-01T16:56:45.000Z",
-      "snippet": "Jim Towns' grim tale of banned books, a vanished wife and a theocratic police state gets a tense new trailer, with Day of the Dead's Lori Cardille in the cast.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
       "id": "df3a6aaf3702f8a0e331e0156a2eafccac9b9369",
       "title": "Sideshow’s ‘Beetlejuice’ Wedding Figures Are Amazing. Why Aren’t They a Set?",
       "source": "Dread Central Toys",
@@ -290,19 +529,6 @@
       "snippet": "Sideshow’s ‘Beetlejuice’ wedding figures give Lydia her red gown and altar, while the groom comes with a spare shrunken head.",
       "matched": [],
       "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "9b1ee08fe44112bd39bc0d5e9744918069431b04",
-      "title": "‘Silent Hill 2’ Vinyl Box Set: 93 Tracks, Six LPs, $155",
-      "source": "iHorror",
-      "url": "https://ihorror.com/silent-hill-2-vinyl-box-set-laced-records-93-tracks",
-      "category": "discs",
-      "published": "2026-12-01T16:18:01.000Z",
-      "snippet": "Laced Records has Akira Yamaoka's complete 93-track score for the Silent Hill 2 remake up for preorder as a six-LP \"Mottled Moth\" box set.",
-      "matched": [],
-      "classic": true,
       "why": "horror outlet",
       "amazon_query": null
     },
@@ -322,21 +548,6 @@
       "amazon_query": null
     },
     {
-      "id": "a705111b5194247844493281195b99a0353e7c2d",
-      "title": "SAXON Announce BLAZE BAYLEY As Special Guest For 2027 European Dates",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOU9Ea282azNqZkxPS1gwVDdmeWlRdmJZYWUwT09CTEVyaUdaa3NqRGxXNWViblVva2lNZ3F2cGNPVFA2Z0tPbXdFNVJEUV9HY2EycjhPaFltcklDejJlek1KNkVfcDNTX0hHRG8yYjZFNGdzUmEwa0Mxd21OblBnaTdsNjBhb3hkY0FVUVNON09DREpKZklxSFlfamZ4UQ?oc=5",
-      "category": "metal",
-      "published": "2026-12-01T15:34:30.000Z",
-      "snippet": "",
-      "matched": [
-        "Saxon"
-      ],
-      "classic": true,
-      "why": "Saxon",
-      "amazon_query": null
-    },
-    {
       "id": "e352249ce9f279e37942029464c4e16c6231c58e",
       "title": "ESRB Listing Reveals ‘Overblood Collection’ From Limited Run Games",
       "source": "Bloody Disgusting",
@@ -347,36 +558,6 @@
       "matched": [],
       "classic": true,
       "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "cf81c14f0cb77794d69f0719bbdb3a115b84f715",
-      "title": "U.K. Thrash Pioneers ONSLAUGHT Announce East Coast North American Tour For February 2027",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/u-k-thrash-pioneers-onslaught-announce-east-coast-north-american-tour-for-february-2027",
-      "category": "metal",
-      "published": "2026-12-01T12:46:40.000Z",
-      "snippet": "After laying waste to the U.S. and Canadian West Coast in March 2026, U.K. thrash metal pioneers ONSLAUGHT will hit the East Coast of North America in February 2027 for the first time in over a…",
-      "matched": [
-        "metal genre"
-      ],
-      "classic": false,
-      "why": "metal genre",
-      "amazon_query": null
-    },
-    {
-      "id": "b4b00677d09c235e3872f40a4f8cf4d3855e110e",
-      "title": "John Carpenter Accepts the Shatner Apology Letter",
-      "source": "iHorror",
-      "url": "https://ihorror.com/john-carpenter-william-shatner-apology-letter-halloween-mask",
-      "category": "gear",
-      "published": "2026-12-01T11:20:25.000Z",
-      "snippet": "Carpenter said Shatner would not look up from his phone. Shatner sent a letter. Carpenter wrote back about Captain Kirk, and the Michael Myers mask sits underneath all of it.",
-      "matched": [
-        "John Carpenter"
-      ],
-      "classic": false,
-      "why": "John Carpenter",
       "amazon_query": null
     },
     {
@@ -393,200 +574,19 @@
       "classic": true,
       "why": "Cauldron Films",
       "amazon_query": null
-    },
-    {
-      "id": "09c3a346fc52ce4b09611b4225f5c889791ed12e",
-      "title": "French rights to THE LISTENER acquired",
-      "source": "robertmccammon.com",
-      "url": "https://www.robertmccammon.com/2026/11/30/french-rights-to-the-listener-acquired",
-      "category": "books",
-      "published": "2026-12-01T01:48:15.000Z",
-      "snippet": "French publisher Monsieur Toussaint Louverture has acquired the French translation rights to Robert McCammon’s The Listener. Monsieur Toussaint Louverture published a French edition of The",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "31c159a81db1076024c68de6d24c4da30a3cb130",
-      "title": "Saturn's Core",
-      "source": "Horror DNA",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCTDB5dFV3Z3FkSkZSRTI1WU44SFpIbURySjB0SjhKZC13bFpwMHp0cnZjd2x5cHhybEx6bGVVd1FsTWx0SE0zNmlxWmZkbHRKU24xNkp3?oc=5",
-      "category": "film",
-      "published": "2026-12-01T00:28:57.000Z",
-      "snippet": "",
-      "matched": [
-        "Saturn's Core"
-      ],
-      "classic": true,
-      "why": "Saturn's Core",
-      "amazon_query": null
-    },
-    {
-      "id": "452857345f8cbb2e84cd8d41c93c0d5e391b8e16",
-      "title": "Kristen Stewart's 'The Chronology Of Water' Gets A Haunting Original Score From Paris Hurley On Waxwork Records",
-      "source": "That Eric Alper",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNm4wM1BwdkVCeFppN3BOdnh3aW9QMGFCT3dnaXYyaG5HQTRyUS1PUzNkajZlRzJaRElsb29mOF95NjdrY0ZVMlZQbTBfZmlWSHVCbTEweFVySXhzcVVUbkIzXzFnQnBlVVAyNUYydjhmRTRmMWE2Ui0zMElYcDJnRUNfWV9SS1VVeEhHRS1pTHdqLWJEYXdYbEFSdmt3ZFpNX0RKT1p3azY3X2lELVZEeWRwSnpHd2NROFV3MmR1UXZsU1h0V043UUxDazZwcjRlMnV6clRzb1NJcnRaQkhRazJqejc?oc=5",
-      "category": "discs",
-      "published": "2026-11-30T22:01:20.000Z",
-      "snippet": "",
-      "matched": [
-        "Waxwork Records"
-      ],
-      "classic": true,
-      "why": "Waxwork Records",
-      "amazon_query": null
-    },
-    {
-      "id": "9766df29dd78c5a05c91bf947c8150dc5120caf9",
-      "title": "Cauldron Films Holiday Sale is on!",
-      "source": "Inside Pulse",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wazBWeGVoZFJ2WkNPU2YzY3VmdDMwMHVWSlQ2UWhRaFFWRHNoSm1sdUVPZ2ZOdVZNV3ZLTG1ISFMxTElScVVCQUplZHctU01zelNDTnVPM0VoT2JoaGk4OUlqbjdXTzNwNHpCLXNiakVnbGdpS1FtTQ?oc=5",
-      "category": "discs",
-      "published": "2026-11-30T21:53:43.000Z",
-      "snippet": "",
-      "matched": [
-        "Cauldron Films"
-      ],
-      "classic": true,
-      "why": "Cauldron Films",
-      "amazon_query": null
-    },
-    {
-      "id": "413fa10d3d45c1e334ac28bbea1a6aa2dd432170",
-      "title": "Deep Purple Announces New 2027 Tour Dates",
-      "source": "Metal Injection",
-      "url": "https://metalinjection.net/tour-dates/deep-purple-announces-new-2027-tour-dates",
-      "category": "metal",
-      "published": "2026-11-30T21:24:02.000Z",
-      "snippet": "Previously purchased tickets will still be honored.",
-      "matched": [
-        "Deep Purple"
-      ],
-      "classic": true,
-      "why": "Deep Purple",
-      "amazon_query": null
-    },
-    {
-      "id": "1facc0d2d012f05be395980eb8c08881be1532ce",
-      "title": "Huppert confirms new film with director Dario Argento",
-      "source": "KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTkFoWk9TYkxtajdELXBOeXJLa0gzLWFudDNmV0wxcTNXc1Jhby1BV241UzNmZTdBX2M3MXVvWmdaWmtyVFE2M1hKcEtOQk55d0swNFhoZGJjSjZINmF6NTFDaThKTDBnQzc3M3J2UU15dU5RV2RyLWZmWkhzQ0d2bV9wTElQZFhwNUVRMjdUa2lqS3RzQnVTTmF6Z2xfcmNMQ1hPaWdXdlk3Zm9jVFpSejdMX3R2NUhwbTMwNGJWZlEwdw?oc=5",
-      "category": "film",
-      "published": "2026-11-30T18:06:58.000Z",
-      "snippet": "",
-      "matched": [
-        "Dario Argento"
-      ],
-      "classic": true,
-      "why": "Dario Argento",
-      "amazon_query": null
-    },
-    {
-      "id": "318ebca706529fb447350394510a1061aa7e4574",
-      "title": "Get a Behind-the-Scenes Look at ‘Buzzkill’ Before Bloody Disgusting’s 25th Anniversary Horror Short Hits Screambox",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/screambox/3977062/buzzkill-short-behind-the-scenes",
-      "category": "film",
-      "published": "2026-11-30T16:30:41.000Z",
-      "snippet": "Out tomorrow on Screambox is Buzzkill, the winning short from Bloody Disgusting’s 25th anniversary short film contest, and we’ve got an exclusive peek behind the curtain from filmmaker Jesse James…",
-      "matched": [],
-      "classic": true,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "2dac6a76540b7489e4273642242fc9cd4ec3d05c",
-      "title": "See Pro-Shot Video Of SAVATAGE's Performance At 2026 ALCATRAZ Metal Festival",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/see-pro-shot-video-of-savatages-performance-at-2026-alcatraz-metal-festival",
-      "category": "metal",
-      "published": "2026-11-30T15:21:51.000Z",
-      "snippet": "Progressive metal legends SAVATAGE performed at the Alcatraz metal festival in Kortrijk, Belgium, for the first time on Friday, August 7, 2026. Professionally filmed video of the band's concert can…",
-      "matched": [
-        "Savatage"
-      ],
-      "classic": true,
-      "why": "Savatage",
-      "amazon_query": null
-    },
-    {
-      "id": "3c6eb77c1da9acd7d95c13e4892eb55450670f43",
-      "title": "Grindhouse Releasing launches Cannibal Holocaust on 4K UHD with six discs",
-      "source": "Foro3D",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ21MRzZpeDQyWTFrUjRzZ21WOXk5OHNiU3lzMnlPalM4dnNiSjg4M29kRmdPM1R3NTBFMGxVNThsYUF3RWx4RnZaNjdoVW9LSlhlX2ZnaUlHVzdLa3BkNG9vNDJYeXlVWW1qR1Ixc0hJME1xWVVrSHA1VmdNSHEyVjB5djFIRHF6NGliOWtuUXRibEx0c2ZNUXQwRzhKMmFOMVcxU002N0REeGFqLUxuaEJn?oc=5",
-      "category": "discs",
-      "published": "2026-11-30T13:33:04.000Z",
-      "snippet": "",
-      "matched": [
-        "Grindhouse Releasing"
-      ],
-      "classic": true,
-      "why": "Grindhouse Releasing",
-      "amazon_query": null
-    },
-    {
-      "id": "8efaac543fc464218c9752bb1910446195486681",
-      "title": "Isabelle Huppert Praises Horror Master Dario Argento’s ‘Unique Way of Portraying Rather Monstrous Aspects of Human Nature’",
-      "source": "Variety",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVm1yRDZXSWtRczFhRnNTM0p6MUZpZUVjV21NUE8xc3BuLWY3dnlRRm8zZmtIVUdyQTBkSUZDYWw1ZFZoekFMYzRub2VpRkFnam9UOTNheVFWZ3BXZk9MRzRBRDhWeHpWNG1nNjh3M2t5UFVoVm5fSGVtRzQ3SnNweTlUX1hwSkVCRzFweVNqdW9ldi1KZkU3WF9aaXIyZTBZYkE?oc=5",
-      "category": "film",
-      "published": "2026-11-30T12:15:00.000Z",
-      "snippet": "",
-      "matched": [
-        "Dario Argento"
-      ],
-      "classic": true,
-      "why": "Dario Argento",
-      "amazon_query": null
-    },
-    {
-      "id": "229eeddd3d9a0c80f5004554c8bfb81fe0d4196f",
-      "title": "Scream Factory and Shout Factory Announce February Releases",
-      "source": "Blu-ray.com",
-      "url": "https://www.blu-ray.com/news/?id=39397",
-      "category": "discs",
-      "published": "2026-11-30T10:44:38.000Z",
-      "snippet": "Scream Factory and Shout Factory have revealed their February batch of releases. They are: Fire in the Sky (1993), The Imaginary (2023), Hunt for the Wilderpeople (2016), Wildwood (2026), Any Given…",
-      "matched": [
-        "Scream Factory"
-      ],
-      "classic": true,
-      "why": "Scream Factory",
-      "amazon_query": null
-    },
-    {
-      "id": "bad1f7740ba49886b29438bc1b1c401540588bb7",
-      "title": "Horror Film ‘Cannibal Holocaust’ Available on 4K UHD Disc From MVD",
-      "source": "Media Play News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFJvaFYxaVBGOEpVTm9NaTF3VEg5QXdHcVRpRjlCZHJtbkpXN3FWc014NURzNGRhejEwZk1FTVR1QUhOVUI4dDRpQVlYRWNrSnlWRzBXc3IzTW5IaXAyVjFWa2ZhaWxFVmFEY3RhZC13V2VfTXNMaFF0QjN2QW9fWkl2RlZncmdSamJaaXJIeHB4U2plSFVDdGR6QQ?oc=5",
-      "category": "discs",
-      "published": "2026-11-30T08:00:00.000Z",
-      "snippet": "",
-      "matched": [],
-      "classic": true,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "c2b751c67d8233e6ceec74c7d069fda6cecc70b4",
-      "title": "BECKY BALDWIN Says That TONY IOMMI Wanted GEEZER BUTLER On His Solo Album - \"Any Fan Of BLACK SABBATH Would Want To See The Pairing Of Tony And Geezer\"",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTjdEa09FWTNEdldkMXN3b1pPd19BZGJMSXFsa2tUNXFwS21HN1BuQkxwQ2J6NF8yNUNpUm5vczZKcENhek5rX0ppc1NSeHF6YWtPSzYtakhrR0phNzNEUjZZc1pFNVhHX0k5YTlqWTZhNkM3cUtVckw4ZWNuRnIzaFNOZWNfMndlRmszRVMxQjhhU0VZRHJEN3ZuWHpCOXNSYloycHpsTHM2cXlCUmh2c2FLODJMWUNrYVBPNEhHaEJlMHU5aUhHbEVZV1IzdW1jcmVyRkdGeWY1VTJhRmZyX0RpTHNER01YN3FuSVlHTnpyd3pSVFNreV9fMTR5WjJTbTdhQkp6VQ?oc=5",
-      "category": "metal",
-      "published": "2026-11-29T19:00:59.000Z",
-      "snippet": "",
-      "matched": [
-        "Black Sabbath"
-      ],
-      "classic": true,
-      "why": "Black Sabbath",
-      "amazon_query": null
     }
   ],
   "desk": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "takes": [
+      {
+        "h": "Hodder &amp; Stoughton plans special UK editions of the Talisman trilogy",
+        "p": "Lilja&rsquo;s Library reports Hodder &amp; Stoughton is releasing special editions of all three Talisman books by Stephen King and Peter Straub in December 2026, sold only through stephenkingbooks.co.uk to UK buyers. The first printing is 1,000 copies of each title, with foil-stamped wibalin cases, sprayed edges and designed endpapers.",
+        "src": "Lilja's Library",
+        "url": "https://www.liljas-library.com/article.php?id=7906",
+        "cat": "books",
+        "date": "2026-12-02"
+      },
       {
         "h": "BigBadWorkShop&rsquo;s The Raven Society raises a glow-in-the-dark H.P. Lovecraft",
         "p": "Bleeding Cool reports BigBadWorkShop, the team behind Operation: Monster Force, has opened pre-orders for the campaign-exclusive R.I.P. H.P. Lovecraft Founder Edition, a 1:12 figure in green translucent glow-in-the-dark plastic with a Cthulhu head and limbs, a typewriter and a tentacled book. Release is listed for Q2 2027.",
@@ -634,14 +634,6 @@
         "url": "https://www.dreadcentral.com/news/598101/return-of-the-living-dead-sequel-ramping-up-with-johnny-knoxville-joining-the-cast/",
         "cat": "film",
         "date": "2026-11-26"
-      },
-      {
-        "h": "Robert McCammon named Monsterama 2027 Grandmaster Guest of Honor",
-        "p": "Robert McCammon's official site reports he is Monsterama's 2027 Grandmaster Guest of Honor. The Atlanta-area convention runs August 6–8, 2027, at the Atlanta Marriott Northeast/Emory Hotel, with the theme &ldquo;The Magic of Stop-Motion Animation.&rdquo; Caroline Munro, Martine Beswick, Patrick Wayne and Kurt Christian are also named guests.",
-        "src": "RobertMcCammon.com",
-        "url": "https://www.robertmccammon.com/2026/11/18/robert-mccammon-monsterama-2027-grandmaster-guest-of-honor/",
-        "cat": "books",
-        "date": "2026-11-25"
       }
     ]
   }
