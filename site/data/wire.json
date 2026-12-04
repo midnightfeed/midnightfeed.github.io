@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-04T05:49:48.015Z",
-  "built_for": "2026-12-03",
+  "built_at": "2026-12-04T06:24:39.882Z",
+  "built_for": "2026-12-04",
   "lead": {
     "id": "79ca801a9b9bbc04eb91fb93a303b29cce48d8c3",
     "title": "Highly Limited ‘Friday the 13th’ 4K Collector’s Edition Comes With an Ax Replica…And It’s Awesome",
@@ -141,6 +141,21 @@
       "amazon_query": null
     },
     {
+      "id": "f7265747d8b680ae8d2c807f53de268166d05fc4",
+      "title": "John Carpenter and William Shatner Settle the Mask Debt",
+      "source": "Horror Obsessive",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaDFWWXdwMmxWTmNzMXFoemUyUVI0Mk9pOHdwTmhjYmxUNndGN21yNzlwcE55Z0JsZEY3d2FxX1FobDBnUEFSMWhJQi14T0tWUVE0Y2JUcEFla0JmNlZNc0EtVTBjTUpkdVR6VTZIVTZ2LVlwMEdmM2g5TXlvenpJQWd3NmNha0h4Y0JzWXA1VHhzYlAyUWI5aDBxTTBsd2V1QTA4?oc=5",
+      "category": "gear",
+      "published": "2026-12-03T22:26:56.000Z",
+      "snippet": "",
+      "matched": [
+        "John Carpenter"
+      ],
+      "classic": true,
+      "why": "John Carpenter",
+      "amazon_query": null
+    },
+    {
       "id": "79ca801a9b9bbc04eb91fb93a303b29cce48d8c3",
       "title": "Highly Limited ‘Friday the 13th’ 4K Collector’s Edition Comes With an Ax Replica…And It’s Awesome",
       "source": "Dread Central Toys",
@@ -156,18 +171,19 @@
       "amazon_query": null
     },
     {
-      "id": "d9a44eb828c79dcad42cf2a66eea968b953bc661",
-      "title": "BOOM! Studios to Release Hellraiser: Hellbound Hearts",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2NnSDVjVVBLdjlyNEZkRVRQV0laWGxlSFZKUVlfbmhYaUYxN1R2Q2t3bGdsOHRxLVpjME5RSE1oRG9BNV9ydTlQWkxnbkhmcGVXZmwzNTJzQzczaEsyMHpQUEhDLV82RE5KRnlLbUt5Q0hJYkQwajNENlZoM1RrcFZ4TUFlY1ItSmRDV2wtNkpvMTBfOXd0WQ?oc=5",
+      "id": "025048628f78ef188f39530b6af8d76d33be2456",
+      "title": "Why Mike Flanagan’s Carrie Made 1 Major Change To Key Stephen King Character",
+      "source": "ScreenRant",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObF91VlYwdFZ2N0tSMGVGWXZCSFZYcklnclhGOEZUQW1PaXBjWXNGdEZGb2lkR1lTM1NZcnF2UjZILU5wOUtuUWhuNmY0Q2dJWUdOTGlFUjduY1RfLU1mUnFWTXZXRU9DbDRpUkpmZVdMZkVGV1FmMHYwX01XczNxQlBQTFZZMTJsM2QxbFhNdWtSUlhl?oc=5",
       "category": "books",
-      "published": "2026-12-03T21:17:43.000Z",
+      "published": "2026-12-03T22:07:43.000Z",
       "snippet": "",
       "matched": [
-        "Hellraiser"
+        "Stephen King",
+        "Carrie"
       ],
       "classic": false,
-      "why": "Hellraiser",
+      "why": "Stephen King, Carrie",
       "amazon_query": null
     },
     {
@@ -566,26 +582,19 @@
       "classic": true,
       "why": "Wicked Vision",
       "amazon_query": null
-    },
-    {
-      "id": "3a57d2d0af031d8a845ea81bc813b1fa63b970a3",
-      "title": "Richard Leiper KC acts for successful appellant in Wicked Vision v Rice & Barton Turns v Treadwell",
-      "source": "11KBW",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbW1jT3M3X1NKeXZRMFFwYUpWRzdnS3F5VXVHa2lLaDBQMGdNSlRIYUZuUzk1b1J3Um9wZlhLZ0N0c2s3cGdHRm0zcTE4WUc0SXRzYjQ5c04zU2h3YXZHbVdLbEdOLTZRR0xaTTdMX3pITndkd3dycVhmRExpYXZVZkMzTXVoZERVa2x6NDM2aFlfNDlXQ19iOWc4N0lHYUNMYWlJcHFucEVrRzF2THgxZUViV2hXU29rUFJhdFc4RGdGcFRZMjlvMklpZV9JZDg2ZkxuT1FwOGY?oc=5",
-      "category": "discs",
-      "published": "2026-12-02T12:56:39.000Z",
-      "snippet": "",
-      "matched": [
-        "Wicked Vision"
-      ],
-      "classic": true,
-      "why": "Wicked Vision",
-      "amazon_query": null
     }
   ],
   "desk": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "takes": [
+      {
+        "h": "The Raven Society adds a ghostly R.I.P. Edgar Allan Poe",
+        "p": "Bleeding Cool reports BigBadWorkShop&rsquo;s The Raven Society line includes a campaign-exclusive R.I.P. Edgar Allan Poe Founder Edition, a 1:12 figure with over 20 points of articulation and glow-in-the-dark elements. Accessories include a quill, crow, skull, books, journal, cat and smoke effects. Chapter One of the campaign is fully funded.",
+        "src": "Bleeding Cool",
+        "url": "https://bleedingcool.com/collectibles/ghostly-the-raven-society-figure-arrives-with-another-edgar-allan-poe/",
+        "cat": "gear",
+        "date": "2026-12-04"
+      },
       {
         "h": "Steven Hack, of <em>American Horror Story</em>, dies at 68",
         "p": "Steven Hack, an actor in <em>American Horror Story</em> and an original Broadway cast member of <em>Cats</em>, died November 19 at his Los Angeles home, the Washington Times reports, citing a statement from the Interact Theater Company, which he helped found. His film credits included <em>Minority Report</em> and <em>Thor: The Dark World</em>. He was 68.",
@@ -633,14 +642,6 @@
         "url": "https://www.toyark.com/2026/11/19/gamera-2-assault-of-the-legion-nendoroid-gamera-by-good-smile-company-602861",
         "cat": "gear",
         "date": "2026-11-28"
-      },
-      {
-        "h": "Lividian announces a signed, slipcased <em>Decade of Darkness: Volume One</em> by Philip Fracassi",
-        "p": "Lividian Publications announced on November 19 a signed and slipcased limited edition of <em>Decade of Darkness: Volume One — Old School</em>, the first of a four-volume retrospective of Philip Fracassi's short fiction. François Vaillancourt provides the wraparound dust-jacket art and six interior illustrations; the slipcase has a die-cut window.",
-        "src": "Lividian Publications",
-        "url": "https://lividian.com/just-announced-decade-of-darkness-volume-one-by-philip-fracassi-limited-edition-announcement-signed-slipcased-limited-edition/",
-        "cat": "books",
-        "date": "2026-11-27"
       }
     ]
   }
