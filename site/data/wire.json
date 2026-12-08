@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-07T16:46:58.904Z",
-  "built_for": "2026-12-07",
+  "built_at": "2026-12-08T16:27:48.886Z",
+  "built_for": "2026-12-08",
   "lead": {
     "id": "2f2688518d998a6652a2f638446885958db5f2b9",
     "title": "‘Alien Trilogy’ Remaster Brings Ripley Back in 2027",
@@ -18,217 +18,456 @@
   },
   "items": [
     {
-      "id": "ed284a418687eb58a3639c56e3612b39e9694bc7",
-      "title": "‘Scream 8’ Sets March 2027 Filming Start as Ghostface Prepares to Return",
+      "id": "29b1d70c27531dcacc5b8c933da0680bc5cfda3e",
+      "title": "Fallout Shelter: The Experiment Trailer Reveals $1 Million Vault Game",
       "source": "iHorror",
-      "url": "https://ihorror.com/scream-8-sets-march-2027-filming-start-as-ghostface-prepares-to-return",
+      "url": "https://ihorror.com/fallout-shelter-the-experiment-trailer-reveals-1-million-vault-game",
       "category": "film",
-      "published": "2026-12-07T16:46:19.000Z",
-      "snippet": "Ghostface has a call time. Marianne Maddalena, a longtime Scream producer, says Scream 8 is scheduled to start filming in March 2027. That gives a date to a sequel that has mostly existed this year…",
+      "published": "2026-12-08T16:27:10.000Z",
+      "snippet": "Prime Video released the official trailer and key art for Fallout Shelter: The Experiment today. The pitch is exactly as unsettling as it sounds. Ordinary people go underground in a Vault-Tec…",
       "matched": [],
       "classic": false,
       "why": "horror outlet",
       "amazon_query": null
     },
     {
-      "id": "b21a5787d72b8f4ffe64b6c4e52b0ac6df95642d",
-      "title": "Sesame Street ReAction Blind Box Wave 07 - Blind Box Flat",
-      "source": "Super7 (new arrivals)",
-      "url": "https://super7.com/products/sesame-street-reaction-blind-box-wave-07-blind-box-flat",
-      "category": "gear",
-      "published": "2026-12-07T16:45:04.000Z",
-      "snippet": "Vendor: Super7 Type: Figures Price: 180.00 Just up the street, you might step to the beat of a Spanish guitar. That means Super7’s newest Sesame Street Blind Box ReAction Figures can’t be far…",
+      "id": "e0e3b376ce58521d16b86474648d8531bd873a79",
+      "title": "The Stunning Southern Gothic Fantasy Game ‘South of Midnight’ Is Getting a TV Series Adaptation",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/tv/3977798/the-stunning-southern-gothic-fantasy-game-south-of-midnight-is-getting-a-tv-series-adaptation",
+      "category": "film",
+      "published": "2026-12-08T16:26:20.000Z",
+      "snippet": "Southern Gothic fantasy video game South of Midnight takes players through the Deep South, battling through mythical creatures and folktale figures like the Rougarou, Altamaha-ha, Huggin’ Molly and…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "065a0a9ca9560f268877da90124931f635f4f736",
+      "title": "Selling The Fear: How KEN RUSSELL’S THE DEVILS Turned Censorship, Condemnation, and a Missing Reel Into Its Greatest Selling Point",
+      "source": "Daily Dead",
+      "url": "https://dailydead.com/selling-the-fear-how-ken-russells-the-devils-turned-censorship-condemnation-and-a-missing-reel-into-its-greatest-selling-point",
+      "category": "film",
+      "published": "2026-12-08T15:46:22.000Z",
+      "snippet": "My daughter, a seriously devoted young film enthusiast, recently shared with me that she was going to see the notorious Italian horror film Cannibal Holocaust with friends at one of LA’s finest…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "71d3b6414b18107f3d12327808e00557cd3a3275",
+      "title": "Hell for the Holidays: ‘The Devils’ 4K Restoration Hits Digital December 15!",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/streaming-home-video/599885/the-devils-digital-release-date",
+      "category": "discs",
+      "published": "2026-12-08T15:31:13.000Z",
+      "snippet": "Your prayers have been answered: Ken Russell’s The Devils is coming home before Christmas. Warner Bros. Clockwork’s 4K restoration arrives",
+      "matched": [],
+      "classic": true,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "1680b6c905df15a63076604bddb9b1a8701ce45c",
+      "title": "\"Butterball was believed to be dead. But that was just the beginning…\" - Exclusive Preview Pages from HELLRAISER: RESURRECTIONS – HELL'S COUNCIL #1",
+      "source": "Daily Dead",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNmJJXzRBSWptUlctNnJ5dDltTVhRMkx5emliTHptNmpuLXJNN3Jpal94cUZPbEVrajluMFJ3WDZHQWJfcmJXd1ozNjFQX1UwMmNDMTFFRU1sdzNTdG9jYnB4MXI3U1pNaFNqQmk1ZXFjY195YnRVekhKNVhxYWhRNTRfWkhoUE11RFBtTXhLSkl2MUpmTnJJalpaSDhvbWZkX25LT1VGNU9wNVluczNOX04xSHQtZ0Q1UzRvSThCbHgwXzA4N09qdHFScUJWS3VOZXN0MXlaRXotT3dRcThRY3V2bWhkS2pOUXhuZXl2c1Q?oc=5",
+      "category": "books",
+      "published": "2026-12-08T15:25:18.000Z",
+      "snippet": "",
+      "matched": [
+        "Hellraiser"
+      ],
+      "classic": false,
+      "why": "Hellraiser",
+      "amazon_query": null
+    },
+    {
+      "id": "8981af89c4892e704606d3f362db59176594753e",
+      "title": "Apple’s New Watch Feature Turned Strangers’ Cafe Conversations into AI Notes Without Them Knowing",
+      "source": "Creepy Catalog",
+      "url": "https://creepycatalog.com/apples-new-watch-feature-turned-strangers-cafe-conversations-into-ai-notes-without-them-knowing",
+      "category": "film",
+      "published": "2026-12-08T15:05:50.000Z",
+      "snippet": "Journalist Joseph Cox (of 404 Media) was having a cold brew at a cafe when his Apple Watch turned strangers’ conversations into AI notes. Testing Apple’s Siri Recap beta for 404 Media, he found that…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "78f659dd974bbc06975f70ecf358ff071eea53fc",
+      "title": "Michael Jackson’s ‘Thriller’ Jacket Sells for a Record $13.3 Million",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/music/599864/michael-jackson-thriller-jacket-auction-record",
+      "category": "collect",
+      "published": "2026-12-08T15:05:41.000Z",
+      "snippet": "Michael Jackson’s red “Thriller” jacket just sold for $13.3 million, and I can’t think of a more iconic piece of",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "1f507e19756f0c660b70b4b56f09d6f0e7ef731c",
+      "title": "This Overlooked J-Horror Is The Most Disturbing Christmas Horror Movie You’ve Never Seen",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/ju-on-white-ghost-christmas-horror",
+      "category": "film",
+      "published": "2026-12-08T15:00:14.000Z",
+      "snippet": "Christmas horror movies come in all styles, but JU-ON: WHITE GHOST is a disturbing, underseen festive fright fest.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "fa412928396b9e0b6fb4d2631db1dd903ddafcf8",
+      "title": "UDO DIRKSCHNEIDER Reveals Why He Tapped A Sci-Fi And Historical Novelist To Co-Write His Official Autobiography",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/udo-dirkschneider-reveals-why-he-tapped-a-sci-fi-and-historical-novelist-to-co-write-his-official-autobiography",
+      "category": "metal",
+      "published": "2026-12-08T14:57:38.000Z",
+      "snippet": "German heavy metal icon Udo Dirkschneider has shared new details about his upcoming official autobiography — revealing why he tapped a science-fiction and historical novelist rather than a music…",
+      "matched": [
+        "metal genre"
+      ],
+      "classic": false,
+      "why": "metal genre",
+      "amazon_query": null
+    },
+    {
+      "id": "f40432518b6ddcecf55ac638abe620c47a27f66a",
+      "title": "Facing the Damage: ‘Clayface’ Hits Digital With a Five-Minute Preview",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/streaming-home-video/599860/clayface-extended-preview-digital-release",
+      "category": "film",
+      "published": "2026-12-08T14:41:45.000Z",
+      "snippet": "Clayface is coming home, and Fandango has released an extended preview featuring a pivotal sequence from Matt Hagen’s descent into",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "a2c78aac56a2eb5fa807347b73e0ac05257f9f6b",
+      "title": "‘Gremlins’ Assembly Cut Faces Uncertain Future After Warner Bros. Takes Control, Says Restorer",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/news/599854/gremlins-assembly-cut-warner-bros-update",
+      "category": "film",
+      "published": "2026-12-08T14:31:11.000Z",
+      "snippet": "There are new rules for Gremlins. We finally have an update on that long-lost Gremlins assembly cut. Unfortunately, it doesn’t",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "258f4ba9162b351cd62fd021c866d5f90fc90925",
+      "title": "Lily O’Delia’s Top Albums of 2026",
+      "source": "Invisible Oranges",
+      "url": "https://www.invisibleoranges.com/lily-odelias-top-albums-of-2026",
+      "category": "metal",
+      "published": "2026-12-08T14:23:15.000Z",
+      "snippet": "Traditional heavy metal, heart-wrenching doom, and more scored Lily’s 2026.",
+      "matched": [
+        "metal genre"
+      ],
+      "classic": false,
+      "why": "metal genre",
+      "amazon_query": null
+    },
+    {
+      "id": "6e4596a0d0a46babbad49566dfbba88d78e98e32",
+      "title": "No Man’s Land: The Rise of Reeker (Review)",
+      "source": "Horror Society",
+      "url": "https://www.horrorsociety.com/2026/12/08/no-mans-land-the-rise-of-reeker-review",
+      "category": "film",
+      "published": "2026-12-08T14:07:39.000Z",
+      "snippet": "Director – Dave Payne (Reeker, Alien Terminator) Starring – Michael Muhney (Charmed, The Huntress), Stephen Martines (The Vampire Diaries, Supernatural), and Lew Temple (Trailer Park of Terror, The…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "5d46fd6d7bf3ec97c4172e6718c951cae1a9cdb8",
+      "title": "The Spirit of ‘The Witch’ Lives On in Robert Eggers’ ‘Werwulf’",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/news/599846/robert-eggers-werwulf-the-witch",
+      "category": "film",
+      "published": "2026-12-08T13:46:05.000Z",
+      "snippet": "Robert Eggers still has unfinished business with The Witch. His new film, Werwulf, gives him a chance to revisit ideas he couldn’t",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "77d7b6128ef94f67010d40ed736c8d234384d039",
+      "title": "From ‘Angst’ to ‘The Devils’: Robert Eggers Shares His ‘Werwulf’ Inspirations",
+      "source": "Dread Central",
+      "url": "https://www.dreadcentral.com/news/599840/robert-eggers-werwulf-watchlist",
+      "category": "film",
+      "published": "2026-12-08T13:38:53.000Z",
+      "snippet": "Robert Eggers has shared a watchlist of films he revisited while developing Werwulf, and the selections range from Angst to",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "4bb61815f64ae5a0c1b4b1f4f285aafdf86ba828",
+      "title": "Former SLAYER Drummer DAVE LOMBARDO Explains Why He Initially Declined Playing On WILLIAM SHATNER's Heavy Metal Album",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/former-slayer-drummer-dave-lombardo-explains-why-he-initially-declined-playing-on-william-shatners-heavy-metal-album",
+      "category": "metal",
+      "published": "2026-12-08T12:59:01.000Z",
+      "snippet": "Former SLAYER drummer Dave Lombardo has opened up about contributing drums to 95-year-old \"Star Trek\" icon William Shatner's upcoming all-star heavy metal album, \"What The F Is Heavy Metal?\" —…",
+      "matched": [
+        "Slayer"
+      ],
+      "classic": true,
+      "why": "Slayer",
+      "amazon_query": null
+    },
+    {
+      "id": "f1225ae9efa50b85fbc95bf7c9a6fa8ee2fda6bb",
+      "title": "‘Imposters’ Trailer Sets a January 22 Release",
+      "source": "iHorror",
+      "url": "https://ihorror.com/imposters-trailer-january-2027-jessica-rothe-brainstorm",
+      "category": "film",
+      "published": "2026-12-08T12:30:47.000Z",
+      "snippet": "The first full trailer for Caleb Phillips's changeling horror film arrives with a January theatrical date for Jessica Rothe and Charlie Barnett.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "abcfe023d1b7c72d81afd335fa45c8520178e006",
+      "title": "Closed Beta Test for ‘Back 4 Blood 2’ Listed on SteamDB",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/video-games/3977777/closed-beta-test-for-back-4-blood-2-listed-on-steamdb",
+      "category": "film",
+      "published": "2026-12-08T12:30:17.000Z",
+      "snippet": "You knew that there would be some premature leaks ahead of The Game Awards show later this week, and it appears that one of them is Turtle Rock Studios returning to Back 4 Blood with a sequel…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "5e55eb7323d1b3d5179e32b78e955a8d900ce788",
+      "title": "Kevin Connor, Director of ‘Motel Hell,’ Dies at 89",
+      "source": "iHorror",
+      "url": "https://ihorror.com/kevin-connor-motel-hell-director-dies-89",
+      "category": "film",
+      "published": "2026-12-08T12:24:21.000Z",
+      "snippet": "The British director made 'Motel Hell' and the last of the Amicus horror anthologies after two decades as a film editor.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "f90b5e21b7368bf6b6b588b569887c5e33dd1f44",
+      "title": "Pre-order Hammer Films’ Doctor Morelle 4K UHD Limited Collector’s Edition",
+      "source": "Bloody Flicks",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLWJrSTZFNVdSaUt6SFJIazlxSHo3SUtGdGZ4MjBnVFRJenpod1ZaODAxWmhyTDVNOEhjLTVUVlI2bmpDbGp4N3NiMjFhRkZ6U21xeFNLbGNPRWRXQTZiZHV0bjFvY05VOUtEWHN4NzNJZjdjUU54OUJyOTRJUnFOMTlSN2ItMmk2YnV0OWdzLVI3NGdNeklXUERENDhITEhGYk9val8zVTRaZnd0bktzMw?oc=5",
+      "category": "discs",
+      "published": "2026-12-08T11:00:00.000Z",
+      "snippet": "",
+      "matched": [
+        "Hammer Films"
+      ],
+      "classic": true,
+      "why": "Hammer Films",
+      "amazon_query": null
+    },
+    {
+      "id": "105c76b70d211f83e37f83d69f16e87f8db937aa",
+      "title": "TIH 688: Christina Henry on Pinfeathers, Discovering The Lord of the Rings, and Writing and Selling Her First Novel",
+      "source": "This Is Horror",
+      "url": "https://www.thisishorror.co.uk/tih-688-christina-henry-on-pinfeathers-discovering-the-lord-of-the-rings-and-writing-and-selling-her-first-novel",
+      "category": "books",
+      "published": "2026-12-08T10:27:52.000Z",
+      "snippet": "In this podcast, Christina Henry talks about Pinfeathers, discovering The Lord of the Rings, selling her first novel, and much more. About Christina Henry Christina Henry is a horror and dark fantasy…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "28401b4bb6164908dcb1e8272d5bc3b9f1fb99cd",
+      "title": "Bidding Opens at $6m For Frank Frazetta’s Death Dealer II",
+      "source": "Fine Books & Collections",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0dhXzlCclVWNnhQbGlteGxGai1IckZsbFVSSldreEEzcld0MlAwRHN3Z042SF9lZEJQYXdRZ09tZVl1cHNOOUpqR1Vsa0NjU0Y2ZVFvXzRPRTVJR2tWeFBidW1fT0ZyeXlQTjZ6dVhHalA5STRGUkE0R29Gbi1RTW5kQi1CWEwwSjJFVHEtUHdRV2p1XzhLWk5qN19kMHM?oc=5",
+      "category": "collect",
+      "published": "2026-12-08T10:20:21.000Z",
+      "snippet": "",
+      "matched": [
+        "Frank Frazetta"
+      ],
+      "classic": true,
+      "why": "Frank Frazetta",
+      "amazon_query": null
+    },
+    {
+      "id": "c7336899b64eb5209f8c6fb5adf974d870054350",
+      "title": "BEWARE THE GRAY GHOST: Dig This Week’s Unseen BATMAN: THE ANIMATED SERIES Episode Print",
+      "source": "13th Dimension",
+      "url": "https://13thdimension.com/beware-the-gray-ghost-dig-this-weeks-unseen-batman-the-animated-series-episode-print",
+      "category": "comics",
+      "published": "2026-12-08T05:02:49.000Z",
+      "snippet": "DESPOP TUESDAYS! Back on Oct. 27, DESPOP TUESDAYS was devoted to Des Taylor’s groovy print celebrating the Batman: The Animated Series episode The Laughing Fish. It was one of six licensed prints…",
       "matched": [],
       "classic": false,
       "why": "horror subject",
       "amazon_query": null
     },
     {
-      "id": "3fe8466c6c5d1eead7700f611e92dce98e453cfb",
-      "title": "The Mothman Prophecies Hid Its Most Chilling Warning in Laura Linney’s Christmas Eve Dream",
-      "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/the-mothman-prophecies-hid-its-most-chilling-warning-in-laura-linneys-christmas-eve-dream",
+      "id": "670fd7af8a9e6326121f1ad3f62d0df3947a1770",
+      "title": "All the New International Horror Coming Your Way This December",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/new-international-horror-christmas-december",
       "category": "film",
-      "published": "2026-12-07T15:52:32.000Z",
-      "snippet": "Christmas presents float above submerged cars in The Mothman Prophecies (2002). Those gifts were supposed to be opened in someone’s living room. Instead, they drift through the aftermath of a…",
+      "published": "2026-12-08T00:15:28.000Z",
+      "snippet": "Another month, another list of incredible international horror movies you need to add to your watch list. Check out our picks for December.",
       "matched": [],
       "classic": false,
       "why": "horror outlet",
       "amazon_query": null
     },
     {
-      "id": "0c26b12e2bfdce67468821add7a85adb72509702",
-      "title": "‘Elm Street 4’ Director Renny Harlin Explains Why He Made Freddy Krueger the Hero",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/news/599796/renny-harlin-elm-street-4-freddy-hero",
-      "category": "film",
-      "published": "2026-12-07T15:37:24.000Z",
-      "snippet": "By the time Renny Harlin took over A Nightmare on Elm Street 4: The Dream Master, Freddy Krueger was already",
-      "matched": [
-        "Freddy Krueger"
-      ],
-      "classic": false,
-      "why": "Freddy Krueger",
-      "amazon_query": null
-    },
-    {
-      "id": "62e2d02937ae397d5fe9e7d4abb28b0372bd5a1c",
-      "title": "Sasquatch Factor: Wild Country Bigfoot Doc Streams Christmas Eve",
-      "source": "iHorror",
-      "url": "https://ihorror.com/sasquatch-factor-wild-country-bigfoot-doc-streams-christmas-eve",
-      "category": "film",
-      "published": "2026-12-07T15:35:07.000Z",
-      "snippet": "If your holiday plans include a trek into the deep woods, even if it’s only from the couch, Small Town Monsters has something for you. Sasquatch Factor: Wild Country debuts on digital platforms…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "bf0fa9dd9d8956bc657d4f133b86f793a61937de",
-      "title": "Renny Harlin Wanted Aliens in Ripley’s Cornfield for ‘Alien 3’: “That Poster Alone Sells the Movie”",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/news/599790/renny-harlin-alien-3-cornfield",
-      "category": "gear",
-      "published": "2026-12-07T15:21:35.000Z",
-      "snippet": "Ripley opens the back door of her farmhouse, and a Xenomorph in the cornfield looks at her. That’s the Alien",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "b5f4ddc9baaf1153337edea53d02b351078ecc0d",
-      "title": "‘Above the Below’ Review: Idris Elba’s Underwater Survival Thriller Is Equal Parts Claustrophobic and Frustrating",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/reviews/3977667/above-the-below-review-idris-elbas-underwater-survival-thriller-is-equal-parts-claustrophobic-and-frustrating",
-      "category": "film",
-      "published": "2026-12-07T15:16:33.000Z",
-      "snippet": "There’s a debate, of sorts, among filmgoers and film critics regarding the validity of negatively critiquing a genre film for dumb choices made by characters. On the one hand, onscreen idiots give…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "0b2c3ff41fab300485537467fba3d797834f19da",
-      "title": "Robert Eggers’ “WERWULF” Unleashes New Stills Ahead of Christmas Release",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/robert-eggers-werwulf-unleashes-new-stills-ahead-of-christmas-release",
-      "category": "film",
-      "published": "2026-12-07T15:15:00.000Z",
-      "snippet": "The NOSFERATU director’s latest will howl into cinemas this holiday season.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "f64781309919b44f701d565dc5308beec24c4e93",
-      "title": "Revisiting The Eerie Christmas Road Trip Nightmare That Is DEAD END",
-      "source": "Daily Dead",
-      "url": "https://dailydead.com/revisiting-the-eerie-christmas-road-trip-nightmare-that-is-dead-end",
-      "category": "comics",
-      "published": "2026-12-07T15:06:55.000Z",
-      "snippet": "When it comes to holiday horror movies, there are a decent number of options. Black Christmas, Silent Night, Deadly Night, and Better Watch Out are all great choices. But if you’re looking for…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "57b23b922ea803d6816b2ef9a05dc6d12b46ce2b",
-      "title": "Limp Bizkit, Architects, Rob Zombie, Spiritbox among star names confirmed for first UK Ozzfest in 17 years: \"Ozzy lit a fire that will burn for generations. Let’s make it burn brighter than ever\"",
-      "source": "Louder",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSlFLQUFTR3YtaDRvSmxBUWNVZktDX3g5RGs4Y2VMTHNMYk9KM2tRUVZ6a2xRQktJWmIxQlViQkVSdHVfTmk0c0JQT0FWbm5GUjNPaUlvaEZBc281emZNSzBuSk1aNTZyX3lvQm1YNG5fU2xHZ3liVUEzalk1VDZpWk56UGZ5ZmpLS1pISnRGWEFJLTV5dlBzODd2LVF0MkRYRTVTMWxWa3Z1T2lVMlJFdVV3?oc=5",
+      "id": "0e336fff94f8fee8bd30207ae9ddfabdae4bb4f9",
+      "title": "Bassist BECKY BALDWIN Says \"It's A Little Less Daunting\" Working On New MERCYFUL FATE Music After The Success Of TONY IOMMI's Solo Album",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQ1pFYU5UOGQ4TExfYnc0bUtrWDcwczhUZnFNOGFGLTFvd3AtTHNLQ2hBaUgtUFNfUm1ja3NKcS1STWpuN0RvVnh1MXVlZmZ2bG01SHRmZFQzTmhNNDVWd0gycDBjbmdESWVPZVgxWnQzQUNuTkM4b29reXN2SkhCUDNMaVZ0ZDFlMnhBRGNzeHk5ampGX0NVX2Z6VjBHa1BBc2hTVXpjTGFfQ2JzRnpBWjJTb3QzVnZkVHZ2MTBJTzJGSEpkY05keVAxY1ltc25NMmN2cjc0QkxjV1BtZ192OTNfeXNhandWNlZiQkVPMExZRkU?oc=5",
       "category": "metal",
-      "published": "2026-12-07T15:05:00.000Z",
+      "published": "2026-12-07T23:39:09.000Z",
       "snippet": "",
       "matched": [
-        "Ozzy Osbourne"
+        "Mercyful Fate"
       ],
-      "classic": false,
-      "why": "Ozzy Osbourne",
+      "classic": true,
+      "why": "Mercyful Fate",
       "amazon_query": null
     },
     {
-      "id": "8702bd19228d72244f7176f5a2cb06354b788522",
-      "title": "All 3 Seasons Of Stephen King's Best TV Crime Thriller Are Worth Binging",
-      "source": "ScreenRant",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ0ZRc1dOdUtJQk9URDJ5cXo2THEwZFdJVkJWMEdHeXU5OXF6dF80LTNQUlVJR0tlZFpXai1uZmpPcE1rSlRwQzdsX0d2SlJ4OEhUSWdVWW5nQUdybEJHWVZrOHY4aW9KeHAtbGs0eERrdVFMdE55NUtNZ2gtTE0yMjFjYktHMEN0ZUh0Uw?oc=5",
-      "category": "books",
-      "published": "2026-12-07T15:00:20.000Z",
+      "id": "eb607ef843288f3ca75a428a3bfb3b4de74a0a87",
+      "title": "Heritage Set to Auction Highest-Grade Copy of Conan the Barbarian's First Appearance in Existence",
+      "source": "ComicBook.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN05HMGppSGVLX1FVMEpseTRsUjZfXzNkcW9ESkhFM2tjUnhVbXhwd0pjN2J0NHBqMjdZRWUwUjFkaElvNWtYanp0dHdVVjZGVlRUZUlzRGRTTWZyOEZfdDNSWHFjUzR1OWJYU2plMzRrQVZvb3p3YTFkZ09EUEdUbkhyT081dmdpSjJUZGJ3U2NvUkdkc3BuVTJXVlVsVFhia1ZCRTZ0c1o4YnZ2d3BDb0lId2FpNnMzbEJVOVhDQlhIMS1HVWdPSnM1d05abzhhTzdZ?oc=5",
+      "category": "collect",
+      "published": "2026-12-07T23:23:00.000Z",
       "snippet": "",
       "matched": [
-        "Stephen King"
+        "Robert E. Howard"
       ],
-      "classic": false,
-      "why": "Stephen King",
+      "classic": true,
+      "why": "Robert E. Howard",
       "amazon_query": null
     },
     {
-      "id": "57bf304205fa612956aaf1c39b330eb179bb6a58",
-      "title": "Reeker (Review)",
-      "source": "Horror Society",
-      "url": "https://www.horrorsociety.com/2026/12/07/reeker-review",
+      "id": "1db4b08b1656d4e0adda2985c4cbb96e1e8ae336",
+      "title": "Frank Frazetta The Mucker Cover Painting Sells at Heritage",
+      "source": "stupidDOPE",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdzNISnBLRDNremlpakxWUm1Yd2xkbXhZM2hmWnViN3FYLU8wSVVnbXJQQk1hcmVua0cyQl9OeGdqeWxXeFh4dmZfeE0zTkVKWkJ0RS1VU1djWGJCTFNZak5OaDI5LURYeHdkcGdEamtRVHpKUXZDd1puZ2RGZGRmSjlLSU9fY3l3LXJnblNwU0gyX1Bsd0dLTi1IdkJqVWdSX2hRYnk2NVJSejBMVmVDZGxTWjhZNXp1VHQ1XzgxdkN1WE5tbUNwT0N5Rk1iLThMOU9QOQ?oc=5",
+      "category": "comics",
+      "published": "2026-12-07T22:30:31.000Z",
+      "snippet": "",
+      "matched": [
+        "Frank Frazetta"
+      ],
+      "classic": true,
+      "why": "Frank Frazetta",
+      "amazon_query": null
+    },
+    {
+      "id": "74336a1f3cfb94902d588733b233fe632425554b",
+      "title": "OBSESSION Director Curry Barker’s Next Film Adds A STRANGER THINGS Alum",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/anything-but-ghosts-curry-barker-david-harbour",
       "category": "film",
-      "published": "2026-12-07T14:31:08.000Z",
-      "snippet": "Director – Dave Payne (Alien Terminator, Addams Family Reunion) Starring – Devon Gummersall (iZombie, Dead and Breakfast), Derek Richardson (Hostel, American Horror Story), and Tina Illman (Merlin…",
+      "published": "2026-12-07T21:14:50.000Z",
+      "snippet": "Just as Curry Barker's OBSESSION earns three Golden Globe nominations, the director's next film is growing more star-studded, with a STRANGER THINGS alum joining the fray.",
       "matched": [],
       "classic": false,
       "why": "horror outlet",
       "amazon_query": null
     },
     {
-      "id": "1cfd1a31bf72056ea0bed0182739fe8cd3bac811",
-      "title": "‘Resident Evil Veronica’ to Make Appearance at The Game Awards 2026",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/video-games/3977641/resident-evil-veronica-to-make-appearance-at-the-game-awards-2026",
-      "category": "film",
-      "published": "2026-12-07T14:30:33.000Z",
-      "snippet": "Earlier this year, Capcom announced that we were getting that long-awaited remake of Resident Evil Code: Veronica. But apart from a few drips of info (including some rumours), we haven’t heard much…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
+      "id": "70a7dbdc201fe926497c9ff0544529e20aa1c023",
+      "title": "CRAIG LOCICERO Says FORBIDDEN Is Already Gearing Up To Write Next Studio Album, Addresses CHRIS KONTOS's 'Surprise' Exit",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/craig-locicero-says-forbidden-is-already-gearing-up-to-write-next-studio-album-addresses-chris-kontoss-surprise-exit",
+      "category": "metal",
+      "published": "2026-12-07T19:53:25.000Z",
+      "snippet": "FORBIDDEN founding guitarist Craig Locicero says the Bay Area thrash veterans are already gearing up to begin writing their next studio album — and confirmed that former drummer Chris Kontos's recent…",
+      "matched": [
+        "Forbidden"
+      ],
+      "classic": true,
+      "why": "Forbidden",
       "amazon_query": null
     },
     {
-      "id": "fe7b1451efc2733210d298368ad00ce21043aa13",
-      "title": "Original Sins: ‘Vought Rising’ Trailer Takes ‘The Boys’ Back to the Beginning",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/trailer/599782/vought-rising-official-trailer-premiere",
-      "category": "film",
-      "published": "2026-12-07T14:28:39.000Z",
-      "snippet": "Before The Boys, there was Vought Rising. Prime Video has released the official trailer for its prequel series, bringing Jensen",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
+      "id": "5e6b2036f82bd9d5a187a36957aa0dbc1a7eae0b",
+      "title": "“We used Elton John’s old mixing desk. We were playing through the same EQ strips that Brian May would have been recording through”: Green Lung’s Scott Black on the challenges of Deep Purple guitar/organ harmonies and what metal can learn from Moto",
+      "source": "MusicRadar",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hQlNrRkhYWHZaVGlQdVpOeU8yQUsyZExlc2s1d1YwVGVObFUxUU1vWEF5OTJFbTh6TnVqd2ozWkFoNXlPVmJYdHJ3SUtFMXRWSTZENkZVRGgwdXRLMkhTZXgydl80R1UwZHdWMzJzaHVicDAzQThnOTJ3?oc=5",
+      "category": "metal",
+      "published": "2026-12-07T19:14:32.000Z",
+      "snippet": "",
+      "matched": [
+        "Deep Purple"
+      ],
+      "classic": true,
+      "why": "Deep Purple",
       "amazon_query": null
     },
     {
-      "id": "87d5d67faee7e8a56b55cf3b510411be9f8cd0e4",
-      "title": "Unpacking Judi Dench’s Oscar-Nominated Predatory Role in Thriller ‘Notes on a Scandal’ [Horror Queers Podcast]",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/podcast-news/3977633/unpacking-judi-denchs-oscar-nominated-predatory-role-in-thriller-notes-on-a-scandal-horror-queers-podcast",
-      "category": "film",
-      "published": "2026-12-07T14:10:17.000Z",
-      "snippet": "After three weeks of covering genre-defying texts in Paul Verhoeven’s rape/romance Elle (listen), Audrey Hepburn and Cary Grant’s spy/mystery film Charade (listen) and David Lowery’s phantasmagorical…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "7493c7b4aa9d02db6446fd80da06a224c2942401",
-      "title": "Interview: VIOLENT NIGHT 2 Director Tommy Wirkola Likes His Laughs Bloody",
+      "id": "ff8397708cee4ed38c7a5cb5b45d2ddcc1efcffb",
+      "title": "Horror Highlights: THE SURVIVOR TAPES, THE HOST 4K UHD/Blu-ray, OBSESSION Golden Globe Nomination Reactions",
       "source": "Daily Dead",
-      "url": "https://dailydead.com/interview-violent-night-2-director-tommy-wirkola-likes-his-laughs-bloody",
-      "category": "film",
-      "published": "2026-12-07T14:09:35.000Z",
-      "snippet": "Tommy Wirkola knows how to put more heft in his punches when it comes to sequels. With Violent Night 2, in the same vein as Dead Snow 2, Wirkola goes bigger with the blood and guts as well as the…",
+      "url": "https://dailydead.com/horror-highlights-the-survivor-tapes-the-host-4k-uhd-blu-ray-obsession-golden-globe-nomination-reactions",
+      "category": "discs",
+      "published": "2026-12-07T18:18:16.000Z",
+      "snippet": "THE SURVIVOR TAPES – Zombie Horror Anthology Featuring Sam Witwer, Ashly Burch & More: “Video Game Voice Actors Bring the Zombie Apocalypse to Life in THE SURVIVOR TAPES: New independent horror…",
+      "matched": [],
+      "classic": true,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "1ec9ff8c6d56e345497dcec96cb3abbdfeda9bb6",
+      "title": "Original Lineup Of Canadian Death/Thrash Pioneers SLAUGHTER To Reunite For 'Strappado' 40th-Anniversary Concert In Toronto",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/original-lineup-of-canadian-death-thrash-pioneers-slaughter-to-reunite-for-strappado-40th-anniversary-concert-in-toronto",
+      "category": "metal",
+      "published": "2026-12-07T18:03:22.000Z",
+      "snippet": "The original lineup of Scarborough, Ontario, Canada's death/thrash/crossover pioneers SLAUGHTER will reunite onstage on Saturday, April 3, 2027 at The Concert Hall in Toronto to celebrate the 40th…",
+      "matched": [
+        "metal genre"
+      ],
+      "classic": true,
+      "why": "metal genre",
+      "amazon_query": null
+    },
+    {
+      "id": "6841c12fc469f46f388f36fbd0e9888b231899de",
+      "title": "Sesame Street ReAction Blind Box Wave 07 - Individual Blind Box",
+      "source": "Super7 (new arrivals)",
+      "url": "https://super7.com/products/sesame-street-reaction-blind-box-wave-07-individual-blind-box",
+      "category": "gear",
+      "published": "2026-12-07T16:47:15.000Z",
+      "snippet": "Vendor: Super7 Type: Figures Price: 15.00 ¡Hola, amigos! The Spanish word of the day is “nuevo” because we have something new for you! Our newest Sesame Street Blind Box ReAction Figures set includes…",
       "matched": [],
       "classic": false,
-      "why": "horror outlet",
+      "why": "horror subject",
       "amazon_query": null
     },
     {
@@ -247,87 +486,6 @@
       "amazon_query": null
     },
     {
-      "id": "f6156f0ccabd3dd34ecc5966f7681c28026be5af",
-      "title": "Thomas Jane Says He Was “Miscast” as the Punisher and Praises Jon Bernthal",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/comics-books/599778/thomas-jane-punisher-miscast-war-zone",
-      "category": "film",
-      "published": "2026-12-07T13:58:24.000Z",
-      "snippet": "Thomas Jane (The Mist) doesn’t think he was the right actor to play Frank Castle. And while he’s happy with",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "b26724d8d3d19d3f9d4ec41532f37fa5fdc17914",
-      "title": "JORN LANDE Reveals Why Recording With TONY IOMMI Took 22 Years To Happen, Picks RONNIE JAMES DIO As \"The Greatest Rock Or Metal Singer Of All Time\"",
-      "source": "Sonic Perspectives",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRWE1T1BpNHRacnhYTTNOZjUtcEx5WE96TkJwcTJLYk55S0paM3ZUSUVyYllTNVlpYWdnS19vZmd1VFdMaHQyMjM1by0zUFBySVhKei1IbzBaRmhkRU1tblp0eGJZM0xaYkxaT2pXNlBGMFBRMzFqU1h3RTh0NnBaU2VXOXJZajBMaExsLUFHOGZSOTZCY1NPMEpkMXJlcmV4RTdVOFFBd1VUMjdFNWVnVEp0cDE5V2tzR2dnRDVSZ1ZNUFhvcVlYSGh4cDdMazFNNFJ1Uk9aMXBZT1FPMkJ6bERJcEh6Qm53Rkl5U0t2Vm16UHk3cFpsM2d4eHZPOVlRZ3VCdWV1S2c0VGpMMV90akFB?oc=5",
-      "category": "metal",
-      "published": "2026-12-07T13:49:15.000Z",
-      "snippet": "",
-      "matched": [
-        "Dio",
-        "Ronnie James Dio"
-      ],
-      "classic": true,
-      "why": "Dio, Ronnie James Dio",
-      "amazon_query": null
-    },
-    {
-      "id": "414564fced1170ec6a8d251e143e868f3002b0d4",
-      "title": "“Death Bitch 2” Now Available on DVD & Blu-Ray",
-      "source": "Horror Society",
-      "url": "https://www.horrorsociety.com/2026/12/07/death-bitch-2-now-available-on-dvd-blu-ray",
-      "category": "discs",
-      "published": "2026-12-07T13:41:49.000Z",
-      "snippet": "The new action film “Death Bitch 2” from award-winning filmmakers Ken Brewer (Death Bitch) and Meri Gyetvay (Zombie Rage) stars horror icons Michelle Bauer (Hollywood Chainsaw Hookers, Nightmare…",
-      "matched": [],
-      "classic": true,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "82070d3d2eb2e84394c109acd6577203bcb4fbdd",
-      "title": "‘Obsession’ Breakout Inde Navarrette Nabs Golden Globe Nomination for Best Actress in a Comedy",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/obsession-inde-navarrette-golden-globe-nomination-1236966139",
-      "category": "film",
-      "published": "2026-12-07T13:27:11.000Z",
-      "snippet": "After taking over the box office and horror fandom earlier this year, “Obsession” is kicking off its awards season run with the Golden Globes. Director Curry Barker’s horror sensation has been…",
-      "matched": [],
-      "classic": false,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "d4accb60496f2680dd8060ea792b327c394fd6bd",
-      "title": "Hail to the Grin: The Bruce Campbell Photo Behind the Iconic ‘Army of Darkness’ Poster",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/news/599767/army-of-darkness-bruce-campbell-poster-photo",
-      "category": "gear",
-      "published": "2026-12-07T13:24:37.000Z",
-      "snippet": "The Army of Darkness theatrical poster is one of those images that take me straight back to the video store.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "493815df6656122b3d83edb678b12b4452d2135e",
-      "title": "Dive Deep Into the Demo for Upcoming Psychological Horror Title ‘BATHYSPHERE’ [Trailer]",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/video-games/3977638/dive-deep-into-the-demo-for-upcoming-psychological-horror-title-bathysphere-trailer",
-      "category": "film",
-      "published": "2026-12-07T12:30:30.000Z",
-      "snippet": "Deep-sea deduction mixed with psychological horror is on the way, courtesy of indie studio base0 and their newly-announced title, BATHYSPHERE. Not only that, but along with the announcement, you can…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
       "id": "2f2688518d998a6652a2f638446885958db5f2b9",
       "title": "‘Alien Trilogy’ Remaster Brings Ripley Back in 2027",
       "source": "iHorror",
@@ -341,44 +499,33 @@
       "amazon_query": null
     },
     {
-      "id": "4ca16373f6fbe9b59181224b651710912ad13e86",
-      "title": "Doll Haus of Dread Leak For New 2027 Release",
-      "source": "iHorror",
-      "url": "https://ihorror.com/doll-haus-of-dread-leak-for-new-2027-release",
-      "category": "gear",
-      "published": "2026-12-07T10:14:10.000Z",
-      "snippet": "Welcome to the era of the Doll Haus of Dread. These 11” gore-geous beauties are horror movie inspired fashion dolls, and they have a firm grip on the toy world. JAKKS Pacific toy company debuted the…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "36492acad004ca065bbb2ce627b3c4a8dff02b67",
-      "title": "“THE X-FILES” CREATOR WANTS TO BRING BACK SPIN-OFF",
-      "source": "Scream Horror Magazine",
-      "url": "https://www.screamhorrormag.com/the-x-files-creator-wants-to-bring-back-spin-off",
-      "category": "film",
-      "published": "2026-12-07T06:07:08.000Z",
-      "snippet": "Things are on the up for fans of The X-Files. As we’ve reported regularly, a reboot of the hit show is in the works at Hulu. Filmmaker Ryan Coogler is behind the show, with original creator Chris…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
       "id": "482e3c70c59e720c6b32eb9e97d185b5781af942",
       "title": "Trouble rope in Rick Rubin for cult favourite fourth album",
       "source": "Louder",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sam1xWTBKQU9OdklnSkFuTlFtVDlyTW5ISXhDZGdBcnpncjhwNmdQQlF3YkpPU0NjanRFMF9WcGxySnJYWVdXTU5KYVNTN2lSUTVqcEFmMXFYeFdYYTRRc1VydGZiTzY4NTVLX3MwZFVqU3NBaVRwUA?oc=5",
       "category": "metal",
-      "published": "2026-12-07T05:00:31.000Z",
+      "published": "2026-12-07T04:55:00.000Z",
       "snippet": "",
       "matched": [
         "Trouble"
       ],
       "classic": true,
       "why": "Trouble",
+      "amazon_query": null
+    },
+    {
+      "id": "a3e4faed113e5fa29aaffa036c46075aa7d00c95",
+      "title": "John Carpenter's Escape From L.A. [4K UHD]",
+      "source": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9vYnpwTlhCMUFKcDI3bEJGN1d3NWxwRjFIRlh1Z1dGN29YVDhpYXMySHBFNDcxanVZOThB?oc=5",
+      "category": "discs",
+      "published": "2026-12-07T04:19:23.000Z",
+      "snippet": "",
+      "matched": [
+        "John Carpenter"
+      ],
+      "classic": true,
+      "why": "John Carpenter",
       "amazon_query": null
     },
     {
@@ -397,49 +544,6 @@
       "amazon_query": null
     },
     {
-      "id": "0a2728037e12726c40996508d8644600e54ec520",
-      "title": "Something to Live For by Katie Cunningham Review: The Vampire Who Was Never Free",
-      "source": "Ginger Nuts of Horror",
-      "url": "https://gnofhorror.com/something-to-live-for-review-katie-cunningham",
-      "category": "books",
-      "published": "2026-12-06T23:42:00.000Z",
-      "snippet": "This Something to Live For review looks at Katie Cunningham's queer vampire novel from Dead Sky Publishing, in which a vampire of a hundred years wakes up human in a Scottish island bunker. It is…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "b46d5c1e8986ad910d7212af7cac1c2f0a465cf5",
-      "title": "Kreator - Announce 2027 European Summer Tour",
-      "source": "Metal Storm",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaZnlTN0NqbEwyNFNLeXExa2phdEJEU01aUlRzbHgxbC1fMkdnTFJ6UHVCcHN4OWMwVEFrU2o2YU4yUXFmVGc1aG9Lejl4WlF5c0VvMjZOUjlqS2R2Nm5EcEh3UjJtaElpa1FOekFB?oc=5",
-      "category": "metal",
-      "published": "2026-12-06T21:16:42.000Z",
-      "snippet": "",
-      "matched": [
-        "Kreator"
-      ],
-      "classic": true,
-      "why": "Kreator",
-      "amazon_query": null
-    },
-    {
-      "id": "5fd4ca32c43dda9d1b3a672caad9862061b7edfb",
-      "title": "Terry Pratchett’s 189-Minute H. P. Lovecraft Tribute Is A Masterclass In Fantasy Comedy",
-      "source": "ScreenRant",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkpDUDhiOEFXNHZDZ2NPcTA5VjMtd25jODhkUzBTZG9XcjQ0MExtYk9pYlFuNlZTSm51ZXNRYTJFWVllcC1rMnZrNmhvRGtsY0VpNWhjb01zMTBfbHdSUTlKbzAzWUdZcDJWaGNJdGpvb0g1TldIODJOaVpBd2xRZFdzWHVLZ0VpTGh6dWZCWUdSbWpvUWRfNllhaw?oc=5",
-      "category": "books",
-      "published": "2026-12-06T21:01:18.000Z",
-      "snippet": "",
-      "matched": [
-        "H. P. Lovecraft"
-      ],
-      "classic": false,
-      "why": "H. P. Lovecraft",
-      "amazon_query": null
-    },
-    {
       "id": "2a543503a9dea7cbaa4030d007143e6e158e743f",
       "title": "CRYSTAL LAKE Revealed The True Evil Behind Jason’s Mask, And It’s Real",
       "source": "Fangoria",
@@ -455,125 +559,32 @@
       "amazon_query": null
     },
     {
-      "id": "23a525aaa505a79036d5abc2be0f8d27336c2145",
-      "title": "“I don’t think Ritchie or Ian Gillan spoke one word to each other”: The ‘forgotten’ Deep Purple album and “the biggest shame in rock’n’roll”",
-      "source": "Louder",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORDQzWmQ5eVBsUnlCZTZOa2ZTcHNqX25CcElXaERRbzFMS1JFYzV3bzZSWklLZ2ZRbmtxSVM1aUZWb1RDQWM1QXhSUjRfclJpQ0xXNzdPVk91Q090alh6NkRpUXVXUFgzak1wSm45VVpyYVVJaEZLX29KaWtOZHg0UENQbDl1ZGhQeTUyQ2RKaFJ1dldNcy1fRnU3bmJhSzA?oc=5",
-      "category": "metal",
-      "published": "2026-12-06T16:00:00.000Z",
-      "snippet": "",
+      "id": "3c3071ad3e45535f54a0dbb1ef5e656f6d9b2fa1",
+      "title": "Hiya Toys Unveils “The Evil Dead” Ash Figure With Full Graveyard Diorama",
+      "source": "Rue Morgue",
+      "url": "https://rue-morgue.com/hiya-toys-unveils-the-evil-dead-ash-figure-with-full-graveyard-diorama",
+      "category": "gear",
+      "published": "2026-12-05T20:03:23.000Z",
+      "snippet": "The 6.2 inch figure ships loaded with chainsaw, Book of the Dead, and a grave marker display base, with preorders open now ahead of an early 2028 release.",
       "matched": [
-        "Deep Purple"
+        "Evil Dead"
       ],
-      "classic": true,
-      "why": "Deep Purple",
-      "amazon_query": null
-    },
-    {
-      "id": "ac3df102a2f87d6d720a8aba9761827ab2f2dc41",
-      "title": "Comic Book Preview – Star Trek: Red Shirts – Ghost of the 21st Century #5",
-      "source": "Flickering Myth",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVEwWXZHdlkxR2l4Y3JYUVhtckNyVUpLUklwY05WYzBpLTRwZnZpZ2kwcGVENkYySUh6cEdvX0xJUWZ1RElESjg1VHJNLVVPOWJ2QlRyUlB5QmZQaWU5YnRWRlhzNjF3VjRZMmU0UUpiUEpTZ1BZYVQ2UFVYU29wWmdmOXMtSHZtS3RTWXZvT0ZPSlRGaXJDVWpSTGtoR2lH?oc=5",
-      "category": "comics",
-      "published": "2026-12-06T14:45:44.000Z",
-      "snippet": "",
-      "matched": [],
       "classic": false,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "da5429fe0795ffdf1e9c185e9ed38aac9a7d5949",
-      "title": "SINGLE BULLET THEORY Frontman MATT DIFABIO Shares Vocal Cover Of NEVERMORE’s “The Seven Tongues Of God”",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVVoaEpCQ043X1dQVU84M0kyd0ZCbjV6STFnYUZsSDRaS29vY2V0VlBHNWZUVVhZWWtJTzRmdS1iX3A5QkdyUlJxQ3BKaUc1Z1hvUmlpYWxsb2RVazlMUE92dGRTTU5OeklpTURnLXdSdm5Da0lNQ1NLT3VuZDVsbng4ZUFSUm56ZU5fSTNDNDh6MFhQS0x5ZWh0OGRNZ19hNDcwR1Z6NXNsLXU5Ty1mODNyWFBITUNQbzNrNXJ3eFhYX1NYRnVMYg?oc=5",
-      "category": "metal",
-      "published": "2026-12-06T13:25:56.000Z",
-      "snippet": "",
-      "matched": [
-        "Nevermore"
-      ],
-      "classic": true,
-      "why": "Nevermore",
-      "amazon_query": null
-    },
-    {
-      "id": "0d1e7c2ff7570bd1a0f3a79815bac19373f5fc87",
-      "title": "The bloody detail in Warner Archive’s 4K UHD restoration of “Horror of Dracula” will have you thirsting.",
-      "source": "Elements of Madness",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TVmdDajlLb1NVaFU1ZXVTLUpRN2VBMHRCYnZwSDdCZlNyTzdycnpRUTJjOUxfV0JXZkFQOXNHLUsxUEl2N1FkdFhQeWY0bzZBODk5UXlVYjdweUU?oc=5",
-      "category": "discs",
-      "published": "2026-12-06T12:00:14.000Z",
-      "snippet": "",
-      "matched": [
-        "Dracula"
-      ],
-      "classic": true,
-      "why": "Dracula",
-      "amazon_query": null
-    },
-    {
-      "id": "5e7c9c5738762eab7b97cd2b7a7f6978ad4314a1",
-      "title": "ANNIHILATOR Guitarist / Founder JEFF WATERS Hints At Planning Tribute To Late Singers RANDY RAMPAGE And COBURN PHARR",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdnRDTGswZmMwYkQ3TWVYVlZ6RWQ0aWhjRmx2X21UQ2FFeEs5UTJ1QmtsemoxN25PLWVtV2FSakNDNEQ5a1JGZ0o2a1lndEk1WU53YXc3UVNkdjVnaEJ1Qk0zTUI3UzVjd19lVG1ENm9oSmkySW9BMTZ4SVh5NVBrOGxMQlE4U1laWU5CLTdRQlFJU1ZwWWdIaDhJMUdGVFVwdzBydHV6aXR5aHNGNXhFdkMtSEw0b1BBUmZYTlBtRWVpNXhBZl9qUnlFYVA3MFNrVEJVcEFnZXNXYk0?oc=5",
-      "category": "metal",
-      "published": "2026-12-06T10:55:10.000Z",
-      "snippet": "",
-      "matched": [
-        "Annihilator"
-      ],
-      "classic": true,
-      "why": "Annihilator",
-      "amazon_query": null
-    },
-    {
-      "id": "f4f21a105654da67070b6a3e3214bea2aced2dd2",
-      "title": "ARROW VIDEO ANNOUNCE STELLAR HORROR SLATE",
-      "source": "Scream Horror Magazine",
-      "url": "https://www.screamhorrormag.com/arrow-video-announce-stellar-horror-slate",
-      "category": "film",
-      "published": "2026-12-06T06:46:06.000Z",
-      "snippet": "Arrow Video have always been great when it comes to genre releases. From Alice Sweet Alice to Misery and then to Death Screams, the company has covered cult classics, mainstream hits, and downright…",
-      "matched": [
-        "Arrow Video"
-      ],
-      "classic": true,
-      "why": "Arrow Video",
-      "amazon_query": null
-    },
-    {
-      "id": "472ba6118278d09d50358d1ff9d250b4a81d7695",
-      "title": "Watch: Singer DAVID REECE Reunites With ACCEPT On Stage In Milan, Italy",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/watch-singer-david-reece-reunites-with-accept-on-stage-in-milan-italy",
-      "category": "metal",
-      "published": "2026-12-05T14:06:36.000Z",
-      "snippet": "Video has surfaced of former ACCEPT singer David Reece reuniting onstage with the German heavy metal legends' current lineup on December 2 at Alcatraz in Milan, Italy, where he joined frontman Mark…",
-      "matched": [
-        "Accept"
-      ],
-      "classic": true,
-      "why": "Accept",
-      "amazon_query": null
-    },
-    {
-      "id": "de764f3e231d71d1f4364bbc516e35c0f03353e4",
-      "title": "BACKROOMS Director Kane Parsons Just Nabbed A $20 Million First-Look Deal With A24",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/kane-parsons-backrooms-a24-20-million-deal",
-      "category": "film",
-      "published": "2026-12-04T22:36:41.000Z",
-      "snippet": "After the success of BACKROOMS, A24 is investing in Kane Parsons in a very big way.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
+      "why": "Evil Dead",
       "amazon_query": null
     }
   ],
   "desk": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "takes": [
+      {
+        "h": "Hiya Toys makes Ash from <em>The Evil Dead</em> (1981) in 1/12 scale",
+        "p": "Hiya Toys has opened pre-orders on its own shop for a 1/12-scale Ash Williams from <em>The Evil Dead</em> (1981), 6.2 inches tall, The Toyark reports. Accessories include a chainsaw, shotgun, Kandarian Dagger, open and closed Book of the Dead, and a graveyard display base. Shipping is scheduled for the first quarter of 2028.",
+        "src": "The Toyark",
+        "url": "https://www.toyark.com/2026/12/04/evil-dead-hiya-toys-ash-williams-figure-603466",
+        "cat": "gear",
+        "date": "2026-12-08"
+      },
       {
         "h": "Radial picks up Hammer&rsquo;s horror Western <em>Ithaqua</em> for the U.S.",
         "p": "JoBlo reports, citing Deadline, that Radial Entertainment has acquired U.S. rights to <em>Ithaqua</em>, from Hammer Films&rsquo; Hammer Presents banner, with a rollout planned for early 2027. Casey Walker directed; Luke Hemsworth, Kevin Durand, Michael Pitt, Craig Lauzon and Leenah Robinson star. It premiered at FrightFest London.",
@@ -621,14 +632,6 @@
         "url": "https://www.liljas-library.com/article.php?id=7906",
         "cat": "books",
         "date": "2026-12-02"
-      },
-      {
-        "h": "BigBadWorkShop&rsquo;s The Raven Society raises a glow-in-the-dark H.P. Lovecraft",
-        "p": "Bleeding Cool reports BigBadWorkShop, the team behind Operation: Monster Force, has opened pre-orders for the campaign-exclusive R.I.P. H.P. Lovecraft Founder Edition, a 1:12 figure in green translucent glow-in-the-dark plastic with a Cthulhu head and limbs, a typewriter and a tentacled book. Release is listed for Q2 2027.",
-        "src": "Bleeding Cool",
-        "url": "https://bleedingcool.com/collectibles/lovecraft-returns-from-the-dead-for-bigbadworkshops-the-raven-society/",
-        "cat": "gear",
-        "date": "2026-12-01"
       }
     ]
   }
