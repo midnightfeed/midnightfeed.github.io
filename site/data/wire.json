@@ -1,35 +1,381 @@
 {
-  "built_at": "2026-12-11T21:50:07.827Z",
-  "built_for": "2026-12-11",
+  "built_at": "2026-12-12T20:32:29.216Z",
+  "built_for": "2026-12-12",
   "lead": {
-    "id": "149b634b443859610d1da2271224c7095551966f",
-    "title": "MARK OSEGUEDA: 'It's Way Past Time To Release A' New 'DEATH ANGEL Full-Length' Album",
-    "source": "Blabbermouth",
-    "url": "https://blabbermouth.net/news/mark-osegueda-its-way-past-time-to-release-a-new-death-angel-full-length-album",
-    "category": "metal",
-    "published": "2026-12-11T14:29:38.000Z",
-    "snippet": "DEATH ANGEL frontman Mark Osegueda says the veteran Bay Area thrash metal outfit will enter the studio in the summer of 2027 to record its long-awaited follow-up to 2019's \"Humanicide\", while also…",
-    "matched": [
-      "Death Angel"
-    ],
-    "classic": true,
-    "why": "Death Angel",
+    "id": "2597d688b90dd150112a8f4bafe283d116192c37",
+    "title": "Robert the Doll: The Cursed Toy Everyone Links to Chucky",
+    "source": "iHorror",
+    "url": "https://ihorror.com/meet-robert-creepy-doll-inspired-childs-play",
+    "category": "gear",
+    "published": "2026-12-11T18:03:35.000Z",
+    "snippet": "He sits in a glass case in Key West wearing a sailor suit, and visitors mail him apology letters. The Chucky connection is the least interesting thing about him.",
+    "matched": [],
+    "classic": false,
+    "why": "horror outlet",
     "amazon_query": null,
-    "lead_rule": "metal crossover: It (top tier)",
-    "image": "https://assets.blabbermouth.net/media/markoseguedabonedec2026_420x237.jpg"
+    "lead_rule": "collectible: Child's Play (top tier)",
+    "image": "https://ihorror.com/wp-content/uploads/2026/04/Robert-the-Doll.jpeg"
   },
   "items": [
     {
-      "id": "45dcac52fdaa6106090b9e6ce3825484dde3c3db",
-      "title": "Ripcord Launches Bloody Valentines Film Festival, Expanding To Include Feature Films",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/movie/3978344/ripcord-launches-bloody-valentines-film-festival-expanding-to-include-feature-films",
+      "id": "d228d07c4aa5be4b8273c3844affcc1cabc19ebb",
+      "title": "What a Bride Sacrifices for a Love Spell in ‘the White Reindeer’",
+      "source": "Creepy Catalog",
+      "url": "https://creepycatalog.com/what-a-bride-sacrifices-for-a-love-spell-in-the-white-reindeer",
       "category": "film",
-      "published": "2026-12-11T21:11:15.000Z",
-      "snippet": "Following the success of its inaugural Halloween Film Festival, Ripcord announced its second festival: Ripcord’s Bloody Valentines Film Festival. Running online February 9 – 14, with a live…",
+      "published": "2026-12-12T20:04:39.000Z",
+      "snippet": "The White Reindeer (1952) is a Finnish folk horror classic set in the frozen wilderness of Lapland. A lonely newlywed named Pirita, whose reindeer-herder husband is always away, visits the local…",
       "matched": [],
       "classic": false,
       "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "744032d3c41951fedbf065d0474651fe8287d686",
+      "title": "Nightwing #145 Preview: Witch Makes Commuting Even Worse",
+      "source": "Bleeding Cool",
+      "url": "https://bleedingcool.com/comics/nightwing-145-preview-witch-makes-commuting-even-worse",
+      "category": "comics",
+      "published": "2026-12-12T19:26:09.000Z",
+      "snippet": "Nightwing #145 brings the Witch of Bludhaven onto a subway train as Nightwing faces another potential tragedy, with a Boy Wonder teased as backup.",
+      "matched": [],
+      "classic": false,
+      "why": "horror subject",
+      "amazon_query": null
+    },
+    {
+      "id": "61224f5ab057c7311f04e41befe40fa7c191e86f",
+      "title": "Watch: All Appetite No Destruction As GUNS N' ROSES Deal With Technical Issues In Melbourne",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmhWdjVuME5xNkJDbXgyaERQaTJnSERHOTZLM2hheXN3V1A3VFZkSDRXNzY5NFNQOS1MSWEtaElzNFpVN1BveHhselhJd1lQYk5rdW1UT0ZNdGpMRFRSRnJTRFlQOTRmRlM0S3dybk1fblg0VUxid3NyM3YxYzVUYzdhYTY3VXctQUJVTlNZLTJoTG5ybnctNDd3QlRrYlJzNHJiUVR3QmJ0R3NqZnBzVjUwVFhSVDRyRXc?oc=5",
+      "category": "metal",
+      "published": "2026-12-12T19:15:10.000Z",
+      "snippet": "",
+      "matched": [
+        "Destruction"
+      ],
+      "classic": true,
+      "why": "Destruction",
+      "amazon_query": null
+    },
+    {
+      "id": "59024d1540e093345825f967fb0b8de70535ca62",
+      "title": "Watch LEX LEGION Perform KING DIAMOND Medley And MOTÖRHEAD Classics At First-Ever Concert In Gothenburg",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/watch-lex-legion-perform-king-diamond-medley-and-motorhead-classics-at-first-ever-concert-in-gothenburg",
+      "category": "metal",
+      "published": "2026-12-12T18:55:15.000Z",
+      "snippet": "LEX LEGION, the band featuring four-fifths of KING DIAMOND's classic late-1980s lineup, played its first-ever concert on Friday, December 11, 2026 at Filmstudion in Gothenburg, Sweden. Bringing…",
+      "matched": [
+        "King Diamond",
+        "Motörhead"
+      ],
+      "classic": true,
+      "why": "King Diamond, Motörhead",
+      "amazon_query": null
+    },
+    {
+      "id": "51ee8fcc4f77ede0ae11f5c99e2591fe7785b310",
+      "title": "Why the Directors of ‘Bring Her Back’ Rewrote Laura’s Ending",
+      "source": "Creepy Catalog",
+      "url": "https://creepycatalog.com/why-the-directors-of-bring-her-back-rewrote-lauras-ending",
+      "category": "film",
+      "published": "2026-12-12T18:34:39.000Z",
+      "snippet": "In Bring Her Back (2025), Sally Hawkins plays a foster mother, Laura, desperate to bring her dead daughter back. Directors Danny and Michael Philippou rewrote her ending, pulling back from a version…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "561ea2c998f007f9842d506010990524cf8c5f89",
+      "title": "EXCLUSIVE INTERVIEW: Chris LaMartina Takes SPIRIT TASTING On Tour",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/chris-lamartina-spirit-tasting-interview",
+      "category": "film",
+      "published": "2026-12-12T18:30:42.000Z",
+      "snippet": "Chris LaMartina is one of the most exciting voices in indie horror, and FANGORIA got an exclusive insight into the road show for his next movie, SPIRIT TASTING.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "ee4a910c9a06c173a40e305f7d883ad5a2860a4b",
+      "title": "‘Until Dawn 2’ Showcase Reveals Blanck Mass as Composer",
+      "source": "iHorror",
+      "url": "https://ihorror.com/until-dawn-2-blanck-mass-composer-gameplay-showcase",
+      "category": "film",
+      "published": "2026-12-12T17:17:22.000Z",
+      "snippet": "Firesprite and Sony used a 75-minute Until Dawn 2 gameplay showcase to reveal Blanck Mass as the composer, with a theme song from Ella Boh arriving December 18. The PS5 sequel lands January 28, 2027…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "f154969a5fe76bbab7bb32764f6a432b118cc701",
+      "title": "‘Everybody Wants to F*** Me’ Poster Sets an April 2 Opening",
+      "source": "iHorror",
+      "url": "https://ihorror.com/everybody-wants-to-f-me-poster-taron-egerton-april-2027",
+      "category": "gear",
+      "published": "2026-12-12T17:10:27.000Z",
+      "snippet": "Studiocanal has unveiled the first poster for Everybody Wants to F*** Me, the Taron Egerton comedy thriller that premiered in Toronto, and dated it for April 2, 2027. Jonathan Schey writes and…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "37827d5f4596524e3f88f54bea03f39c95f7f8d2",
+      "title": "How Tim Curry’s Pennywise Interview Began on the Set of ‘It’",
+      "source": "Creepy Catalog",
+      "url": "https://creepycatalog.com/how-tim-currys-pennywise-interview-began-on-the-set-of-it",
+      "category": "film",
+      "published": "2026-12-12T17:04:39.000Z",
+      "snippet": "“Pennywhistle?” journalist Steve Newton asked, and Tim Curry corrected him: “Pennywise.” Newton tried again, and again Curry set him straight, before giving him the image that would stick: he thinks…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "02f216b2631f45b99a69f9c790357a18dba551f2",
+      "title": "The Silent Killer Returns With Gory Vengeance in Exclusive New ‘In a Violent Nature 2’ Image Ahead of 2027 Release",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/exclusives/3978296/the-silent-killer-returns-with-gory-vengeance-in-exclusive-new-in-a-violent-nature-2-image-ahead-of-2027-release",
+      "category": "film",
+      "published": "2026-12-12T17:00:15.000Z",
+      "snippet": "In exactly two months from today, masked killer Johnny (Ry Barrett) will rise again to unleash a bigger, gorier bloodbath than before in the upcoming sequel In a Violent Nature 2, and one of his…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "2d427e38976389897c63e0fefecc32535a52b45c",
+      "title": "Watch Metallica's induction into California Hall of Fame as the \"artists who have written the soundtrack\" of the Golden State",
+      "source": "Louder",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbmVidnRGTU1BUTd2Sm5mMHlReGZvQWlCYWNhcnpaT3l2c1hTc3M5V0NDLUJNOVgxMmlkcXgtX0xwSFlZaU9JRmNVWUJNam0zS2FsaDVRTnNNSHh5SjFKTXd0Z0dyMUVUNVY1ajhlMmhCd0pfa2NIQVBmdDlCWG9JV1ZKZTdxMVVnaDdBQ2dQUnJocHREakhGZmZhRmstTUpsbGp1UGRLbFBwZ2F6YnRBU0RRZmZvX1RDSkp1VTBZdDZEdnBFVTZsYmtZNUJxUy16Yk93QXRta3drRDJHNTV4VXlRREk4a1JteTBOUmhkNGdNdUhHRHFF?oc=5",
+      "category": "metal",
+      "published": "2026-12-12T17:00:00.000Z",
+      "snippet": "",
+      "matched": [
+        "Metallica"
+      ],
+      "classic": true,
+      "why": "Metallica",
+      "amazon_query": null
+    },
+    {
+      "id": "345743051396665a62e4f7cbea51d38f68d0bae4",
+      "title": "DANIEL OMAR COLES JOINS HOLLYWOOD HEAVYWEIGHTS ERIC ROBERTS, LISA WILCOX, VERNON WELLS AND MARC PRICE IN WITCHCRAFT: THE LANTERNE OF LIGHT",
+      "source": "HorrorNews.net",
+      "url": "https://horrornews.net/186636/daniel-omar-coles-joins-hollywood-heavyweights-eric-roberts-lisa-wilcox-vernon-wells-and-marc-price-in-witchcraft-the-lanterne-of-light",
+      "category": "film",
+      "published": "2026-12-12T17:00:00.000Z",
+      "snippet": "The next chapter in the legendary Witchcraft franchise continues to build its cast, bringing together an impressive lineup of recognizable horror, television, and film talent. Deathstalker…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "259f4d26182ed2383aa7c2b6e519d884dd6e444b",
+      "title": "TALKING TURKEY WITH “SILENT NIGHT, DEADLIER NIGHT” AUTHOR Armando Muñoz",
+      "source": "Rue Morgue",
+      "url": "https://rue-morgue.com/tie-in-me-up-tie-in-me-down-talking-turkey-with-black-christmas-and-silent-night-deadlier-night-author-armando-munoz",
+      "category": "film",
+      "published": "2026-12-12T16:30:00.000Z",
+      "snippet": "The reigning king of horror movie novelizations discusses his most recent books.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "ff5942a82746027245e5f6bda1b8df39278b0f95",
+      "title": "What's creeping in on little cat's feet? Hint: it's not a cat. Watch \"The Fog\" to find out -Tonight!!",
+      "source": "MeTV",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLTRMWGwwZGpFWTdHSDRYWjNFcUNKRXZEOG54NEZkYjU4d0g3UzgxR1p6aTYybVRPNWtwbmdkcU9rSVF6ajllV3ZkSGFOSUJkZWZWN2dLS3o5OEJ1QkpyUzZ3TG54ZmxVNmg4U2Flb3RHbkVIY1dQbWFLOUhxZDhDUC1qb3J1dThCblVkY241UDdqeUptMHRyRFdHRnd2WTFyd2l0UW4zUEgzUmJUMk1GZEhjMGlydTEya29CWnpfZlQ?oc=5",
+      "category": "film",
+      "published": "2026-12-12T16:01:52.000Z",
+      "snippet": "",
+      "matched": [
+        "The Fog"
+      ],
+      "classic": false,
+      "why": "The Fog",
+      "amazon_query": null
+    },
+    {
+      "id": "af5ece46620c286d4b4c11bf6c4c7c20925d31bd",
+      "title": "Anthrax and Dave Grohl come together to talk thrash metal, rock legends and AC/DC tattoos",
+      "source": "Louder",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2p5YzBqMXJmYVJDTzN1OHV0bEQ5MEhDMkxTS2tZU29yTWt5WnZpZDBBbjdLREU1QlQ3Rkp3NWNTMmR1OEZhVWlUSkFLUzk1d2dfS1hXQXYwaDVPT1VJcUs2VXFDVjI4X0ZVMnlPaHJIaVVZLWtybnVXc0Fhc1FMaThKZw?oc=5",
+      "category": "metal",
+      "published": "2026-12-12T16:00:00.000Z",
+      "snippet": "",
+      "matched": [
+        "Anthrax"
+      ],
+      "classic": true,
+      "why": "Anthrax",
+      "amazon_query": null
+    },
+    {
+      "id": "276cad9a4922a2b5df9b576af6bf6928c6389abf",
+      "title": "Burgers Come Stamped With Jason’s Hockey Mask At This Old-School Jersey Diner From The Original Friday The 13th",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSXo3YV92OG4yMDFFWWtCSEhtRmd2WGtXS29EMTFBNVl0UXpqVms2ZXphcTkzeWdrSFFYQmhfaTlmTk5nVlJKYUFrY1hobDBQUHpUYTdrLXNtS042VFBXTlliQ29sZzVoeGxQQThZUVB0Y3NVdDU4RXROU2VVeVliWG1LcGRvWnNzb05CbkswNHFtRTR3d3lmYXVrbElObnJwT1R6U1hPbW9MNlNiVmotbElHeUpzbVU5a3dIU0VJbzBON3I5NnYwbzlqUXB6TmNSV3ZYZF9ab1hEVmJyVzA0NFlHUjIxVmJ4LXZXSg?oc=5",
+      "category": "gear",
+      "published": "2026-12-12T15:06:05.000Z",
+      "snippet": "",
+      "matched": [
+        "Friday the 13th"
+      ],
+      "classic": true,
+      "why": "Friday the 13th",
+      "amazon_query": null
+    },
+    {
+      "id": "5ce170f9924cbebacd3a90326ecde83e92fd1253",
+      "title": "TESTAMENT's CHUCK BILLY Explains How Writing His Memoir And Seeing JERRY CANTRELL's New Look Inspired Him To Cut Off His Signature Long Hair",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/testaments-chuck-billy-explains-how-writing-his-memoir-and-seeing-jerry-cantrells-new-look-inspired-him-to-cut-off-his-signature-long-hair",
+      "category": "metal",
+      "published": "2026-12-12T14:49:32.000Z",
+      "snippet": "TESTAMENT frontman Chuck Billy has opened up about the spur-of-the-moment decision to chop off his signature long hair after decades on stage, crediting both the cathartic release of writing his…",
+      "matched": [
+        "Testament"
+      ],
+      "classic": true,
+      "why": "Testament",
+      "amazon_query": null
+    },
+    {
+      "id": "d226e14ed829731d4026b8624e8e1eba4ba747ed",
+      "title": "Physical media review: The Horror of Dracula is a gorgeous and gory restoration",
+      "source": "The Horror Lounge",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTdmRUlLa2R1MEltSzVCb210Nl9Xd1o0d0dDR09MaTJ3Z1RLNXAtVkFVUGNzZnlwMTRmbHk1YmNWNTFUcXlMNHpPNjNmYkRfN2NQcHowcElodzZ0cmUxaVE5cHc1dHd6THd4NjltWlUtZEtBQ0U0WC0wX1BqdzhyTC1vUnpGOHBCWnNnQU5Rdkk3ZFNCUmd5RlkzVnFKTUpxMWVBQURJOUFmWUh6QS1RU2Zhckd5dw?oc=5",
+      "category": "discs",
+      "published": "2026-12-12T12:32:29.000Z",
+      "snippet": "",
+      "matched": [
+        "Dracula"
+      ],
+      "classic": true,
+      "why": "Dracula",
+      "amazon_query": null
+    },
+    {
+      "id": "d2220ba1da2f029ae0f6e0e0b5cece4f7870c4ca",
+      "title": "SLAYER Professionally Films And Records 'Reign In Blood' 40th-Anniversary Concert In Santiago For Possible Future Release",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/slayer-professionally-films-and-records-reign-in-blood-40th-anniversary-concert-in-santiago-for-possible-future-release",
+      "category": "metal",
+      "published": "2026-12-12T12:32:19.000Z",
+      "snippet": "SLAYER's December 10, 2026 concert at Estadio Santa Laura in Santiago, Chile was professionally filmed and recorded for possible future release. The band's filming plans were revealed just hours…",
+      "matched": [
+        "Slayer"
+      ],
+      "classic": true,
+      "why": "Slayer",
+      "amazon_query": null
+    },
+    {
+      "id": "9eb0a02fc4e665c8ebc128e85aefcd9f15924481",
+      "title": "Kingsley Ben-Adir Joins ‘Occupant’ From the ‘River’ Director",
+      "source": "iHorror",
+      "url": "https://ihorror.com/kingsley-ben-adir-occupant-josh-giuliano-blumhouse-focus",
+      "category": "film",
+      "published": "2026-12-12T12:19:38.000Z",
+      "snippet": "Kingsley Ben-Adir has signed on to Occupant, the second feature from River writer and director Josh Giuliano, with Blumhouse Atomic Monster producing and Focus Features holding worldwide rights. His…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "d4b5ca7bc7d353b705e932fcb3058f602c483443",
+      "title": "‘Resident Evil’ Featurette: How the Mutant Babies Were Made",
+      "source": "iHorror",
+      "url": "https://ihorror.com/resident-evil-featurette-mutant-babies-3d-printing-legacy-effects",
+      "category": "film",
+      "published": "2026-12-12T12:15:05.000Z",
+      "snippet": "Legacy Effects has released a behind-the-scenes featurette on Zach Cregger's Resident Evil, showing how its artists used 3D printing to build the film's mutant infants. Shane Mahan's shop walks…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "731906c1a59942266f85e7b2bf6c604ce91b75ed",
+      "title": "CHRIS COLUMBUS OFFERS UPDATE ON “GREMLINS 3”",
+      "source": "Scream Horror Magazine",
+      "url": "https://www.screamhorrormag.com/chris-columbus-offers-update-on-gremlins-3",
+      "category": "film",
+      "published": "2026-12-12T05:55:14.000Z",
+      "snippet": "Seeing as it’s December, it’s the perfect time to revisit Gremlins. After all, the horror-comedy is steeped in festive atmosphere and glittering Christmas lights. With Gremlins being in season, it’s…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "1ca06fdd169f4e33dc93136f1d1e1fe8632e6441",
+      "title": "Dario Argento: “I had a lot of fun; now I’m hoping for the afterlife”",
+      "source": "la Repubblica",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbjh0WWdzYWlubnRlTmZvVXo5blhKWU1Jd1psb1I5cnFCbDU5dTBNVFBnTDdPdlRQdzg4dXJyVUp5eTJCTk9iUEpQLXFyQU9VdDhxVTZ6cnN0aUVtWDgxcVRRQVlYYkdlV1J2YUdZZmpBNXEzRU82eUlSOHlVMWRoUG9tR0huc2ViV1FMODJWeU5vN3cxeUNpZk1aNFJwN2lwTWM0M2IxenJ1QmFVMTRaV2FINF9CU1FlZmtJVlUybHRTQ3BKSFVHTFRkSmhsUlIyRDV3cl9ILVdLQQ?oc=5",
+      "category": "film",
+      "published": "2026-12-12T04:00:00.000Z",
+      "snippet": "",
+      "matched": [
+        "Dario Argento"
+      ],
+      "classic": true,
+      "why": "Dario Argento",
+      "amazon_query": null
+    },
+    {
+      "id": "b0f79c282ca887b349088df8e5440c084e3ef4c1",
+      "title": "Ripcord’s Valentine’s Film Festival Celebrates Bloody Love With $100,000 In Prizes",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/ripcords-valentines-day-film-festival",
+      "category": "film",
+      "published": "2026-12-11T22:15:00.000Z",
+      "snippet": "After the success of their Halloween film festival, Ripcord is celebrating bloody love with a Valentines Film Festival in February.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "54c1460e052e809c5d51d0cbb539f41f641474a4",
+      "title": "Severin Horror Films 'Dark Waters' and 'Beyond the Darkness' Due on 4K Ultra HD Disc Dec. 15 From MVD",
+      "source": "Media Play News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUXNTbjRFcDFENDNKNE5XVTJoeFpuRlB0aEp0bFFfZTU4WjNvVFNKZmNublhSTzRGZ2dJcTdndWxkdjgzZl9waDhpdEc0Z2Q2OHpRandEdXNXS3F5N05aWk94T3J3OWlmT1h2akplSEJMdkUtbFYyMXZaZWJTd05IbzF0UUp5OHdSU1ZqLWhIQ3E4cVhyQ190VGI5MEJNekplSHU5d3J3eV9ldmFwOGluWUYwYndnSGJsb0s3XzhJcVNkeDRlVHc?oc=5",
+      "category": "discs",
+      "published": "2026-12-11T22:03:29.000Z",
+      "snippet": "",
+      "matched": [
+        "Severin Films"
+      ],
+      "classic": true,
+      "why": "Severin Films",
+      "amazon_query": null
+    },
+    {
+      "id": "9945f31b1138e6ef084277d106e0a097a1aef930",
+      "title": "The Beauty and Terror of Cosmic Horror Fiction",
+      "source": "The Nerd Daily",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRVlFOaU5xdEJnbjIzWWVhc3pzWHpZTVhvSlhGbzRNZkhqNzFaRVpxUkN0dTdBSXBIOUM3ZGVodVR0VVBvamJsOUt5NGY5MnpzYVlYQXk1VG9aOWVjeDFDMk9zLVRhU0ZvRkZMOA?oc=5",
+      "category": "books",
+      "published": "2026-12-11T22:00:00.000Z",
+      "snippet": "",
+      "matched": [],
+      "classic": false,
+      "why": "horror subject",
       "amazon_query": null
     },
     {
@@ -74,19 +420,6 @@
       "amazon_query": null
     },
     {
-      "id": "431db2fc5629a182fe66b2fa9f042f679f498833",
-      "title": "Capcom Horror Highlights: DEAD RISING WRECKONING, RESIDENT EVIL VERONICA, RESIDENT EVIL REQUIEM",
-      "source": "Daily Dead",
-      "url": "https://dailydead.com/capcom-horror-highlights-dead-rising-wreckoning-resident-evil-veronica-resident-evil-requiem",
-      "category": "film",
-      "published": "2026-12-11T19:47:23.000Z",
-      "snippet": "DEAD RISING WRECKONING Announcement Trailer: “Embrace the chaos as Dead Rising Wreckoning, the latest entry in the iconic Dead Rising series, brings zombie paradise action to a whole new level in…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
       "id": "27797384ac64a55c6b62b742cf4b87c49f6d5965",
       "title": "CANDLEMASS Announces 'Black Diamonds' Expansive Eight-LP Deluxe Vinyl Box Set",
       "source": "Blabbermouth",
@@ -102,62 +435,6 @@
       "amazon_query": null
     },
     {
-      "id": "5e32e7261e786ad4bf5c5e1231437e6320dc9336",
-      "title": "Happy Psycho Day! Alfred Hitchcock’s Classic Horror Movie Begins on Friday, December 11",
-      "source": "JoBlo",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04UVo4bkRBNDEtd0cyTmFocDJJNjlJTEVGNG5kRVRHMXNvV3pmTU1MTGNLMEllajRPUU9xSWFoV1p6ajNkRzZQbEFjalBRb1NJSUZMWVF0Wk3SAV5BVV95cUxNeEwwaUZFT1JvSnExVml1Vm4xcjZlWTB6SzdTeWszWFctT2l4T2ItSVl4Y19hVC1UaDY5YldMblFoV1Ftc3FZdjJCb2VnWHNCblZWYi01b0p2R0VUOHVB?oc=5",
-      "category": "discs",
-      "published": "2026-12-11T19:43:41.000Z",
-      "snippet": "",
-      "matched": [],
-      "classic": false,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "ba8526848ea4cbcb890d5f5b7e226bd4516a00b2",
-      "title": "‘Werwulf’ Artisans on Creating a Bleak and Emotional 13th-Century World and Music Score for Robert Eggers",
-      "source": "Variety",
-      "url": "https://variety.com/2026/artisans/news/werwulf-score-song-production-design-robert-eggers-1236972427",
-      "category": "discs",
-      "published": "2026-12-11T19:37:14.000Z",
-      "snippet": "Production designer Craig Lathrop has worked with Robert Eggers for over a decade; their first collaboration dates back to 2015’s “The Witch.” Since then they have worked on “The Lighthouse,” “The…",
-      "matched": [],
-      "classic": false,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "a603bd216d935bb69ce12fcb3b88b5e03adb2c97",
-      "title": "ARCHON ANGEL Feat. SAVATAGE Vocalist ZAK STEVENS Share New Single And Visualizer \"Bloodline\"; Beyond The Grave Album Out Now",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZW5QcTFOT2huMVl3NXI5RnBYRFVVbGtYOHAxNXRTY0ZBZU91bklzVlIwODlJZG9kUVJkdXJKSURlNzJoZi1pQ2I3RzZ2N05wT0JsUGd0WmQ5UHJYYjFkRTluZWNha1dTRlVuNVVQZ1hDc2lXNmpWejY4WnFxWGJFUWlrMlJtUTRuSVVrYWkxcy1jTG0xUWVWdWxUQnQtMmI3eDV6ZVliSHpzTmlGZ0cxUmZVejR0d0M1bFdSZlBvZ0hsY3JzY3hva2JYOGNSQ3NCZTB2VTlwamVVc0tnNy1fd3ByTQ?oc=5",
-      "category": "metal",
-      "published": "2026-12-11T19:33:10.000Z",
-      "snippet": "",
-      "matched": [
-        "Savatage"
-      ],
-      "classic": true,
-      "why": "Savatage",
-      "amazon_query": null
-    },
-    {
-      "id": "5e0dd1f872a1f454d8e546bf29e94ef5d191e490",
-      "title": "MANOWAR Release \"The Greatest Fans In The World\" Part 5: Oslo; Video",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb0o5TnhTNFF4YVBraGFOLTJDQlhZU2h5QXJ0T1RZenNHclhDYzd5Q0U5d1VqV0xMQVZnaXViTmgxVS0wSE1vQmhJX1V6aEpyR0psMV9ZcF9ObFNzamNsbnpNMUhZMXdzRG9NX3VFbjZsM09hdzZlRWZhalBzdUg3SUVEZVlHRVFDVV91UVBFMUZoVURpQ3lxOQ?oc=5",
-      "category": "metal",
-      "published": "2026-12-11T19:24:12.000Z",
-      "snippet": "",
-      "matched": [
-        "Manowar"
-      ],
-      "classic": true,
-      "why": "Manowar",
-      "amazon_query": null
-    },
-    {
       "id": "502a899d6bc82c9d65735ee917a20af642fd8ef3",
       "title": "The Gore-Soaked Cult Alien Horror Movie ‘XTRO’ Is Coming to 4K UHD With New Extras",
       "source": "Bloody Disgusting",
@@ -167,71 +444,6 @@
       "snippet": "Harry Bromley Davenport’s XTRO quickly developed cult status upon release in 1983 for its kitchen-sink plotting and extreme gore, including a graphic alien birth sequence that landed it on the…",
       "matched": [],
       "classic": true,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "ff45769a7eb7de606414187c180f933abb3230d5",
-      "title": "Monsters Unchained stays open as Universal drops its refurbishment",
-      "source": "Pirates and Princesses",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUUFiZG9zcmhqc0VMSTFBMVBRMnBPVlhTNnd4b09wWTRlNHYwLTk0bjRZWU1ZSkNRWHNmbzc4ZzhkX0d1NHljUWoxU3pvOWVjamJzdmZGZ1pJenVCMUFsbXhEeUR5SnNoYm4xUDhoa21MYUJIUDdGUWtxSnhDSHFZUXUzMDMxRWI5UVJWdFQ3OUFRZDYxa1RZdUZpdW96X1pYc0E?oc=5",
-      "category": "film",
-      "published": "2026-12-11T19:04:01.000Z",
-      "snippet": "",
-      "matched": [],
-      "classic": false,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "45adc2d48504e325a670297bab18145eb5da90f5",
-      "title": "Maila Nurmi Went to a Costume Party in 1953 and Became Vampira, TV’s First Horror Host",
-      "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/maila-nurmi-went-to-a-costume-party-in-1953-and-became-vampira-tvs-first-horror-host",
-      "category": "film",
-      "published": "2026-12-11T18:45:41.000Z",
-      "snippet": "Maila Nurmi, better known as Vampira, was born on this day in 1922, and she became television’s first horror host after a costume party in 1953. Before Elvira, before Morticia’s TV debut, before goth…",
-      "matched": [],
-      "classic": true,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "9fe996b3cb479624c2ade39a2f8d1964ddd10a27",
-      "title": "‘From’ Wraps Production on Final Season",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/tv/600519/from-wraps-production-on-final-season",
-      "category": "film",
-      "published": "2026-12-11T18:37:51.000Z",
-      "snippet": "Fans of 'From' need to start preparing for the end, as production on the fifth and final season has officially wrapped.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "ee6258eab2e65cfa44b6d96013ecdfc1217f804d",
-      "title": "Cine de Terror Queer Horror At Macabro In Mexico City",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/cine-de-terror-queer-horror-macabro-festival",
-      "category": "film",
-      "published": "2026-12-11T18:30:10.000Z",
-      "snippet": "Queer horror is alive at Macabro in Mexico City. Get our exclusive insight from this year's film festival.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "dc7150683eb8da396e2387fed5c6d4d5b5d80134",
-      "title": "Himesh Patel Joins Ari Aster’s ‘Scapegoat’; This Cast Is Officially Incredible",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/news/600510/himesh-patel-joins-ari-asters-scapegoat-this-cast-is-officially-incredible",
-      "category": "film",
-      "published": "2026-12-11T18:22:21.000Z",
-      "snippet": "Himesh Patel has joined the already stacked cast of 'Midsommar' director Ari Aster's mysterious new movie, 'Scapegoat'.",
-      "matched": [],
-      "classic": false,
       "why": "horror outlet",
       "amazon_query": null
     },
@@ -249,110 +461,13 @@
       "amazon_query": null
     },
     {
-      "id": "fcf8ae1f8187d1b8bd8d85ec54a87519fb347686",
-      "title": "Erica Henderson, From Squirrel Girl & Jughead To Universal's The Mummy",
-      "source": "Bleeding Cool",
-      "url": "https://bleedingcool.com/comics/erica-henderson-from-squirrel-girl-jughead-to-universals-the-mummy",
-      "category": "comics",
-      "published": "2026-12-11T18:02:08.000Z",
-      "snippet": "Triple Eisner-Award-winning Erica Henderson jumps from Squirrel Girl and Jughead to writing, drawing, and colouring Universal: The Mummy",
-      "matched": [
-        "The Mummy"
-      ],
-      "classic": false,
-      "why": "The Mummy",
-      "amazon_query": null
-    },
-    {
-      "id": "dd0e57c398211b2296888485e7d9827435f18651",
-      "title": "Stephen King & Ed Harris' Forgotten R-Rated Cult Classic Sets New Release After 34 Years",
-      "source": "MovieWeb",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45RHdzVTRJNHNBYzFSMVM0WUhpamRVNUphVjBQekZXdWtXcUZJMTFnaHlIOFJnSWJHSnhNaUlqc2F0U2R6WGNhbVRhT2dDMER0LWJvSnlBM2gwdjRQbkNOTmxn?oc=5",
-      "category": "books",
-      "published": "2026-12-11T17:31:18.000Z",
-      "snippet": "",
-      "matched": [
-        "Stephen King"
-      ],
-      "classic": false,
-      "why": "Stephen King",
-      "amazon_query": null
-    },
-    {
-      "id": "e43467fc6449fc0076d6af031d53fbb3a5584dfd",
-      "title": "RED SNOW Director Ilja Rautsi Explains Why He Gave His Vampire Santa A Phallic Tongue",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/red-snow-interview-vampire-santa",
-      "category": "film",
-      "published": "2026-12-11T17:30:05.000Z",
-      "snippet": "We guarantee you've never seen a killer Santa Claus quite like the phallic-faced vampire in RED SNOW. Check out our interview with the director to learn how the heck he thought up this gruesome…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "428b916bac92ecfee4daa77a9482c68dda691fdd",
-      "title": "Stephan James to Star in ‘Molepeople’ From Paramount Primal, Blumhouse Atomic (EXCLUSIVE)",
-      "source": "Variety",
-      "url": "https://variety.com/2026/film/news/stephan-james-molepeople-ben-mendelsohn-1236958161",
-      "category": "film",
-      "published": "2026-12-11T17:30:00.000Z",
-      "snippet": "Emmy and Golden Globe nominee Stephan James has signed on as the new star of “Molepeople,” the upcoming horror-thriller from Paramount Primal and Blumhouse Atomic. James will star opposite Emmy…",
-      "matched": [],
-      "classic": false,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "5e151cf1e3b163afa6ded150d6d948a81cf92b25",
-      "title": "GRAVE DIGGER Release \"Faces Of Pain\" Single And Lyric Video",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS3ZZRFhwLVhVQ1Z5b19TZ1BsRTYyMEdURFlXNExsdTRRWGZ0M1JOX0d5UGxMOTZTTUlNeG0tazlHMXhGRTM3QWNSVEF0dGRFR1dYazA3RWNoR1BiRzQ5M0llZ1ZrdDlZdUpBZ2RKZFllMVBLS0VHSEwwRWV0YmhXYlgzdGhoTjIteHpJZW5vZw?oc=5",
-      "category": "metal",
-      "published": "2026-12-11T17:16:09.000Z",
-      "snippet": "",
-      "matched": [
-        "Grave Digger"
-      ],
-      "classic": true,
-      "why": "Grave Digger",
-      "amazon_query": null
-    },
-    {
-      "id": "b9ac4d9aacd9113a73ffcfb984122147f4a50333",
-      "title": "“THE WEED EATERS” get a nasty case of the munchies this Christmas; see the trailer",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/the-weed-eaters-get-a-nasty-case-of-the-munchies-this-christmas-see-the-trailer",
-      "category": "film",
-      "published": "2026-12-11T15:44:57.000Z",
-      "snippet": "Cannabis meets cannibalism in the horror/comedy from the producers of BRING HER BACK, TALK TO ME and LEVITICUS.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "94d1e0fc71ea7bd792c70af61db5b7f0355fd44f",
-      "title": "Exclusive photos: Extreme Japanese practical effects shocker “EROGURO”",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/exclusive-photos-extreme-japanese-practical-effects-shocker-eroguro",
-      "category": "film",
-      "published": "2026-12-11T15:18:51.000Z",
-      "snippet": "The dark side of Tokyo contains some truly grotesque sights.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "407e5f0b7fc176e0628448c088b31d3caf161cac",
+      "id": "e2f46f756b96228211203382a8b8a45427e78658",
       "title": "‘Sleepaway Camp’ Returns to Theaters With Felissa Rose and a Killer Drag Show",
       "source": "iHorror",
-      "url": "https://ihorror.com/sleepaway-camp-returns-to-theaters-with-felissa-rose-and-a-killer-drag-show",
-      "category": "film",
-      "published": "2026-12-11T14:58:22.000Z",
-      "snippet": "Nothing says January like tube socks, short shorts and a lake you’d never swim in. Sleepaway Camp: The Midnight Mass Experience is heading back out on the road next month, which means a lot of people…",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUlMxU2JiN3VURi1pcGI4VDlocTVKQTVubjVNM0pKNUtfTk5Sems2aFM5WF9ST3ZtRFNGRF9McGU2Z0U5RDZ6RFdYbEZXS0NTbzdsM2xuRU5qbTUzNVJSbnpQRUtheGZ5N1Ywalk3YlN4RnVBY2tCbjJJdHp1Z3RQV3I4RUFTbUdaQlNiOWNuWWNnaDFZRzkzNHNzU1Q?oc=5",
+      "category": "discs",
+      "published": "2026-12-11T15:02:34.000Z",
+      "snippet": "",
       "matched": [
         "Sleepaway Camp"
       ],
@@ -389,80 +504,6 @@
       "amazon_query": null
     },
     {
-      "id": "149b634b443859610d1da2271224c7095551966f",
-      "title": "MARK OSEGUEDA: 'It's Way Past Time To Release A' New 'DEATH ANGEL Full-Length' Album",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/mark-osegueda-its-way-past-time-to-release-a-new-death-angel-full-length-album",
-      "category": "metal",
-      "published": "2026-12-11T14:29:38.000Z",
-      "snippet": "DEATH ANGEL frontman Mark Osegueda says the veteran Bay Area thrash metal outfit will enter the studio in the summer of 2027 to record its long-awaited follow-up to 2019's \"Humanicide\", while also…",
-      "matched": [
-        "Death Angel"
-      ],
-      "classic": true,
-      "why": "Death Angel",
-      "amazon_query": null
-    },
-    {
-      "id": "b5a15b53bae2d7efb2cd2726881c96e3f83d83a9",
-      "title": "The Weekly Injection: New Releases From Black Sabbath/Ozzy Osbourne, Heilung, Knife, and More Out 12/11–12/25",
-      "source": "Metal Injection",
-      "url": "https://metalinjection.net/upcoming-releases/heavy-new-releases/the-weekly-injection-new-releases-from-black-sabbath-ozzy-osbourne-heilung-knife-and-more-out-12-11-12-25",
-      "category": "metal",
-      "published": "2026-12-11T14:04:41.000Z",
-      "snippet": "Plus releases from Void Sector Zero, The Erinyes, and Sentient Ignition.",
-      "matched": [
-        "Black Sabbath"
-      ],
-      "classic": true,
-      "why": "Black Sabbath",
-      "amazon_query": null
-    },
-    {
-      "id": "d1695b864131c05fb81d79894a3669f2f78995c9",
-      "title": "Hellraiser: Revival Review – A Faithful and Brutal Survival Horror Adaptation",
-      "source": "MonsterVine",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzZHZWZEwtcnJ2THZBMjBIOVBEMk85QkhaeWQ2UDJkdWJkSWNwcXNPeW93TVU0cGNMSVVHOUxmOHVfZUJqY1F0bVRkd2p4dWpGZk1CZEdVU0UydVdXNy1MRVVwandydDhEZHc?oc=5",
-      "category": "books",
-      "published": "2026-12-11T14:00:45.000Z",
-      "snippet": "",
-      "matched": [
-        "Hellraiser"
-      ],
-      "classic": false,
-      "why": "Hellraiser",
-      "amazon_query": null
-    },
-    {
-      "id": "2896cae3ac4f9a9542e0666e21da56c9c3698c27",
-      "title": "‘Everybody Wants to F*** Me’ First Poster Announces April Release!",
-      "source": "Dread Central",
-      "url": "https://www.dreadcentral.com/box-office/600459/everybody-wants-to-fuck-me-poster-release-date",
-      "category": "gear",
-      "published": "2026-12-11T13:44:07.000Z",
-      "snippet": "Taron Egerton (Carry-On) has a serious problem in Everybody Wants to F*** Me, and the first poster announces an April",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "1487e4e22fc65e94bb664871a3ca9f19a428ee7c",
-      "title": "OVERKILL Announces October/November 2027 European Tour With FORBIDDEN And KRYN",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/overkill-announces-october-november-2027-european-tour-with-forbidden-and-kryn",
-      "category": "metal",
-      "published": "2026-12-11T12:34:49.000Z",
-      "snippet": "American thrash metal veterans OVERKILL have announced a 26-date European tour for autumn 2027, bringing along fellow thrash stalwarts FORBIDDEN and Croatian modern metal outfit KRYN as support. The…",
-      "matched": [
-        "Overkill",
-        "Forbidden"
-      ],
-      "classic": true,
-      "why": "Overkill, Forbidden",
-      "amazon_query": null
-    },
-    {
       "id": "1bfd05375a202945ae12b5dc6ea53819ef627328",
       "title": "Fabio Frizzi’s Score for ‘The Beyond’ Reissued for 45th Anniversary",
       "source": "SIDE-LINE",
@@ -475,21 +516,6 @@
       ],
       "classic": true,
       "why": "The Beyond",
-      "amazon_query": null
-    },
-    {
-      "id": "60043fd2e8333e660745b0b921909883b2ec4239",
-      "title": "The Director Who Put Jason in a Mask Returns for Friday the 13th",
-      "source": "Creepy Catalog",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYnB5X0xkbUtqQ1Q2by1OaXhJTjA0eFM0TU94LXdNUnVtNHhiakx2V0RTWHVZZmhTbVJRSGRWRklOY1JKSG0xR1E1UE41RG5nRUJ2UWlLbkh5Zkk5dnMtejFoanhjVlRIZmRhcW5VTzl6TmI3MXJTOFZNNTRUZk1wbEIyU1FadHp1X29FLXdGT0t0WjBKTEE?oc=5",
-      "category": "gear",
-      "published": "2026-12-11T03:45:41.000Z",
-      "snippet": "",
-      "matched": [
-        "Friday the 13th"
-      ],
-      "classic": true,
-      "why": "Friday the 13th",
       "amazon_query": null
     },
     {
@@ -508,19 +534,21 @@
       "amazon_query": null
     },
     {
-      "id": "6a159cdc422f3cdfdb01a730217bb6940061da5d",
-      "title": "TRACY G Says RONNIE JAMES DIO Tried To Follow Grunge Trends On 'Angry Machines': 'He Should Set The Trend'",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/tracy-g-says-ronnie-james-dio-tried-to-follow-grunge-trends-on-angry-machines-he-should-set-the-trend",
+      "id": "2c0a9d137fdf04f7ce0a16c04c71ddbb0e2ba2a3",
+      "title": "ENFORCER Cover BLACK SABBATH, IRON MAIDEN, JUDAS PRIEST, MOTÖRHEAD On Metal Commandments EP, Arriving In March",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWt4LVAxMmplS0YwMVNtTVRqeFRUdE9BT1JKNXJmS19iZU9zd3JPaFo1azNZcGp0bWVIY0FWeHZReGhUWXZWa2d6RUFFSHN3aW03TnpycjUtRjV5SUg5RGtTNWVhUDV6MVJWOEtONGVSejlpTzhzTGpJOXcxX18zYXc1ZlBacFJXSGZSQWFFdHBQUGh0MFBucU5yLXRsVnkwWGh1MW1wUEJPRTlibEpRbzlvLTZveERRWEE2RENuZkoyWl8zcnZyV2FDcExzdTFX?oc=5",
       "category": "metal",
-      "published": "2026-12-10T22:31:44.000Z",
-      "snippet": "Former DIO guitarist Tracy G (born Tracy Grijalva) has reflected on the creative friction behind DIO's 1996 album \"Angry Machines\" and his abrupt 1999 exit from the band, revealing that he…",
+      "published": "2026-12-10T18:24:02.000Z",
+      "snippet": "",
       "matched": [
-        "Dio",
-        "Ronnie James Dio"
+        "Judas Priest",
+        "Black Sabbath",
+        "Motörhead",
+        "Enforcer"
       ],
       "classic": true,
-      "why": "Dio, Ronnie James Dio",
+      "why": "Judas Priest, Black Sabbath, Motörhead, Enforcer",
       "amazon_query": null
     },
     {
@@ -539,52 +567,30 @@
       "amazon_query": null
     },
     {
-      "id": "da9a4034bad132ba25a69cf61d2809a00fd18093",
-      "title": "Horror Highlights: THE VELOCIPASTOR 2, THE LAND OF NOD, SLEEPAWAY CAMP Tour, BAD CHANNELS",
-      "source": "Daily Dead",
-      "url": "https://dailydead.com/horror-highlights-the-velocipastor-2-the-land-of-nod-sleepaway-camp-tour-bad-channels",
-      "category": "film",
-      "published": "2026-12-10T17:03:44.000Z",
-      "snippet": "THE VELOCIPASTOR 2 Trailer & Theatrical Release: “The VelociPastor 2, the sequel to the consecrated micro-budget 2017 viral horror-comedy, is upon us. After storming a series of sold-out road show…",
-      "matched": [
-        "Sleepaway Camp"
-      ],
-      "classic": true,
-      "why": "Sleepaway Camp",
-      "amazon_query": null
-    },
-    {
-      "id": "62ad0b2520c8081c9216743ff41ea7cd6b45b853",
-      "title": "‘The Lost Boys’ and ‘Poltergeist’ Return to Theaters for Anniversary Screenings in 2027 via Fathom Entertainment",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/movie/3978038/fathom-big-screen-classics",
-      "category": "film",
-      "published": "2026-12-10T15:54:02.000Z",
-      "snippet": "Fathom Entertainment announced today the first phase of its 2027 lineup for the annual Fathom’s Big Screen Classics film series, featuring eight all-time great and popular film titles. That includes…",
-      "matched": [
-        "Poltergeist"
-      ],
-      "classic": true,
-      "why": "Poltergeist",
-      "amazon_query": null
-    },
-    {
-      "id": "dc5621944f8b654cde5c8e5d398065b6cd1f1563",
-      "title": "Exclusive photo and poster art, plus trailer: Hunt monsters with “THE APEX PREDATORS CLUB” next month",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/exclusive-photo-and-poster-art-plus-trailer-hunt-monsters-with-the-apex-predators-club-next-month",
+      "id": "095545c86508421e6f099dcb204a0ccc5c12cf38",
+      "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
+      "source": "The Toyark",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ1Z3ZzgwenFTUTVXaFNYM2ZnLU1tSkhuaTladzRCZWZIbUpUSHV5Y2lyT2JLZi1jcnNSNnJYTW4yT0Zzc25HWi1WM2hrZjdHbE9iNWFfMDJhb2l0Mm4zNDFFY1VGbm1IMGt3TFVhV1JrWHZ1b0NTOVVVNERMTlFWUWRDNU5mQjZRTjQxRDJCUmdFWksyVTNNdV9SbF9ybENkendOR1VkSlluLWZ3SEViZWd4cjdqOUtLQTl2bkI1TElEb0ttVkE5OWZhR1BnaGEyX0pKV0ZB?oc=5",
       "category": "gear",
-      "published": "2026-12-10T14:52:19.000Z",
-      "snippet": "The movie combines action, survival horror and practical creature effects.",
+      "published": "2026-12-10T15:13:00.000Z",
+      "snippet": "",
       "matched": [],
       "classic": false,
-      "why": "horror outlet",
+      "why": "horror subject",
       "amazon_query": null
     }
   ],
   "desk": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "takes": [
+      {
+        "h": "French rights to McCammon&rsquo;s <em>The Listener</em> acquired",
+        "p": "Monsieur Toussaint Louverture has acquired French translation rights to Robert McCammon&rsquo;s <em>The Listener</em>, robertmccammon.com reported on November 30. The French publisher released a two-volume <em>The Wolf&rsquo;s Hour</em> in May 2026 and earlier published <em>Boy&rsquo;s Life</em> and <em>Swan Song</em>. No publication date was given.",
+        "src": "robertmccammon.com",
+        "url": "https://www.robertmccammon.com/2026/11/30/french-rights-to-the-listener-acquired/",
+        "cat": "books",
+        "date": "2026-12-12"
+      },
       {
         "h": "Raro&rsquo;s 100-copy <em>Friday the 13th</em> 4K set comes with an ax replica",
         "p": "Italian label Raro Film Studios has opened pre-orders for a 4K Ultra HD collector&rsquo;s set of the 1980 <em>Friday the 13th</em>, Dread Central reports. The numbered &ldquo;Workmanship&rdquo; edition, limited to 100 copies, adds an ax replica, steelbook cases, two posters, eight cards and a map of Crystal Lake. &ldquo;Mom&rdquo; and &ldquo;Son&rdquo; editions number 200 each.",
@@ -632,14 +638,6 @@
         "url": "https://www.fangoria.com/the-last-drive-in-with-joe-bob-briggs-christmas-farewell-interview/",
         "cat": "film",
         "date": "2026-12-06"
-      },
-      {
-        "h": "<em>Godzilla Minus Zero/Minus Color</em> listed for December 11, 2026",
-        "p": "Dread Central reports a black-and-white version of Takashi Yamazaki&rsquo;s <em>Godzilla Minus Zero</em>, titled <em>Godzilla Minus Zero/Minus Color</em>, is listed for a December 11, 2026, release, the same treatment previously given to <em>Godzilla Minus One</em>. The sequel picks up in 1949, two years after <em>Minus One</em>.",
-        "src": "Dread Central",
-        "url": "https://www.dreadcentral.com/news/598906/godzilla-minus-zero-ghidorah-poster/",
-        "cat": "film",
-        "date": "2026-12-05"
       }
     ]
   }
