@@ -1,35 +1,434 @@
 {
-  "built_at": "2026-12-24T12:14:35.251Z",
-  "built_for": "2026-12-24",
+  "built_at": "2026-12-25T12:00:09.538Z",
+  "built_for": "2026-12-25",
   "lead": {
-    "id": "71bfb1caad566ee2a762024d6fdadf2271e70856",
-    "title": "“EVIL DEAD BURN” DIRECTOR SÉBASTIEN VANIČEK CIRCLING NEXT “ALIEN” INSTALMENT",
-    "source": "Scream Horror Magazine",
-    "url": "https://www.screamhorrormag.com/evil-dead-burn-director-sebastien-vanicek-circling-next-alien-instalment",
+    "id": "b6587c874a24ed08fcad8a9d3f5b4130f8997ff0",
+    "title": "GNOMES Is HOT FUZZ Meets GREMLINS, Here’s Who Made It Happen",
+    "source": "Fangoria",
+    "url": "https://www.fangoria.com/gnomes-shudder-horror-tv-show-interview",
     "category": "film",
-    "published": "2026-12-24T06:07:18.000Z",
-    "snippet": "It’s been a while since we’ve had an update from the theatrical world of Alien. Against all the odds, the franchise roared back to the top of the box-office in 2024 with Alien: Romulus. The movie won…",
-    "matched": [
-      "Evil Dead"
-    ],
+    "published": "2026-12-24T17:00:53.000Z",
+    "snippet": "Check out our interview with the creative minds behind the wildest holiday horror show you'll see this year.",
+    "matched": [],
     "classic": false,
-    "why": "Evil Dead",
+    "why": "horror outlet",
     "amazon_query": null,
-    "lead_rule": "franchise: Evil Dead (top tier)",
-    "image": "https://www.screamhorrormag.com/wp-content/uploads/2026/12/Alien-banner-scaled.jpg"
+    "lead_rule": "franchise: Gremlins (second tier)",
+    "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Gnomes1.jpg"
   },
   "items": [
     {
-      "id": "11f4d3ee603db2cf578778cab9972eef7e0e5cbc",
-      "title": "An OpenAI Team Asked an Astrologer to Read 26 Sun Signs. Then Came the Planning Meeting",
+      "id": "c0719a8af3c0c4d069eb8db820eed1c2be86d8b6",
+      "title": "A ‘Dune: Part Three’ Fan Spotted Something Different About Chani’s Eyes When She Smiled Over Her Shoulder",
       "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/an-openai-team-asked-an-astrologer-to-read-26-sun-signs-then-came-the-planning-meeting",
+      "url": "https://creepycatalog.com/a-dune-part-three-fan-spotted-something-different-about-chanis-eyes-when-she-smiled-over-her-shoulder",
       "category": "film",
-      "published": "2026-12-24T12:11:57.000Z",
-      "snippet": "A creative team at OpenAI hired a San Francisco astrologer to read the sun signs of all 26 of its members, then spent part of its 2027 planning meeting debating whether it was a problem that nobody…",
+      "published": "2026-12-25T11:01:42.000Z",
+      "snippet": "Spoilers for Dune: Part Three. When Zendaya’s Chani smiles over her shoulder in the desert, her eyes lack the blue that marks the Fremen. That’s the clue behind a fan theory: Paul Atreides is seeing…",
       "matched": [],
       "classic": false,
       "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "d19bf9843b146bd68300ec194bc0cc1fa6e11361",
+      "title": "ANNIHILATOR Guitarist / Founder JEFF WATERS Shares Christmas Eve Online Chat",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczVhWkdPTjVMQm9kZWd1UHk4R29tUElvcEdDWjJXdkZNM0cxSjUtM1NxTkx2MmxveGJoZ2FYUWhDRlRUeG9venFiTnQwN2J4OFBRZTgwZnRVZEt3U0tTbm9ORlZ3M0dPRW5YRFIxR3ItcEswamxTS2h2OWZfUm1tRkFmZ2NaUE5kSDVxSEFRckhkRjcxRDNNdFpNLWVKR2c0VkFDT2Fn?oc=5",
+      "category": "metal",
+      "published": "2026-12-25T10:07:35.000Z",
+      "snippet": "",
+      "matched": [
+        "Annihilator"
+      ],
+      "classic": true,
+      "why": "Annihilator",
+      "amazon_query": null
+    },
+    {
+      "id": "b7039ac356b455935ca52e11f21e68a3a4dc43d9",
+      "title": "BLIND GUARDIAN Share Behind-The-Scenes Documentary Of 2020's \"Merry Xmas Everybody\" Single / Video Shoot",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOajV2ZTJxVDlmYWxRNzZZblFXN0RKM0k5VXFTdEgwcWQ1X2pfcnBYTnFUN0t0bWpKaGFEN2NEVmREMnVnYzVWdnZHNHBfRm9aVVc4eE9XdDZzQmVBdGVFX0Z6bm5hQ083Wm1MekdxbnJBY1VweHdfNi1wYmp2dWJqVXgtOTM0X3cySTZiWjJyMUdweFQ2dGhJalZYdlFPOXBaOHhlOW5mbDNpSGNZU0pjZFV4WFg5WlhnSkZ3SWtlREF2T3RuT1ZN?oc=5",
+      "category": "metal",
+      "published": "2026-12-25T09:17:32.000Z",
+      "snippet": "",
+      "matched": [
+        "Blind Guardian"
+      ],
+      "classic": true,
+      "why": "Blind Guardian",
+      "amazon_query": null
+    },
+    {
+      "id": "4887c94d385703a186a55763c03a620334d38167",
+      "title": "Chris Carter Wants Mulder and Scully Back",
+      "source": "Creepy Catalog",
+      "url": "https://creepycatalog.com/chris-carter-wants-mulder-and-scully-back",
+      "category": "film",
+      "published": "2026-12-25T08:32:57.000Z",
+      "snippet": "Chris Carter wants David Duchovny and Gillian Anderson to play Mulder and Scully again. The last time viewers saw the pair together on The X-Files, she told him she was pregnant. In November, series…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "2fba1af2c90a481808f658313efb4b4f2ca8f69f",
+      "title": "Carnivale Darke",
+      "source": "Paperback Warrior",
+      "url": "https://www.paperbackwarrior.com/2026/12/carnivale-darke.html",
+      "category": "comics",
+      "published": "2026-12-25T08:25:11.066Z",
+      "snippet": "According to their author bios, Stephen H. Provost is a former reporter and columnist with more than 30 years of experience at daily newspapers. He has written or co-authored more than 60 books…",
+      "matched": [],
+      "classic": false,
+      "why": "horror subject",
+      "amazon_query": null
+    },
+    {
+      "id": "c21aa8dd96884c4189abaa92923ea2abc53d0667",
+      "title": "News Round-up Week Ending 25 December 2026",
+      "source": "This Is Horror",
+      "url": "https://www.thisishorror.co.uk/news-round-up-week-ending-25-december-2026",
+      "category": "books",
+      "published": "2026-12-25T07:55:05.000Z",
+      "snippet": "Here’s a small selection of the horror and genre news that caught our eye during the last week … Out now from author David Sodergren and Paperbacks and Pugs, Maggot Road When six bodies from a…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "96e3bb336f0eed193a6fdbcd89bf7556b0425a40",
+      "title": "Does ‘American Psycho’ Count as a Christmas Movie?",
+      "source": "Creepy Catalog",
+      "url": "https://creepycatalog.com/does-american-psycho-count-as-a-christmas-movie",
+      "category": "film",
+      "published": "2026-12-25T07:36:58.000Z",
+      "snippet": "Does American Psycho count as a Christmas movie? Mary Harron’s 2000 film makes a real case for it. There’s a Christmas party, festive decorations, twinkling lights and Manhattan in all its holiday…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "78131278e7a3e324ce6d134073c8a057c50a6089",
+      "title": "CURRY BARKER SHOOTS DOWN “OBSESSION” SEQUEL RUMOURS",
+      "source": "Scream Horror Magazine",
+      "url": "https://www.screamhorrormag.com/curry-barker-shoots-down-obsession-sequel-rumours",
+      "category": "film",
+      "published": "2026-12-25T05:32:00.000Z",
+      "snippet": "It seems Curry Barker’s Obsession is unstoppable. Not only has the film grossed over $500 million on a $750,000 budget, but it has also nabbed various Golden Globe nods and been shortlisted for an…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "4ba8bd467b0670bdac01451faddc741e813d8585",
+      "title": "In June 2003, Stephenie Meyer Woke Up from a Dream and Started Writing ‘Twilight’",
+      "source": "Creepy Catalog",
+      "url": "https://creepycatalog.com/in-june-2003-stephenie-meyer-woke-up-from-a-dream-and-started-writing-twilight",
+      "category": "film",
+      "published": "2026-12-25T04:36:58.000Z",
+      "snippet": "In June 2003, Stephenie Meyer, then an Arizona stay-at-home mom of three, dreamed about a girl falling in love with a vampire who desperately wanted her blood. She woke up and started writing, and…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "eedcbeaa8603f230ad3e972053891c5734e10f44",
+      "title": "Viggo Mortensen’s Lucifer Remembers a Detective’s Bedtime Prayers in ‘the Prophecy.’ He Has 5 Words for Him Before He Leaves",
+      "source": "Creepy Catalog",
+      "url": "https://creepycatalog.com/viggo-mortensens-lucifer-remembers-a-detectives-bedtime-prayers-in-the-prophecy-he-has-5-words-for-him-before-he-leaves",
+      "category": "film",
+      "published": "2026-12-25T03:36:58.000Z",
+      "snippet": "Viggo Mortensen’s Lucifer remembers listening to a little boy’s bedtime prayers, and in The Prophecy that fondness is the scariest thing about him. The little boy grew up and went to seminary. He…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "9d1de4c123e50503c50f7d2c1721d343300574c3",
+      "title": "Weird Tales No. 108 Conan Debut and All-Story No. 94 Tarzan Tie at $109,800 at Heritage",
+      "source": "stupidDOPE",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaXQ2WGl5UWNQcUdVVklOYU5nWXNxRDdCbFdRdjZyNlRydXFHVGxoRDZlUm5ncEF4QnpQQ285bnk2eGFHQXdBTFlkdmR6R3FSSUZ5eHYyRDBSSDJTZG5RZmpsNE1VWm91QnpGbkdzNXg2MUJFcWh1OE42T0FKbVd0SC1ERG5mN0J3XzIycURQOG9jWHc?oc=5",
+      "category": "books",
+      "published": "2026-12-25T03:08:15.000Z",
+      "snippet": "",
+      "matched": [
+        "Weird Tales",
+        "Robert E. Howard"
+      ],
+      "classic": true,
+      "why": "Weird Tales, Robert E. Howard",
+      "amazon_query": null
+    },
+    {
+      "id": "d237a4be735adeaa1f3f9c6e7967a19a9ac3b52a",
+      "title": "Are the Characters in ‘From’ Actually in Hell?",
+      "source": "Creepy Catalog",
+      "url": "https://creepycatalog.com/are-the-characters-in-from-actually-in-hell",
+      "category": "film",
+      "published": "2026-12-25T03:06:58.000Z",
+      "snippet": "Spoilers ahead for From. Is From really a battle between heaven and hell? One fan theory says the town might be a cosmic chessboard. The theory goes like this: the Boy in White is God, an angel or…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "e9e9317d2f1c805d29fbe9177c8b84b8ec887828",
+      "title": "‘Awaken the Reaper’ Trailer: Lance Henriksen’s Final Role",
+      "source": "iHorror",
+      "url": "https://ihorror.com/awaken-the-reaper-trailer-lance-henriksen-final-film",
+      "category": "film",
+      "published": "2026-12-24T22:22:47.000Z",
+      "snippet": "The trailer for Awaken the Reaper is online, and the film billed as Lance Henriksen's final role premieres in New York on January 9. Dave Campfield's self-funded horror-mystery also features Louis…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "0783081a385a2858bf0c6b4ca5cb83c9071202cc",
+      "title": "From P.T. to Resident Evil Village: How First-Person Horror Games Rewired Player Fear",
+      "source": "Scream Horror Magazine",
+      "url": "https://www.screamhorrormag.com/from-p-t-to-resident-evil-village-how-first-person-horror-games-rewired-player-fear",
+      "category": "film",
+      "published": "2026-12-24T21:40:32.000Z",
+      "snippet": "Horror games used to let you watch somebody else walk into the dark. The original Resident Evil framed its mansion through fixed cameras, and later entries hung the view over the hero’s shoulder…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "81249611c71341a306f43063397cbb8631c1c055",
+      "title": "The Search for Who They Are Continues in ‘The Bride of Frankenstein Lives’ #3",
+      "source": "The Good Men Project",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWNHOVpzNGFiOUZpM3AxSElEdjFvazJWdFdBQXR3ZkFadzN0Ykw3ZGROTFV3SU1iSFN5SnJxbUt5cWdzNGF5bmxveWFNbGVQanFmNjZJSm8wMmtZc2QxZV93NTByeHRaSVEwSFZoSVZsVkgtdWMwRktjNWZKSlRMWUFfRlJScGlLZ0NSeXN3WUt4c1owc2xEUkZHMXlnNGJKVUNfSzhIamY?oc=5",
+      "category": "film",
+      "published": "2026-12-24T21:04:13.000Z",
+      "snippet": "",
+      "matched": [
+        "Frankenstein"
+      ],
+      "classic": false,
+      "why": "Frankenstein",
+      "amazon_query": null
+    },
+    {
+      "id": "c6190d86ceb31308a76e02e01e2b4781a6966514",
+      "title": "JUDAS PRIEST's ROB HALFORD Shares Video Of Him Reading 'A Visit From St. Nicholas'",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/judas-priests-rob-halford-shares-video-of-him-reading-a-visit-from-st-nicholas",
+      "category": "metal",
+      "published": "2026-12-24T20:57:53.000Z",
+      "snippet": "On Wednesday, December 23, JUDAS PRIEST singer Rob Halford took to his social media to share a video of him reading \"A Visit From St. Nicholas\" (commonly known as \"'Twas The Night Before…",
+      "matched": [
+        "Judas Priest"
+      ],
+      "classic": true,
+      "why": "Judas Priest",
+      "amazon_query": null
+    },
+    {
+      "id": "84bda7def3f481f3ef189913722f18e82fb4f93c",
+      "title": "79-Year-Old Stephen King’s Son Is 54 Now, And He Kept His Famous Dad A Secret For Nearly A Decade",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZGFMMWxDSUFFS3ZSSTVKeGhPRVYxVVVlMy1VOHlDWExObmltOEtUNmR4d1NnVzFjNDBURFJPOTIxbmRhbGpTWWNyMW4zZEN0OWsxWXdaZ3FkWDN5YVNDb1VJMVY4MU00Ym9ZTEJ6Tm5RYmdxZEY0SGdjUGFpT015Z2xWY3NmaXE0bDFsN1pnRGlxOHJXeVFkWjJZUlc0a0xsTC03R2V1MDBPRWJfcmJ5TzVsOV9VYWFTTnk2Ym5hVDZkLWVkU2lnc2VjWW5jTXE2cmJmMFE3T01RLTVIcXBnMVBCMEdJVm8xSEpsZWZZdw?oc=5",
+      "category": "books",
+      "published": "2026-12-24T20:29:09.000Z",
+      "snippet": "",
+      "matched": [
+        "Stephen King"
+      ],
+      "classic": false,
+      "why": "Stephen King",
+      "amazon_query": null
+    },
+    {
+      "id": "71bc5ac7ecb1bd4a67c78cfd2e04ee8546ba39cf",
+      "title": "Loved ‘The Devils’? Watch These 5 Religious Horror Films Next",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/editorials/3979465/5-religious-horror-films-for-fans-of-ken-russells-the-devils",
+      "category": "film",
+      "published": "2026-12-24T20:00:57.000Z",
+      "snippet": "During a year full of so many original horror releases, several of which are sure to become cult classics in the coming future, it’s amazing that an obscure historical horror flick from the 1970s…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "cba4244c3b0799d53c0abaccccc9c30d68ff2ff2",
+      "title": "Best of 2026: 6 Great Short Horror Games That You Can Finish in Three Hours or Less",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/video-games/3978750/best-short-games-of-2026",
+      "category": "film",
+      "published": "2026-12-24T19:00:33.000Z",
+      "snippet": "*Keep up with our ongoing end of the year coverage here* One thing that always gets me about reading end of the year lists is that I feel like my backlog doubles. Having people point out their…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "70138af1f13ffb7ab99cf0e1ac1f9c6150ce3790",
+      "title": "SILENT NIGHT, DEADLIER NIGHT: A New ‘Part 2’ Without Recycled Footage",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/silent-night-deadlier-night-novel-new-part-2",
+      "category": "film",
+      "published": "2026-12-24T18:00:44.000Z",
+      "snippet": "If they ever want to make another SILENT NIGHT, DEADLY NIGHT film, the new novelization from Armando Muñoz would make for some seriously gnarly source material.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "92c60803319e6d962e50062c163867053c716c59",
+      "title": "‘Victorian Psycho’ Explained: The Hidden Horrors Lurking Inside Ensor House",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/editorials/3976962/victorian-psycho-explained-the-hidden-horrors-lurking-inside-ensor-house",
+      "category": "books",
+      "published": "2026-12-24T18:00:06.000Z",
+      "snippet": "Despite the singular nature of its title, there are many psychotic characters populating Virginia Feito’s Victorian Psycho. The shocking novel follows Winifred Notty, a nineteenth-century governess…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "2cb4a14589de7d132d176f806a67697b5d5e0d43",
+      "title": "M. Night Shyamalan’s Next Movie Lands September 22, 2028",
+      "source": "iHorror",
+      "url": "https://ihorror.com/m-night-shyamalan-untitled-event-film-warner-bros-2028",
+      "category": "film",
+      "published": "2026-12-24T17:19:15.000Z",
+      "snippet": "Warner Bros. has handed M. Night Shyamalan a September 22, 2028 release date for a movie he has not described, and Animal Friends came off the calendar in the same update. Remain reaches theaters…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "d5d0903a912d64a7b9b529e5deecc7782f03b2a5",
+      "title": "‘The Red Mask’ Trailer Puts a Slasher Writer Under Siege",
+      "source": "iHorror",
+      "url": "https://ihorror.com/red-mask-trailer-ritesh-gupta-helena-howard-quiver",
+      "category": "gear",
+      "published": "2026-12-24T17:14:53.000Z",
+      "snippet": "A screenwriter hired to close out a legendary slasher franchise finds the fandom turning on her, and then finds two strangers at the door. Ritesh Gupta's The Red Mask reaches digital and VOD on…",
+      "matched": [],
+      "classic": true,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "ef6e40b701a7b69cd3800fc6419074627f3d7fab",
+      "title": "From Reddit to the Big Screen: The Twisted Viral Legacy of Tommy Taffy",
+      "source": "Bloody Disgusting",
+      "url": "https://bloody-disgusting.com/editorials/3978963/from-reddit-to-the-big-screen-the-twisted-viral-legacy-of-tommy-taffy",
+      "category": "film",
+      "published": "2026-12-24T17:00:55.000Z",
+      "snippet": "As someone who lived through the original creepypasta boom and saw the birth of iconic short-form horror like The Rake and Smile.jpg in real time, I find it baffling that it took so long for movie…",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "b6587c874a24ed08fcad8a9d3f5b4130f8997ff0",
+      "title": "GNOMES Is HOT FUZZ Meets GREMLINS, Here’s Who Made It Happen",
+      "source": "Fangoria",
+      "url": "https://www.fangoria.com/gnomes-shudder-horror-tv-show-interview",
+      "category": "film",
+      "published": "2026-12-24T17:00:53.000Z",
+      "snippet": "Check out our interview with the creative minds behind the wildest holiday horror show you'll see this year.",
+      "matched": [],
+      "classic": false,
+      "why": "horror outlet",
+      "amazon_query": null
+    },
+    {
+      "id": "5b936041d1b376e5decc21c6146aa73c72ec4fac",
+      "title": "When Jethro Tull poached Tony Iommi from early Black Sabbath: “We went, ‘Oh no!’ We knew what was happening”",
+      "source": "Louder",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOExpTHN3MjJNWmFJWjVEUG5sM0EtcE0xS1pEWHdTMGt4NzlNRGptazR6WEN0STdnSmtVemYtemFIeDExWTNGUUNPMXhjbThadl9tLW5ndEhMbUlDQ1BES2pSZU9haVFGN2NENXNudjBkTHhvemtiaDFzRWJzSG8weVRLUjFtS2VPakgtQlpzTERldmM?oc=5",
+      "category": "metal",
+      "published": "2026-12-24T17:00:00.000Z",
+      "snippet": "",
+      "matched": [
+        "Black Sabbath"
+      ],
+      "classic": true,
+      "why": "Black Sabbath",
+      "amazon_query": null
+    },
+    {
+      "id": "a021adcccb34442cab0a2f36b0b0f33a09cac83a",
+      "title": "Stephen King’s Scariest Book Is So Disturbing That It Horrified The Author",
+      "source": "ScreenRant",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzUTVLbkdmWHRsSjJJZzhWZV81QzZkMVFHakFCNjJsaXdVZy1feU16SlRfX0tDc1FDNmtSSU1rMzVrVGlJZmFsYnBJQXpUNGhQTE1lcHU5YjhKZVh4ODREaXVjQnpZNWNLbVEwMHdzTTlXR1VpU0NrV196Qm0wQQ?oc=5",
+      "category": "books",
+      "published": "2026-12-24T16:00:19.000Z",
+      "snippet": "",
+      "matched": [
+        "Stephen King"
+      ],
+      "classic": false,
+      "why": "Stephen King",
+      "amazon_query": null
+    },
+    {
+      "id": "4b1d8671d3aaab27c835a8387720fd8956517b15",
+      "title": "“Happy Holidays & A Rocking New Year” – DEEP PURPLE, A Year All About Splat!",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT09BQmNQS09zNS1DQnQ3ZmJuMEZ3T2ZVMDlySFBaS1loQmNWc1g1SkZCakR2TVJ5eThVamM3dS1lbnV2U2MwQUswVWhPak9ZYkkwV0VwaC1heXJBUnlxZTRrLVBDbWRWS0JmYlZpdXVuS0d1WDRyTkZEaUdCckh2RXM1a2lJSHhzMW03cW1wT3prX3E2UUFFelhVdlMtdw?oc=5",
+      "category": "metal",
+      "published": "2026-12-24T15:13:33.000Z",
+      "snippet": "",
+      "matched": [
+        "Deep Purple"
+      ],
+      "classic": true,
+      "why": "Deep Purple",
+      "amazon_query": null
+    },
+    {
+      "id": "25e3ce3849b9c2a89dee3e795f732b53ac6b9357",
+      "title": "BravePicks 2026 – ANTHRAX’s Cursum Perficio #8",
+      "source": "BraveWords",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk0yY3pNbzFuLWZNRGMyX1VZVlZSQTFRQW5TSGIyNHVPOGFEX3NiOW5BbDdKMHZmcGl1dlowLThMNjV6Q0FobWcxbjcyUlJhajNoYTByMEZ1Si05RlE0S0pRWnhmMGVTMVVqbW44YTd1Tk1SSDVEb3ZaV1JXVGNzRGZYbXk?oc=5",
+      "category": "metal",
+      "published": "2026-12-24T15:00:04.000Z",
+      "snippet": "",
+      "matched": [
+        "Anthrax"
+      ],
+      "classic": true,
+      "why": "Anthrax",
+      "amazon_query": null
+    },
+    {
+      "id": "6c0ba075068f5678ec8f95379f33a2b15d465225",
+      "title": "Rainbow Bar & Grill Unveils One-Of-A-Kind Lemmy Zoltar Machine In Tribute To MOTÖRHEAD Icon LEMMY KILMISTER",
+      "source": "Blabbermouth",
+      "url": "https://blabbermouth.net/news/rainbow-bar-grill-unveils-one-of-a-kind-lemmy-zoltar-machine-in-tribute-to-motorhead-icon-lemmy-kilmister",
+      "category": "metal",
+      "published": "2026-12-24T12:32:10.000Z",
+      "snippet": "West Hollywood's world-famous Rainbow Bar & Grill has unveiled a new personal tribute to late MOTÖRHEAD frontman Ian \"Lemmy\" Kilmister — a custom, one-of-a-kind Lemmy Zoltar Machine installed in time…",
+      "matched": [
+        "Motörhead",
+        "Rainbow"
+      ],
+      "classic": true,
+      "why": "Motörhead, Rainbow",
       "amazon_query": null
     },
     {
@@ -46,149 +445,18 @@
       "amazon_query": null
     },
     {
-      "id": "60cf2b564183e1c61092303f60594322b55189ad",
-      "title": "In ‘from,’ Drivers Keep Ending Up Back in Town. One Fan Theory Hinges on When They Try to Leave",
-      "source": "Creepy Catalog",
-      "url": "https://creepycatalog.com/in-from-drivers-keep-ending-up-back-in-town-one-fan-theory-hinges-on-when-they-try-to-leave",
+      "id": "2cd20ccb4e67f0de328c4d38e6e6bfb4d73cc9b8",
+      "title": "Dario Argento, the master of fear who still won’t trust a corridor",
+      "source": "Martin Cid Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oLS1ISlNoQ0pnbGc1QnVRc0RYWW9JZWJpNVJZc0Y2anlTSDlscE1SMkF2OW1DTU5XS0hYU0Y1SEJWU0tXVlNDNWhkMThwbDNkd3ZvLXJfV1J4X0E?oc=5",
       "category": "film",
-      "published": "2026-12-24T12:06:57.000Z",
-      "snippet": "A fan theory about the MGM+ horror series From argues that the people trapped in town may be able to leave, but only at night. The idea was shared on r/FromSeries. The theory: what if the monsters…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "55e234513638b1ea423aafdcb50f05c9c01122d6",
-      "title": "Tony Martin (Ex-Black Sabbath) Share His Single and Video “Who put the devil in Santa”",
-      "source": "Ghost Cult",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFhkbDFfeVY1NEIwa0IyN19OR3p2bnpMRXprRldnd0c1X0xPbVc0Vm1EUkl3LVN2VHJaemowbUdRWF9sRGRaa1d0Q0NuZmdGUDdqMFlQaklnWHByeFdhUDJUU1B1c1lncVBSbTJwQjZlSno3YlY3YVdxSktyOWNkcUtMYVcwRHVkbGlJa29aOGsxczZSeWY5cHBZYV9yZFN6clNwVHJEOVg5cmVK?oc=5",
-      "category": "metal",
-      "published": "2026-12-24T10:07:35.000Z",
+      "published": "2026-12-24T09:55:48.000Z",
       "snippet": "",
       "matched": [
-        "Black Sabbath"
+        "Dario Argento"
       ],
       "classic": true,
-      "why": "Black Sabbath",
-      "amazon_query": null
-    },
-    {
-      "id": "8992203c20d3ff4fe91328a00622714e974d083a",
-      "title": "'Carrie' Season 2: Everything we know about Mike Flanagan's Stephen King-inspired miniseries",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fbktsSU5EZHNyQW5kVHZaVk9BX21KR3pCcUlHZ1htRkZzQ3JTb2U2aVdiVFhaanBCTV9UaS0zM3pESnY4RW5uU2dLT3oyN1JkOV9ObVpwSDA5bGxyZ1RZ?oc=5",
-      "category": "books",
-      "published": "2026-12-24T09:29:56.000Z",
-      "snippet": "",
-      "matched": [
-        "Stephen King",
-        "Carrie"
-      ],
-      "classic": false,
-      "why": "Stephen King, Carrie",
-      "amazon_query": null
-    },
-    {
-      "id": "71bfb1caad566ee2a762024d6fdadf2271e70856",
-      "title": "“EVIL DEAD BURN” DIRECTOR SÉBASTIEN VANIČEK CIRCLING NEXT “ALIEN” INSTALMENT",
-      "source": "Scream Horror Magazine",
-      "url": "https://www.screamhorrormag.com/evil-dead-burn-director-sebastien-vanicek-circling-next-alien-instalment",
-      "category": "film",
-      "published": "2026-12-24T06:07:18.000Z",
-      "snippet": "It’s been a while since we’ve had an update from the theatrical world of Alien. Against all the odds, the franchise roared back to the top of the box-office in 2024 with Alien: Romulus. The movie won…",
-      "matched": [
-        "Evil Dead"
-      ],
-      "classic": false,
-      "why": "Evil Dead",
-      "amazon_query": null
-    },
-    {
-      "id": "df78473edcb7196215797e733861ca6d1a82f344",
-      "title": "Look Out For … Hafa Adai by E.E. Hussey",
-      "source": "This Is Horror",
-      "url": "https://www.thisishorror.co.uk/look-out-for-hafa-adai-by-e-e-hussey",
-      "category": "books",
-      "published": "2026-12-24T06:00:53.000Z",
-      "snippet": "“With her novel debut, Hussey presents a tale of two sisters and parallel realms, digging deep into Pacific island folklore.” Respected and talented, Amihan takes pride in the work she’s done on a…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "f6a3bab9b93420decc05d5633583debed274190c",
-      "title": "'IT: Welcome to Derry' episode 6: Is Mrs Kersh really Pennywise's daughter?",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUFNYTVXMDBUREZESC1VQ1pJMUhGc1pyUHpQb3hNWGY2MTRBOXJmei10OVFPX2t1Q0d5TFZId3ZRNkthQTR1SlFmUGRjSnMwS05VQVhubkdBbjBsWjdBRlZNV1hHNDFBRWVCeUtodTg3bllRRWhzN3BZaHplSlU3QnZIZw?oc=5",
-      "category": "books",
-      "published": "2026-12-24T05:00:00.000Z",
-      "snippet": "",
-      "matched": [
-        "IT"
-      ],
-      "classic": false,
-      "why": "IT",
-      "amazon_query": null
-    },
-    {
-      "id": "179956dddd29c742c367444fcf77e105f8bb8381",
-      "title": "'Carrie's twisty ending, explained",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56UG1Jblg4OXF0Um5Pb3U3TjIxT1FnbFRVcWdWbmhNaEoyd2oyYkpTb1JMWmxKdTRTZHRYdFloQUNxN29FTjBnd0Z6aHpMUFh5MklTTkRoNVlZTlFJWnRoRWd6VE1KSHN1OFE?oc=5",
-      "category": "books",
-      "published": "2026-12-24T04:00:11.000Z",
-      "snippet": "",
-      "matched": [
-        "Carrie"
-      ],
-      "classic": false,
-      "why": "Carrie",
-      "amazon_query": null
-    },
-    {
-      "id": "80f023d881d287d7362e9353dabb4d65b7335ec2",
-      "title": "“WERWULF” is a graphic and extreme full mood piece",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/movie-review-werwulf-is-a-graphic-and-extreme-full-mood-piece",
-      "category": "film",
-      "published": "2026-12-24T03:23:09.000Z",
-      "snippet": "As repulsive as some of its sights are, the film casts a captivating, frightening spell.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "1094bcadcceac146ac6dc99fcefb56aaaaf69098",
-      "title": "Rainbow Bar & Grill Unveils Tribute To MOTÖRHEAD Frontman LEMMY KILMISTER With One-Of-A-Kind Lemmy Zoltar Machine",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnFRVE9Mdms5LTZXQlE1YnhDcDFFcWpfcFR0RWRwTjgyYkFDWjFyX2FRcUpfcjBkeFpsX1BkYmpHdjJnVEFFdDRpZ2xuOVZqOFNHSG5yMVN6MFJNTWsxTHp3bi1ld2I5V1JtMVdMZXJKbGw3d1p1RHhQRllwQzBaYm9GOWVfS3UzUXpBQ3U1LVRjWGFGekRCNnFSeFBsT1ZZeHNnTl9FQkpobjlueU5vd0gwd2pCeEFGWlY2ZG5mdzhWZUl2eHY0WEluVFJzQU9GMENkZzJndw?oc=5",
-      "category": "metal",
-      "published": "2026-12-24T03:12:06.000Z",
-      "snippet": "",
-      "matched": [
-        "Motörhead",
-        "Rainbow"
-      ],
-      "classic": true,
-      "why": "Motörhead, Rainbow",
-      "amazon_query": null
-    },
-    {
-      "id": "0e2ea569660e90c7e3ec4ee88d045aa3ead88a26",
-      "title": "Without Clint Eastwood, Stephen King's most epic world wouldn't exist",
-      "source": "Polygon.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFFaRzdGVHFXSlNISW5MSHJBRWFFTUhaeUNOMTNtVkZhR2dobGlNZGJrV3ppcEszWExVcWVfVU1yOU13M2NidWpCSzdsU25KQmF6UWpzTnFoNlBXdU9aN0I2OEc2YW9fbGRYZnU3TTRhU05Vem5YV1pHQksyTzdsZ2RiZ294eEZvUUV6TzNmcUhVVkl2?oc=5",
-      "category": "books",
-      "published": "2026-12-24T02:45:00.000Z",
-      "snippet": "",
-      "matched": [
-        "Stephen King"
-      ],
-      "classic": false,
-      "why": "Stephen King",
+      "why": "Dario Argento",
       "amazon_query": null
     },
     {
@@ -207,208 +475,18 @@
       "amazon_query": null
     },
     {
-      "id": "f46e7959f8abcd26b49898305c3c6af6f8e5a2a4",
-      "title": "BON APPÉTIT WITH CANNIBAL CHRISTMAS HORROR-COMEDY “LUCKY STIFF”",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/bon-appetit-with-cannibal-christmas-horror-comedy-lucky-stiff",
-      "category": "film",
-      "published": "2026-12-24T00:00:00.000Z",
-      "snippet": "Anthony Perkins’ Christmas horror-comedy will satisfy your appetite, if you have a little patience.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "9f9d2249178fa616505f427269b9400c4828c27c",
-      "title": "Del Toro’s ‘The Boy in the Iron Box’ Lands an R for Gore",
-      "source": "iHorror",
-      "url": "https://ihorror.com/boy-in-the-iron-box-r-rating-david-prior-netflix",
-      "category": "film",
-      "published": "2026-12-23T22:26:13.000Z",
-      "snippet": "The MPA has rated The Boy in the Iron Box an R for strong bloody violence, gore, language and some nudity. David Prior directs the Netflix adaptation of Guillermo del Toro and Chuck Hogan's six-part…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "2746bda078deb2c84dc73f089f675290c08bf4e3",
-      "title": "Robert Eggers Reveals He Already Wrote a New Sci-Fi Movie With ‘Werwulf’ Co-Writer Sjón",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/movie/3979528/robert-eggers-sci-fi-movie-sjon-werwulf",
-      "category": "film",
-      "published": "2026-12-23T19:27:24.000Z",
-      "snippet": "We’re just days away from the release of Robert Eggers‘ Werwulf, his follow-up to the critically acclaimed Nosferatu, so there’s already speculation about what could be next for the filmmaker. Eggers…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "44c5929551a00648a07d7287cae065caf0de5176",
-      "title": "JUDAS PRIEST Performs \"Metal Gods\" At Bloodstock 2026; Pro-Shot Video",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGNNcVNGYklKN2Jxd0ZzTFZDdlh4MUJua3IxaTdsY1ZpWXRQTzg4aTZHNnFyQ3ZQc3VkSXNVM3RnRDI1ZW5ubU1zME5yYkpnMFFtaEJTbVFkbm1Wa201MDNDQnFxU1g0d2x0dnlMMGs4WmZjR3BJY01WT2lELVVYTHMwdk03ZEs5TVVYaHJRQl9YdzJkdldqa3FKRQ?oc=5",
-      "category": "metal",
-      "published": "2026-12-23T19:22:03.000Z",
+      "id": "0c24acae257e565903660835df7ba205ade0f9f9",
+      "title": "THE UNCANNY Peter Cushing! Donald Pleasence! Ray Milland! Feline fear – free on YouTube [4K]",
+      "source": "movies & mania",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSk9HQk1PUTk1LVZ1SGdaN203RTNmVFg3WW9IazZOVWQzSUxEcHdEdHRfdjgtcjVrWm5RZG1jVkxTdHNpbnVlaXFhWU1ERkFyOVltQ3lwYWFidE9pMldmN19Ud19pV1N3V3JEX1lUSGV3azU2T1VEeFcxY2F6Wk1yc0dyMXF1OTBuUGVNTDR0bEtkX3U3T0NnQnVpdExDUHhoYzJsQllDM0NPVl9m?oc=5",
+      "category": "discs",
+      "published": "2026-12-23T19:47:25.000Z",
       "snippet": "",
       "matched": [
-        "Judas Priest"
+        "Peter Cushing"
       ],
       "classic": true,
-      "why": "Judas Priest",
-      "amazon_query": null
-    },
-    {
-      "id": "914de7b024d21458cee8e5552ede0413164a4080",
-      "title": "SPLIT ROCK Unearths Existential Eco-Dread in the Canadian Badlands [Interview]",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/split-rock-interview-clark-backo-ryan-glover",
-      "category": "film",
-      "published": "2026-12-23T18:00:16.000Z",
-      "snippet": "As SPLIT ROCK and YAGA star Clark Backo tells FANGORIA, “I will do horror until I die.”",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "1878c6255f410eb7ab9bc172c11284d4109118a2",
-      "title": "KREATOR Release Krushers On The Road: Brazil 2026; Video",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbTdLZHZFMl9pazZSSGp0TWlUVFlYU2t0UVBLQmZkam9XSU1wa0RSQjFwdzZTdl83NzhTcHlkQU1rN2MwWnhYdWRnejZncW9KbTNPZ1ZZSV9DaFZuMUFPelItWmRFeUJHWkQyWTF6cS11cjRhNHZBNC1ubE52YVV0cVVXQWJkVXNlaWx3?oc=5",
-      "category": "metal",
-      "published": "2026-12-23T17:25:20.000Z",
-      "snippet": "",
-      "matched": [
-        "Kreator"
-      ],
-      "classic": true,
-      "why": "Kreator",
-      "amazon_query": null
-    },
-    {
-      "id": "8afe66b4c3cd0dfb72ef56466713b3dd07a1e57b",
-      "title": "Curry Barker’s spooky “ANYTHING BUT GHOSTS” trailer arrives",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/curry-barkers-spooky-anything-but-ghosts-trailer-arrives",
-      "category": "film",
-      "published": "2026-12-23T17:07:36.000Z",
-      "snippet": "Curry Barker's ghost-hunting horror comedy ANYTHING BUT GHOSTS shows its first footage, with two con men finding out the hard way that some houses really are haunted.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "11c08371506b380f33e21231a999bdc152cc8776",
-      "title": "\"We assumed everyone would know it was us, but the rumour started it was going to be the Foo Fighters. The tent was packed.\" Black Sabbath, Beastie Boys and busted vans: How Cancer Bats survived over 20 years as Canada's greatest hardcore band",
-      "source": "Louder",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkUySGt4OG53THlRa1ROQTFmejhaekJUaGNsR0NnMjhPLVNnRTIycHlHWVVNa2I4ZmVUQTlkSThxd3JOV25Mb3FISUVKSFhGNWM2RDYtVVlkSDAyNW1jUnFDekg1anlIQ2NFSHp5VzJuMjV0WkdMUURRYjVESXd6ZVFYd04zdGNVVFZManIxem90bmNVNWpj?oc=5",
-      "category": "metal",
-      "published": "2026-12-23T17:00:00.000Z",
-      "snippet": "",
-      "matched": [
-        "Black Sabbath"
-      ],
-      "classic": true,
-      "why": "Black Sabbath",
-      "amazon_query": null
-    },
-    {
-      "id": "5fc83240dcd1b8563e6e8419e817a8be6eee3173",
-      "title": "Scarlett Johansson Finally Offers Details on Ari Aster’s Mysterious New Movie",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/movie/3979496/scapegoat-movie-scarlett-johansson-plot-tease",
-      "category": "film",
-      "published": "2026-12-23T16:32:04.000Z",
-      "snippet": "Ari Aster‘s debut movie Hereditary has understandably earned the reputation as one of the scariest movies of all time. Making its legacy all the more fascinating, however, is the fact that Aster…",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "5048c26fae2ac289f501359814a562578263834a",
-      "title": "TESTAMENT's CHUCK BILLY On Social Media, Manufactured Controversy And Keeping Control Behind The Scenes",
-      "source": "Blabbermouth",
-      "url": "https://blabbermouth.net/news/testaments-chuck-billy-on-social-media-manufactured-controversy-and-keeping-control-behind-the-scenes",
-      "category": "metal",
-      "published": "2026-12-23T16:13:00.000Z",
-      "snippet": "TESTAMENT frontman Chuck Billy has shared his blunt take on navigating the modern music industry, explaining why he avoids social media entirely, treats press obligations as part of the job and keeps…",
-      "matched": [
-        "Testament"
-      ],
-      "classic": true,
-      "why": "Testament",
-      "amazon_query": null
-    },
-    {
-      "id": "95509c125233663cf18dbb8872b3fb5a94386a11",
-      "title": "Watch An Exclusive Clip From New Meta-Horror Thriller, CATCH A KILLER",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/catch-a-killer-exclusive-clip",
-      "category": "film",
-      "published": "2026-12-23T16:00:41.000Z",
-      "snippet": "Test your horror movie knowledge with the new film from Teddy Grennan, which hits digital and streaming this week.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "d3bf0f4234e570d939c9292ffd20c77e83d1fc8e",
-      "title": "DIMMU BORGIR, BIOHAZARD, VENOM, DARK FUNERAL, NILE, ROTTING CHRIST Among Acts Confirmed For Hellsinki Metal Festival 2027",
-      "source": "BraveWords",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSTNzZmZrcVJUalE1MzI5LWpoY0szRmkzQjFIcDVVRjZDaXhjS2lxTjVZTW5qcGhTZnlRUXRHalJXYTc2TXNiUU93cVpVal82aTRURzJheUxteVlObEpQR2RyN25YbGhpaS1rWnN2RXA0WHlpMnFYblN2bjV2X3d1Z1dQa1RDREN5WUg4dUtra2Z4SlBfUlp4bTVjbEZpT1pOeDMtZzRPNWx5S2czM21LV0hrcVJ4QS1lZjB3eExHZjZwRDZlZm1hcWxZTlhYd3B6aXJCQlpfb0pZejhzQkE?oc=5",
-      "category": "metal",
-      "published": "2026-12-23T15:14:41.000Z",
-      "snippet": "",
-      "matched": [
-        "Venom"
-      ],
-      "classic": true,
-      "why": "Venom",
-      "amazon_query": null
-    },
-    {
-      "id": "4cd60d4152527c4bb1d9a031d25d44532409dcfc",
-      "title": "Review: WERWULF Is A Moving, Painfully Honest Descent Into The Hells Of Existence",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/werwulf-review",
-      "category": "film",
-      "published": "2026-12-23T15:00:57.000Z",
-      "snippet": "Feedback on Werwulf has been polarizing, so we've published two reviews from FANGORIA contributors with very different feelings about Robert Eggers' latest feature. This writer loved the film.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "31cd524a4f54540cd5b7279579fd010e2e03ae4b",
-      "title": "WERWULF Review: Indeed, Where Is The Wolf — Or Any Glimmer Of Fun — In Eggers’ Latest Gothic Horror Story",
-      "source": "Fangoria",
-      "url": "https://www.fangoria.com/review-werwulf",
-      "category": "film",
-      "published": "2026-12-23T15:00:54.000Z",
-      "snippet": "Feedback on Werwulf has been polarizing, so we've published two reviews from FANGORIA contributors with very different feelings about Robert Eggers' latest feature. This writer was disappointed.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "83631c85287555812d2dbb340923fef159aef362",
-      "title": "“TARANTULA” star Clint Eastwood dies at 96",
-      "source": "Rue Morgue",
-      "url": "https://rue-morgue.com/tarantula-star-clint-eastwood-dies-at-96",
-      "category": "film",
-      "published": "2026-12-23T15:00:00.000Z",
-      "snippet": "Before he was Dirty Harry, Clint Eastwood was a Universal contract player fighting a gill-man and a giant spider in two of Jack Arnold's 1955 creature features.",
-      "matched": [],
-      "classic": false,
-      "why": "horror outlet",
+      "why": "Peter Cushing",
       "amazon_query": null
     },
     {
@@ -427,44 +505,18 @@
       "amazon_query": null
     },
     {
-      "id": "f711cdb1d3e2869bc1995164a61fb6308010cf47",
-      "title": "‘The Red Mask’ Invented a Slasher Franchise Dating Back to 1982 for Its 90-Second Opening",
-      "source": "Creepy Catalog",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ2hJNzVPdWQ3RHlpdTJtNkJJczd3ZG5qSnJEOF9lTEJud0ZjYThKeTVpYS14d0VqN3dCa1M5MWxOLUZCYXM4QTF1c3g3cFBLdGJ5cURBdXJ5Zmo2QlpQMjJPY09yVFhObENGSjQ1ZDd2eTVQX3BienUwbFhiYjQ2OTloemlMR3hQUHVmU0VtdkVnQWMwYWFqQVNtTmctZVF2Xy05SS13UUpXMkZUdGxrbDY2Rks?oc=5",
+      "id": "0f2f573352f0f6293c581de333bd9edd327511a1",
+      "title": "Here’s Mortal Kombat X’s Jason Voorhees without the mask",
+      "source": "Stevivor",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmZURjFpTjRXUGRHRnE3LUl1NjNMUzdrZlNJNVI3UzNXU3BRSzJFYks1d2k1YkgyVTFtN2NVTHJHMXduSDZkbVBRZkREU1lEcWdSOFhLVGRsSElYR0tLRlYtQ25XNUoydTYwaE5fdVhrRW0zWGZOS2lySXhCWms5aUJod05LSHpH?oc=5",
       "category": "gear",
-      "published": "2026-12-23T00:27:38.000Z",
-      "snippet": "",
-      "matched": [],
-      "classic": true,
-      "why": "horror subject",
-      "amazon_query": null
-    },
-    {
-      "id": "35836b5dc6c5d7b97993020e02fc9d4077209bbb",
-      "title": "Horror Highlights: OTHER MOMMY on 4K UHD, Tubi’s Horror Takeover",
-      "source": "Daily Dead",
-      "url": "https://dailydead.com/horror-highlights-other-mommy-on-4k-uhd-tubis-horror-takeover",
-      "category": "discs",
-      "published": "2026-12-22T20:52:53.000Z",
-      "snippet": "OTHER MOMMY from Universal Pictures arrives on 4K UHD and Blu-ray on December 29: “Who is Other Mommy, and will you let her into your heart? OTHER MOMMY elevates the terror at home for its debut 4K…",
-      "matched": [],
-      "classic": true,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "2afe8c396881dd78c2cb9160aefefb641d53e7c5",
-      "title": "Hammer horror in Delhi: Air India Manager arrested after killing wife, calling police - INDIA - GENERAL",
-      "source": "Kerala Kaumudi",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGpCNjhjUHp3TkVKckFPUFZoVUJoME82dUpROHVlcjdRNnVOYmZaWVlFR19NcllsNUdQVk5IUm45NFNmdkVhTEQweW9KVVVMSktjSXZTSG9CaTN3QW0xQXlvZ2xqclJFUmt1SVB6akQ5bEJDZWpXQk1UencxYWtnQ3FsbGhBRXdVSnlTanJ0VUY0TTlKek9LUEcwNFJFYUE?oc=5",
-      "category": "film",
-      "published": "2026-12-22T18:01:37.000Z",
+      "published": "2026-12-22T21:27:41.000Z",
       "snippet": "",
       "matched": [
-        "Hammer Films"
+        "Friday the 13th"
       ],
       "classic": true,
-      "why": "Hammer Films",
+      "why": "Friday the 13th",
       "amazon_query": null
     },
     {
@@ -494,19 +546,6 @@
       "amazon_query": null
     },
     {
-      "id": "9ca9ecb8b789cbb137210235849c209756e572cb",
-      "title": "‘The Curse of La Llorona’ Director Michael Chaves Reflects on the Film’s Legacy for Its 4K Ultra HD Release",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/movie/3979248/the-curse-of-la-llorona-director-michael-chaves-reflects-on-the-films-legacy-for-its-4k-ultra-hd-release",
-      "category": "discs",
-      "published": "2026-12-22T16:21:34.000Z",
-      "snippet": "There are countless stories in folklore that have been brought to life into movies. There are classic monsters and ghouls that have been adapted, there are stories inspired by real-life incidents…",
-      "matched": [],
-      "classic": true,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
       "id": "57a66e20698404bff2fab34ec0a465db0443d0a0",
       "title": "‘The Red Mask’ Exclusive Trailer Is Packed With Horror References and Meta Home Invasion Horror",
       "source": "Bloody Disgusting",
@@ -514,19 +553,6 @@
       "category": "gear",
       "published": "2026-12-22T16:00:47.000Z",
       "snippet": "Much like filmmakers at the center of meta-slashers Teenage Sex and Death at Camp Miasma and Big Baby, a screenwriter (Helena Howard, I Saw the TV Glow) finds the lines between fiction and reality…",
-      "matched": [],
-      "classic": true,
-      "why": "horror outlet",
-      "amazon_query": null
-    },
-    {
-      "id": "8e795ea4f18be2e9752a1f27ac6de8b1e414c02a",
-      "title": "‘Begotten’ 4K Review: A Transgressive Cult Classic Hits a Gorgeous New Level",
-      "source": "Bloody Disgusting",
-      "url": "https://bloody-disgusting.com/reviews/3979252/begotten-4k-review-a-transgressive-cult-classic-hits-a-gorgeous-new-level",
-      "category": "discs",
-      "published": "2026-12-22T14:00:28.000Z",
-      "snippet": "You will find precious little in the way of ornamentation or explanation lurking in Kino Lorber‘s beautifully minimalist 4K edition of E. Elias Merhige‘s experimental horror classic Begotten. There…",
       "matched": [],
       "classic": true,
       "why": "horror outlet",
@@ -546,39 +572,19 @@
       "classic": true,
       "why": "Severin Films",
       "amazon_query": null
-    },
-    {
-      "id": "0f2f573352f0f6293c581de333bd9edd327511a1",
-      "title": "Here’s Mortal Kombat X’s Jason Voorhees without the mask",
-      "source": "Stevivor",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmZURjFpTjRXUGRHRnE3LUl1NjNMUzdrZlNJNVI3UzNXU3BRSzJFYks1d2k1YkgyVTFtN2NVTHJHMXduSDZkbVBRZkREU1lEcWdSOFhLVGRsSElYR0tLRlYtQ25XNUoydTYwaE5fdVhrRW0zWGZOS2lySXhCWms5aUJod05LSHpH?oc=5",
-      "category": "gear",
-      "published": "2026-12-22T03:51:46.000Z",
-      "snippet": "",
-      "matched": [
-        "Friday the 13th"
-      ],
-      "classic": true,
-      "why": "Friday the 13th",
-      "amazon_query": null
-    },
-    {
-      "id": "bae8914df6fbde8d8ca68eed30f295b193bbcfd7",
-      "title": "Santo vs. the Vampire Women Blu-ray",
-      "source": "Blu-ray.com",
-      "url": "https://www.blu-ray.com/news/?id=39491",
-      "category": "discs",
-      "published": "2026-12-22T01:28:46.000Z",
-      "snippet": "Deaf Crocodile has provided a promotional trailer for the recent restoration of Alfonso Corona Blake's Santo vs. the Vampire Women (1962), which will be released on Blu-ray January 26.... Read full…",
-      "matched": [],
-      "classic": true,
-      "why": "horror subject",
-      "amazon_query": null
     }
   ],
   "desk": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "takes": [
+      {
+        "h": "Funko&rsquo;s Ozzy Osbourne Pop! recreates his Back to the Beginning look",
+        "p": "Dread Central reports that Funko&rsquo;s Pop! Premium Ozzy Osbourne Birmingham 2025, number 523 in the Pop! Rocks line, stands about 5.1 inches and recreates his look, black throne included, from the Back to the Beginning farewell concert at Villa Park, Birmingham, in July 2025. No release date was given.",
+        "src": "Dread Central",
+        "url": "https://www.dreadcentral.com/toys-collectibles/601451/ozzy-osbourne-birmingham-2025-funko-pop/",
+        "cat": "gear",
+        "date": "2026-12-25"
+      },
       {
         "h": "Matt Reeves and Robert Pattinson to produce a remake of <em>The Hidden</em>",
         "p": "Dread Central, citing The Hollywood Reporter, reports that Matt Reeves&rsquo;s 6th and Idaho and Robert Pattinson&rsquo;s Icki Eneo Arlo will produce a remake of Jack Sholder&rsquo;s <em>The Hidden</em> (1987), written by Ajon Singh and Tyler Falbo. No director or cast has been chosen. The original starred Kyle MacLachlan and Michael Nouri.",
@@ -626,14 +632,6 @@
         "url": "https://www.liljas-library.com/article.php?id=7911",
         "cat": "books",
         "date": "2026-12-19"
-      },
-      {
-        "h": "Funko Pop! figures for <em>Death Becomes Her</em>",
-        "p": "Funko has three Pop! figures from <em>Death Becomes Her</em> (1992): Madeline Ashton (No. 2234), Helen Sharp (No. 2233) and Lisle von Rhuman (No. 2235), Dread Central reports. The report gives no release date.",
-        "src": "Dread Central",
-        "url": "https://www.dreadcentral.com/toys-collectibles/600079/death-becomes-her-funko-pop-figures/",
-        "cat": "gear",
-        "date": "2026-12-18"
       }
     ]
   }
